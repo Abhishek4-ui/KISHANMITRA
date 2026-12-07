@@ -1,0 +1,631 @@
+State_Name,District_Name,Crop_Year,Season,Crop,Area_Hectares,Production_Tonnes,Yield_Tonnes_Per_Hectare,Annual_Rainfall_mm,Fertilizer_Consumption_kg_ha,Calculated_Yield
+Bihar,Patna,2024,Rabi,Wheat,39603,179401.6,4.53,880.5,211.5,4.53
+Bihar,Patna,2025,Rabi,Wheat,8885,29853.6,3.36,1011.2,208.0,3.36
+Bihar,Patna,2024,Kharif,Rice,36380,144428.6,3.97,1006.1,164.7,3.97
+Bihar,Patna,2025,Kharif,Rice,44014,138644.1,3.15,689.2,135.0,3.15
+Bihar,Patna,2024,Kharif,Maize,22479,84970.6,3.78,641.8,181.9,3.78
+Bihar,Patna,2025,Kharif,Maize,20617,91745.7,4.45,739.8,149.2,4.45
+Bihar,Patna,2024,Rabi,Potato,13895,331812.6,23.88,1089.7,206.4,23.88
+Bihar,Patna,2025,Rabi,Potato,17104,391168.5,22.87,518.0,145.1,22.87
+Bihar,Patna,2024,Whole Year,Sugarcane,25837,1918397.2,74.25,504.0,178.5,74.25
+Bihar,Patna,2025,Whole Year,Sugarcane,33784,2500353.8,74.01,997.8,190.6,74.01
+Bihar,Patna,2024,Kharif,Cotton,39302,86857.4,2.21,910.7,186.0,2.21
+Bihar,Patna,2025,Kharif,Cotton,39554,104027.0,2.63,1064.4,141.5,2.63
+Bihar,Patna,2024,Rabi,Mustard,32733,54991.4,1.68,545.5,172.8,1.68
+Bihar,Patna,2025,Rabi,Mustard,12308,21292.8,1.73,1200.5,158.8,1.73
+Bihar,Muzaffarpur,2024,Rabi,Wheat,42560,175772.8,4.13,1141.0,185.2,4.13
+Bihar,Muzaffarpur,2025,Rabi,Wheat,24182,94551.6,3.91,546.0,158.6,3.91
+Bihar,Muzaffarpur,2024,Kharif,Rice,10447,43877.4,4.2,450.8,186.5,4.2
+Bihar,Muzaffarpur,2025,Kharif,Rice,27597,87206.5,3.16,944.0,204.5,3.16
+Bihar,Muzaffarpur,2024,Kharif,Maize,26290,123825.9,4.71,1121.0,210.7,4.71
+Bihar,Muzaffarpur,2025,Kharif,Maize,19507,81149.1,4.16,1109.4,192.8,4.16
+Bihar,Muzaffarpur,2024,Rabi,Potato,5472,123667.2,22.6,542.8,149.5,22.6
+Bihar,Muzaffarpur,2025,Rabi,Potato,16911,326044.1,19.28,730.3,212.7,19.28
+Bihar,Muzaffarpur,2024,Whole Year,Sugarcane,28824,2224059.8,77.16,831.7,183.0,77.16
+Bihar,Muzaffarpur,2025,Whole Year,Sugarcane,28745,2344154.8,81.55,717.0,141.1,81.55
+Bihar,Muzaffarpur,2024,Kharif,Cotton,27095,70717.9,2.61,1056.1,153.6,2.61
+Bihar,Muzaffarpur,2025,Kharif,Cotton,24311,50323.8,2.07,943.2,181.0,2.07
+Bihar,Muzaffarpur,2024,Rabi,Mustard,15288,22473.4,1.47,1248.3,164.6,1.47
+Bihar,Muzaffarpur,2025,Rabi,Mustard,44073,90790.4,2.06,790.4,152.7,2.06
+Bihar,Gaya,2024,Rabi,Wheat,22496,96057.9,4.27,872.6,218.2,4.27
+Bihar,Gaya,2025,Rabi,Wheat,38634,148354.6,3.84,727.6,180.6,3.84
+Bihar,Gaya,2024,Kharif,Rice,9825,33699.8,3.43,916.5,153.7,3.43
+Bihar,Gaya,2025,Kharif,Rice,36707,151599.9,4.13,1104.7,154.1,4.13
+Bihar,Gaya,2024,Kharif,Maize,21655,93333.0,4.31,808.1,167.2,4.31
+Bihar,Gaya,2025,Kharif,Maize,21932,99132.6,4.52,686.2,214.5,4.52
+Bihar,Gaya,2024,Rabi,Potato,22660,571485.2,25.22,1087.5,149.4,25.22
+Bihar,Gaya,2025,Rabi,Potato,16253,361791.8,22.26,798.0,170.0,22.26
+Bihar,Gaya,2024,Whole Year,Sugarcane,42289,3191550.8,75.47,609.0,207.1,75.47
+Bihar,Gaya,2025,Whole Year,Sugarcane,29597,2011116.2,67.95,756.8,158.1,67.95
+Bihar,Gaya,2024,Kharif,Cotton,8640,17539.2,2.03,941.2,183.2,2.03
+Bihar,Gaya,2025,Kharif,Cotton,7251,17692.4,2.44,963.4,204.8,2.44
+Bihar,Gaya,2024,Rabi,Mustard,32565,56663.1,1.74,563.7,168.7,1.74
+Bihar,Gaya,2025,Rabi,Mustard,7032,14204.6,2.02,1048.3,112.7,2.02
+Bihar,Bhagalpur,2024,Rabi,Wheat,18412,67756.2,3.68,794.6,181.1,3.68
+Bihar,Bhagalpur,2025,Rabi,Wheat,22487,88598.8,3.94,904.2,185.1,3.94
+Bihar,Bhagalpur,2024,Kharif,Rice,44355,125968.2,2.84,889.7,165.2,2.84
+Bihar,Bhagalpur,2025,Kharif,Rice,17900,75001.0,4.19,803.4,137.0,4.19
+Bihar,Bhagalpur,2024,Kharif,Maize,30510,154380.6,5.06,1199.3,207.7,5.06
+Bihar,Bhagalpur,2025,Kharif,Maize,18013,90425.3,5.02,992.9,197.5,5.02
+Bihar,Bhagalpur,2024,Rabi,Potato,22599,557065.3,24.65,956.5,117.4,24.65
+Bihar,Bhagalpur,2025,Rabi,Potato,27491,651261.8,23.69,556.4,180.9,23.69
+Bihar,Bhagalpur,2024,Whole Year,Sugarcane,7678,552662.4,71.98,680.2,213.6,71.98
+Bihar,Bhagalpur,2025,Whole Year,Sugarcane,27789,2251186.9,81.01,786.1,110.5,81.01
+Bihar,Bhagalpur,2024,Kharif,Cotton,38721,91768.8,2.37,1137.8,156.5,2.37
+Bihar,Bhagalpur,2025,Kharif,Cotton,11396,29173.8,2.56,934.7,119.9,2.56
+Bihar,Bhagalpur,2024,Rabi,Mustard,28646,53568.0,1.87,981.6,168.7,1.87
+Bihar,Bhagalpur,2025,Rabi,Mustard,27499,47848.3,1.74,682.7,166.2,1.74
+Bihar,Darbhanga,2024,Rabi,Wheat,8965,29584.5,3.3,1172.0,123.7,3.3
+Bihar,Darbhanga,2025,Rabi,Wheat,7749,31925.9,4.12,1225.8,138.4,4.12
+Bihar,Darbhanga,2024,Kharif,Rice,28845,115091.6,3.99,520.8,202.2,3.99
+Bihar,Darbhanga,2025,Kharif,Rice,8656,26660.5,3.08,486.6,137.6,3.08
+Bihar,Darbhanga,2024,Kharif,Maize,29677,143933.4,4.85,1006.6,113.9,4.85
+Bihar,Darbhanga,2025,Kharif,Maize,31755,123526.9,3.89,743.8,114.5,3.89
+Bihar,Darbhanga,2024,Rabi,Potato,8322,183250.4,22.02,1188.3,129.9,22.02
+Bihar,Darbhanga,2025,Rabi,Potato,39565,931755.8,23.55,1037.5,124.2,23.55
+Bihar,Darbhanga,2024,Whole Year,Sugarcane,28853,1943826.6,67.37,981.5,206.2,67.37
+Bihar,Darbhanga,2025,Whole Year,Sugarcane,27410,2258858.1,82.41,1196.2,191.3,82.41
+Bihar,Darbhanga,2024,Kharif,Cotton,42071,85824.8,2.04,1118.1,211.9,2.04
+Bihar,Darbhanga,2025,Kharif,Cotton,15233,38387.2,2.52,1214.7,159.4,2.52
+Bihar,Darbhanga,2024,Rabi,Mustard,8625,13368.8,1.55,960.5,193.3,1.55
+Bihar,Darbhanga,2025,Rabi,Mustard,15500,31465.0,2.03,1041.0,190.6,2.03
+Bihar,Rohtas,2024,Rabi,Wheat,26851,103107.8,3.84,563.7,157.0,3.84
+Bihar,Rohtas,2025,Rabi,Wheat,31492,120929.3,3.84,509.7,140.7,3.84
+Bihar,Rohtas,2024,Kharif,Rice,26207,99324.5,3.79,954.4,173.6,3.79
+Bihar,Rohtas,2025,Kharif,Rice,14947,62777.4,4.2,748.8,186.1,4.2
+Bihar,Rohtas,2024,Kharif,Maize,40422,170580.8,4.22,1042.1,150.9,4.22
+Bihar,Rohtas,2025,Kharif,Maize,24273,86169.1,3.55,1081.3,165.8,3.55
+Bihar,Rohtas,2024,Rabi,Potato,15669,319490.9,20.39,989.3,175.8,20.39
+Bihar,Rohtas,2025,Rabi,Potato,24169,524950.7,21.72,722.9,210.7,21.72
+Bihar,Rohtas,2024,Whole Year,Sugarcane,32811,2538587.1,77.37,674.1,192.3,77.37
+Bihar,Rohtas,2025,Whole Year,Sugarcane,37865,2624044.5,69.3,1093.5,160.1,69.3
+Bihar,Rohtas,2024,Kharif,Cotton,14329,33386.6,2.33,1083.4,135.9,2.33
+Bihar,Rohtas,2025,Kharif,Cotton,43556,96694.3,2.22,711.4,218.7,2.22
+Bihar,Rohtas,2024,Rabi,Mustard,31655,50964.6,1.61,568.2,140.7,1.61
+Bihar,Rohtas,2025,Rabi,Mustard,41894,85463.8,2.04,937.4,189.3,2.04
+Bihar,Samastipur,2024,Rabi,Wheat,12645,47798.1,3.78,932.6,189.7,3.78
+Bihar,Samastipur,2025,Rabi,Wheat,24302,88459.3,3.64,491.8,123.1,3.64
+Bihar,Samastipur,2024,Kharif,Rice,43868,125462.5,2.86,934.0,116.5,2.86
+Bihar,Samastipur,2025,Kharif,Rice,24538,76313.2,3.11,959.9,191.3,3.11
+Bihar,Samastipur,2024,Kharif,Maize,6598,26128.1,3.96,975.0,112.3,3.96
+Bihar,Samastipur,2025,Kharif,Maize,40062,128999.6,3.22,567.3,168.7,3.22
+Bihar,Samastipur,2024,Rabi,Potato,12204,289600.9,23.73,977.2,137.2,23.73
+Bihar,Samastipur,2025,Rabi,Potato,31034,593990.8,19.14,549.2,155.8,19.14
+Bihar,Samastipur,2024,Whole Year,Sugarcane,16697,1160775.4,69.52,903.9,165.5,69.52
+Bihar,Samastipur,2025,Whole Year,Sugarcane,32809,2171955.8,66.2,852.3,160.3,66.2
+Bihar,Samastipur,2024,Kharif,Cotton,21291,40240.0,1.89,734.7,121.1,1.89
+Bihar,Samastipur,2025,Kharif,Cotton,32925,77703.0,2.36,1091.5,177.9,2.36
+Bihar,Samastipur,2024,Rabi,Mustard,27294,55679.8,2.04,536.2,212.7,2.04
+Bihar,Samastipur,2025,Rabi,Mustard,14371,22131.3,1.54,1173.6,191.9,1.54
+Bihar,Purnia,2024,Rabi,Wheat,33987,151242.1,4.45,1083.6,137.3,4.45
+Bihar,Purnia,2025,Rabi,Wheat,44269,193455.5,4.37,1142.3,183.7,4.37
+Bihar,Purnia,2024,Kharif,Rice,9078,34496.4,3.8,968.4,183.5,3.8
+Bihar,Purnia,2025,Kharif,Rice,12448,52157.1,4.19,672.0,218.3,4.19
+Bihar,Purnia,2024,Kharif,Maize,32459,132757.3,4.09,612.5,207.0,4.09
+Bihar,Purnia,2025,Kharif,Maize,17435,70960.5,4.07,1181.7,161.5,4.07
+Bihar,Purnia,2024,Rabi,Potato,29626,744501.4,25.13,936.1,171.5,25.13
+Bihar,Purnia,2025,Rabi,Potato,29866,770244.1,25.79,805.5,168.4,25.79
+Bihar,Purnia,2024,Whole Year,Sugarcane,6303,487537.0,77.35,1142.7,143.7,77.35
+Bihar,Purnia,2025,Whole Year,Sugarcane,17162,1428221.6,83.22,905.2,197.2,83.22
+Bihar,Purnia,2024,Kharif,Cotton,9880,26873.6,2.72,631.2,163.2,2.72
+Bihar,Purnia,2025,Kharif,Cotton,32224,60258.9,1.87,477.0,169.9,1.87
+Bihar,Purnia,2024,Rabi,Mustard,36549,73463.5,2.01,1207.2,130.7,2.01
+Bihar,Purnia,2025,Rabi,Mustard,21173,43616.4,2.06,529.7,181.7,2.06
+Haryana,Karnal,2024,Rabi,Wheat,31885,122757.2,3.85,541.9,166.7,3.85
+Haryana,Karnal,2025,Rabi,Wheat,28245,97162.8,3.44,1184.3,146.3,3.44
+Haryana,Karnal,2024,Kharif,Rice,12461,51463.9,4.13,607.0,134.3,4.13
+Haryana,Karnal,2025,Kharif,Rice,31125,113917.5,3.66,737.1,202.5,3.66
+Haryana,Karnal,2024,Kharif,Maize,21623,97087.3,4.49,917.6,153.2,4.49
+Haryana,Karnal,2025,Kharif,Maize,30389,91774.8,3.02,486.5,197.3,3.02
+Haryana,Karnal,2024,Rabi,Potato,31817,815151.5,25.62,1059.8,129.7,25.62
+Haryana,Karnal,2025,Rabi,Potato,34003,637896.3,18.76,790.6,181.0,18.76
+Haryana,Karnal,2024,Whole Year,Sugarcane,39735,2670589.3,67.21,1219.6,129.2,67.21
+Haryana,Karnal,2025,Whole Year,Sugarcane,8238,687049.2,83.4,664.7,184.6,83.4
+Haryana,Karnal,2024,Kharif,Cotton,20846,48154.3,2.31,1226.0,118.2,2.31
+Haryana,Karnal,2025,Kharif,Cotton,7676,17654.8,2.3,1103.4,195.0,2.3
+Haryana,Karnal,2024,Rabi,Mustard,24405,46125.4,1.89,1009.2,123.8,1.89
+Haryana,Karnal,2025,Rabi,Mustard,20875,37366.2,1.79,760.2,190.5,1.79
+Haryana,Kurukshetra,2024,Rabi,Wheat,15907,62196.4,3.91,570.5,209.2,3.91
+Haryana,Kurukshetra,2025,Rabi,Wheat,25255,105313.3,4.17,1057.1,185.2,4.17
+Haryana,Kurukshetra,2024,Kharif,Rice,44340,164058.0,3.7,754.8,199.9,3.7
+Haryana,Kurukshetra,2025,Kharif,Rice,27862,78570.8,2.82,1198.7,218.2,2.82
+Haryana,Kurukshetra,2024,Kharif,Maize,31573,125660.5,3.98,467.5,113.8,3.98
+Haryana,Kurukshetra,2025,Kharif,Maize,11389,51136.6,4.49,558.5,110.1,4.49
+Haryana,Kurukshetra,2024,Rabi,Potato,15145,293207.2,19.36,568.2,162.8,19.36
+Haryana,Kurukshetra,2025,Rabi,Potato,28420,721299.6,25.38,819.5,182.4,25.38
+Haryana,Kurukshetra,2024,Whole Year,Sugarcane,33256,2414385.6,72.6,943.2,171.1,72.6
+Haryana,Kurukshetra,2025,Whole Year,Sugarcane,18174,1399761.5,77.02,1212.2,184.0,77.02
+Haryana,Kurukshetra,2024,Kharif,Cotton,22909,46276.2,2.02,1062.3,198.8,2.02
+Haryana,Kurukshetra,2025,Kharif,Cotton,40678,110644.2,2.72,509.2,115.1,2.72
+Haryana,Kurukshetra,2024,Rabi,Mustard,14961,30670.0,2.05,1060.8,195.1,2.05
+Haryana,Kurukshetra,2025,Rabi,Mustard,36591,60375.1,1.65,1039.3,119.3,1.65
+Haryana,Sirsa,2024,Rabi,Wheat,21071,97348.0,4.62,494.2,119.6,4.62
+Haryana,Sirsa,2025,Rabi,Wheat,16576,54535.0,3.29,1249.1,188.6,3.29
+Haryana,Sirsa,2024,Kharif,Rice,44329,172883.1,3.9,989.8,129.8,3.9
+Haryana,Sirsa,2025,Kharif,Rice,43707,125876.2,2.88,724.4,207.8,2.88
+Haryana,Sirsa,2024,Kharif,Maize,31170,125615.1,4.03,858.0,217.9,4.03
+Haryana,Sirsa,2025,Kharif,Maize,38748,199164.7,5.14,1201.1,216.6,5.14
+Haryana,Sirsa,2024,Rabi,Potato,23809,460704.2,19.35,497.2,213.0,19.35
+Haryana,Sirsa,2025,Rabi,Potato,36420,801604.2,22.01,494.5,211.3,22.01
+Haryana,Sirsa,2024,Whole Year,Sugarcane,39316,2583454.4,65.71,1250.0,114.9,65.71
+Haryana,Sirsa,2025,Whole Year,Sugarcane,39510,2874352.5,72.75,1002.3,139.2,72.75
+Haryana,Sirsa,2024,Kharif,Cotton,34204,77985.1,2.28,480.0,164.8,2.28
+Haryana,Sirsa,2025,Kharif,Cotton,42584,98794.9,2.32,1104.6,150.8,2.32
+Haryana,Sirsa,2024,Rabi,Mustard,7014,11503.0,1.64,653.0,122.7,1.64
+Haryana,Sirsa,2025,Rabi,Mustard,42267,74389.9,1.76,810.5,168.5,1.76
+Haryana,Hisar,2024,Rabi,Wheat,28549,125901.1,4.41,815.6,140.6,4.41
+Haryana,Hisar,2025,Rabi,Wheat,37282,152856.2,4.1,772.0,114.7,4.1
+Haryana,Hisar,2024,Kharif,Rice,44559,194277.2,4.36,571.9,198.0,4.36
+Haryana,Hisar,2025,Kharif,Rice,8380,23631.6,2.82,848.9,145.4,2.82
+Haryana,Hisar,2024,Kharif,Maize,22061,68609.7,3.11,748.6,206.6,3.11
+Haryana,Hisar,2025,Kharif,Maize,35576,108151.0,3.04,681.7,158.5,3.04
+Haryana,Hisar,2024,Rabi,Potato,39551,880405.3,22.26,482.4,133.2,22.26
+Haryana,Hisar,2025,Rabi,Potato,6635,119562.7,18.02,1154.3,163.1,18.02
+Haryana,Hisar,2024,Whole Year,Sugarcane,6693,542534.6,81.06,787.8,114.9,81.06
+Haryana,Hisar,2025,Whole Year,Sugarcane,42806,2943768.6,68.77,450.2,143.7,68.77
+Haryana,Hisar,2024,Kharif,Cotton,42735,113675.1,2.66,463.6,188.2,2.66
+Haryana,Hisar,2025,Kharif,Cotton,11280,27861.6,2.47,1245.3,116.6,2.47
+Haryana,Hisar,2024,Rabi,Mustard,16953,27972.4,1.65,512.9,118.4,1.65
+Haryana,Hisar,2025,Rabi,Mustard,14407,20746.1,1.44,1149.7,111.4,1.44
+Haryana,Ambala,2024,Rabi,Wheat,13277,60675.9,4.57,931.5,121.9,4.57
+Haryana,Ambala,2025,Rabi,Wheat,9431,31310.9,3.32,1110.1,189.3,3.32
+Haryana,Ambala,2024,Kharif,Rice,10471,40313.3,3.85,1139.1,121.2,3.85
+Haryana,Ambala,2025,Kharif,Rice,36353,151228.5,4.16,1012.0,191.9,4.16
+Haryana,Ambala,2024,Kharif,Maize,18598,82203.2,4.42,855.6,166.8,4.42
+Haryana,Ambala,2025,Kharif,Maize,20251,63385.6,3.13,1044.4,119.4,3.13
+Haryana,Ambala,2024,Rabi,Potato,15224,376794.0,24.75,549.6,203.3,24.75
+Haryana,Ambala,2025,Rabi,Potato,29218,728404.7,24.93,726.7,139.5,24.93
+Haryana,Ambala,2024,Whole Year,Sugarcane,21270,1772003.7,83.31,485.6,202.3,83.31
+Haryana,Ambala,2025,Whole Year,Sugarcane,26776,2259894.4,84.4,1241.2,218.4,84.4
+Haryana,Ambala,2024,Kharif,Cotton,14330,29089.9,2.03,705.1,166.8,2.03
+Haryana,Ambala,2025,Kharif,Cotton,38476,103885.2,2.7,519.1,128.0,2.7
+Haryana,Ambala,2024,Rabi,Mustard,30720,43622.4,1.42,644.5,158.9,1.42
+Haryana,Ambala,2025,Rabi,Mustard,15327,24523.2,1.6,551.3,130.7,1.6
+Haryana,Sonipat,2024,Rabi,Wheat,16428,56348.0,3.43,987.0,147.6,3.43
+Haryana,Sonipat,2025,Rabi,Wheat,6738,30792.7,4.57,1066.3,196.7,4.57
+Haryana,Sonipat,2024,Kharif,Rice,22723,75213.1,3.31,1091.6,115.6,3.31
+Haryana,Sonipat,2025,Kharif,Rice,42360,145718.4,3.44,1236.8,131.8,3.44
+Haryana,Sonipat,2024,Kharif,Maize,31703,103034.8,3.25,789.8,151.2,3.25
+Haryana,Sonipat,2025,Kharif,Maize,32057,141691.9,4.42,653.6,131.3,4.42
+Haryana,Sonipat,2024,Rabi,Potato,37492,762587.3,20.34,1013.2,147.4,20.34
+Haryana,Sonipat,2025,Rabi,Potato,25818,587101.3,22.74,812.8,154.3,22.74
+Haryana,Sonipat,2024,Whole Year,Sugarcane,36309,2891648.8,79.64,821.0,119.5,79.64
+Haryana,Sonipat,2025,Whole Year,Sugarcane,35819,2527388.6,70.56,535.7,120.7,70.56
+Haryana,Sonipat,2024,Kharif,Cotton,13109,32772.5,2.5,1077.5,171.2,2.5
+Haryana,Sonipat,2025,Kharif,Cotton,31289,70400.2,2.25,773.8,167.4,2.25
+Haryana,Sonipat,2024,Rabi,Mustard,22158,42100.2,1.9,1183.5,158.1,1.9
+Haryana,Sonipat,2025,Rabi,Mustard,27145,46417.9,1.71,889.0,151.1,1.71
+Punjab,Ludhiana,2024,Rabi,Wheat,31726,101840.5,3.21,632.0,212.6,3.21
+Punjab,Ludhiana,2025,Rabi,Wheat,11689,38690.6,3.31,879.2,163.5,3.31
+Punjab,Ludhiana,2024,Kharif,Rice,40772,122723.7,3.01,930.6,141.8,3.01
+Punjab,Ludhiana,2025,Kharif,Rice,26255,81127.9,3.09,1020.9,114.0,3.09
+Punjab,Ludhiana,2024,Kharif,Maize,7742,26709.9,3.45,865.7,119.3,3.45
+Punjab,Ludhiana,2025,Kharif,Maize,35091,124222.1,3.54,785.8,186.9,3.54
+Punjab,Ludhiana,2024,Rabi,Potato,36052,676696.0,18.77,1012.0,178.5,18.77
+Punjab,Ludhiana,2025,Rabi,Potato,36742,754313.3,20.53,880.2,184.3,20.53
+Punjab,Ludhiana,2024,Whole Year,Sugarcane,34193,2904695.4,84.95,1012.8,132.2,84.95
+Punjab,Ludhiana,2025,Whole Year,Sugarcane,41047,3488995.0,85.0,1178.2,212.8,85.0
+Punjab,Ludhiana,2024,Kharif,Cotton,9824,25837.1,2.63,884.7,150.2,2.63
+Punjab,Ludhiana,2025,Kharif,Cotton,30100,76454.0,2.54,1238.6,133.0,2.54
+Punjab,Ludhiana,2024,Rabi,Mustard,5991,8926.6,1.49,613.8,123.6,1.49
+Punjab,Ludhiana,2025,Rabi,Mustard,22856,43197.8,1.89,552.8,174.7,1.89
+Punjab,Khanna,2024,Rabi,Wheat,40159,128508.8,3.2,1009.6,174.4,3.2
+Punjab,Khanna,2025,Rabi,Wheat,7776,25272.0,3.25,954.7,120.0,3.25
+Punjab,Khanna,2024,Kharif,Rice,27415,109660.0,4.0,1237.6,156.0,4.0
+Punjab,Khanna,2025,Kharif,Rice,28465,113290.7,3.98,766.1,210.9,3.98
+Punjab,Khanna,2024,Kharif,Maize,35851,184274.1,5.14,783.6,189.5,5.14
+Punjab,Khanna,2025,Kharif,Maize,30720,141004.8,4.59,549.7,208.7,4.59
+Punjab,Khanna,2024,Rabi,Potato,33335,850375.9,25.51,948.4,141.4,25.51
+Punjab,Khanna,2025,Rabi,Potato,34757,631187.1,18.16,1074.5,180.4,18.16
+Punjab,Khanna,2024,Whole Year,Sugarcane,8971,623305.1,69.48,1184.1,203.8,69.48
+Punjab,Khanna,2025,Whole Year,Sugarcane,11342,857001.5,75.56,1030.0,187.0,75.56
+Punjab,Khanna,2024,Kharif,Cotton,17827,49202.5,2.76,706.7,180.7,2.76
+Punjab,Khanna,2025,Kharif,Cotton,38214,102031.4,2.67,834.8,175.2,2.67
+Punjab,Khanna,2024,Rabi,Mustard,22765,41660.0,1.83,674.2,115.2,1.83
+Punjab,Khanna,2025,Rabi,Mustard,28412,52562.2,1.85,772.4,122.4,1.85
+Punjab,Jalandhar,2024,Rabi,Wheat,18998,70102.6,3.69,681.4,166.0,3.69
+Punjab,Jalandhar,2025,Rabi,Wheat,8945,33096.5,3.7,952.6,170.0,3.7
+Punjab,Jalandhar,2024,Kharif,Rice,12444,36834.2,2.96,504.3,129.0,2.96
+Punjab,Jalandhar,2025,Kharif,Rice,14415,59966.4,4.16,969.7,195.6,4.16
+Punjab,Jalandhar,2024,Kharif,Maize,39524,195248.6,4.94,1152.8,187.5,4.94
+Punjab,Jalandhar,2025,Kharif,Maize,32240,127992.8,3.97,1223.5,177.2,3.97
+Punjab,Jalandhar,2024,Rabi,Potato,34785,805620.6,23.16,1107.7,172.5,23.16
+Punjab,Jalandhar,2025,Rabi,Potato,27628,542337.6,19.63,632.5,156.4,19.63
+Punjab,Jalandhar,2024,Whole Year,Sugarcane,8679,651445.7,75.06,992.2,134.3,75.06
+Punjab,Jalandhar,2025,Whole Year,Sugarcane,14480,1109023.2,76.59,946.0,182.1,76.59
+Punjab,Jalandhar,2024,Kharif,Cotton,5623,15463.2,2.75,546.4,213.9,2.75
+Punjab,Jalandhar,2025,Kharif,Cotton,5380,14795.0,2.75,540.3,198.7,2.75
+Punjab,Jalandhar,2024,Rabi,Mustard,22759,35504.0,1.56,582.5,176.5,1.56
+Punjab,Jalandhar,2025,Rabi,Mustard,12687,26008.3,2.05,1211.5,161.3,2.05
+Punjab,Bhatinda,2024,Rabi,Wheat,42213,171384.8,4.06,882.0,119.3,4.06
+Punjab,Bhatinda,2025,Rabi,Wheat,29613,122301.7,4.13,653.8,111.4,4.13
+Punjab,Bhatinda,2024,Kharif,Rice,8137,31083.3,3.82,1213.6,127.3,3.82
+Punjab,Bhatinda,2025,Kharif,Rice,31662,117466.0,3.71,462.3,215.2,3.71
+Punjab,Bhatinda,2024,Kharif,Maize,29083,119822.0,4.12,482.4,137.4,4.12
+Punjab,Bhatinda,2025,Kharif,Maize,22681,107734.8,4.75,885.8,133.2,4.75
+Punjab,Bhatinda,2024,Rabi,Potato,7155,130221.0,18.2,1236.6,158.2,18.2
+Punjab,Bhatinda,2025,Rabi,Potato,30243,776035.4,25.66,582.7,127.3,25.66
+Punjab,Bhatinda,2024,Whole Year,Sugarcane,39486,3056611.3,77.41,595.1,126.2,77.41
+Punjab,Bhatinda,2025,Whole Year,Sugarcane,14351,1109332.3,77.3,1205.5,114.0,77.3
+Punjab,Bhatinda,2024,Kharif,Cotton,36531,87674.4,2.4,1207.0,114.9,2.4
+Punjab,Bhatinda,2025,Kharif,Cotton,20323,39629.8,1.95,1087.1,130.7,1.95
+Punjab,Bhatinda,2024,Rabi,Mustard,11645,20611.7,1.77,854.3,175.6,1.77
+Punjab,Bhatinda,2025,Rabi,Mustard,17426,29624.2,1.7,896.6,175.7,1.7
+Punjab,Amritsar,2024,Rabi,Wheat,19211,74154.5,3.86,793.6,195.8,3.86
+Punjab,Amritsar,2025,Rabi,Wheat,17925,76719.0,4.28,606.5,170.9,4.28
+Punjab,Amritsar,2024,Kharif,Rice,44198,183863.7,4.16,1198.6,160.7,4.16
+Punjab,Amritsar,2025,Kharif,Rice,11071,42955.5,3.88,860.2,120.4,3.88
+Punjab,Amritsar,2024,Kharif,Maize,36838,174243.7,4.73,590.6,155.8,4.73
+Punjab,Amritsar,2025,Kharif,Maize,42589,181003.2,4.25,1116.5,185.8,4.25
+Punjab,Amritsar,2024,Rabi,Potato,32709,800716.3,24.48,461.4,146.6,24.48
+Punjab,Amritsar,2025,Rabi,Potato,13190,323682.6,24.54,647.5,161.3,24.54
+Punjab,Amritsar,2024,Whole Year,Sugarcane,34389,2397601.1,69.72,568.2,150.4,69.72
+Punjab,Amritsar,2025,Whole Year,Sugarcane,12583,916294.1,72.82,526.5,146.3,72.82
+Punjab,Amritsar,2024,Kharif,Cotton,42495,81590.4,1.92,557.3,176.8,1.92
+Punjab,Amritsar,2025,Kharif,Cotton,9582,20888.8,2.18,626.4,169.7,2.18
+Punjab,Amritsar,2024,Rabi,Mustard,24100,37837.0,1.57,759.9,182.7,1.57
+Punjab,Amritsar,2025,Rabi,Mustard,22296,34558.8,1.55,827.1,158.4,1.55
+Punjab,Patiala,2024,Rabi,Wheat,33534,150232.3,4.48,745.4,186.9,4.48
+Punjab,Patiala,2025,Rabi,Wheat,42448,200354.6,4.72,659.7,190.3,4.72
+Punjab,Patiala,2024,Kharif,Rice,17943,64953.7,3.62,887.2,112.1,3.62
+Punjab,Patiala,2025,Kharif,Rice,36962,130845.5,3.54,804.1,164.7,3.54
+Punjab,Patiala,2024,Kharif,Maize,32559,109072.7,3.35,1230.8,160.9,3.35
+Punjab,Patiala,2025,Kharif,Maize,19404,58988.2,3.04,561.5,143.3,3.04
+Punjab,Patiala,2024,Rabi,Potato,32026,608173.7,18.99,1145.5,121.0,18.99
+Punjab,Patiala,2025,Rabi,Potato,18442,423059.5,22.94,803.7,121.0,22.94
+Punjab,Patiala,2024,Whole Year,Sugarcane,6108,453091.4,74.18,736.2,134.8,74.18
+Punjab,Patiala,2025,Whole Year,Sugarcane,39956,3001494.7,75.12,952.6,127.1,75.12
+Punjab,Patiala,2024,Kharif,Cotton,32914,68790.3,2.09,664.2,119.1,2.09
+Punjab,Patiala,2025,Kharif,Cotton,42248,85341.0,2.02,952.2,179.0,2.02
+Punjab,Patiala,2024,Rabi,Mustard,41675,60845.5,1.46,1237.6,155.1,1.46
+Punjab,Patiala,2025,Rabi,Mustard,30750,59347.5,1.93,1246.8,159.3,1.93
+Uttar Pradesh,Varanasi,2024,Rabi,Wheat,11360,45099.2,3.97,1242.8,195.4,3.97
+Uttar Pradesh,Varanasi,2025,Rabi,Wheat,31887,116387.6,3.65,754.1,188.6,3.65
+Uttar Pradesh,Varanasi,2024,Kharif,Rice,38964,167934.8,4.31,901.6,167.0,4.31
+Uttar Pradesh,Varanasi,2025,Kharif,Rice,38403,152843.9,3.98,815.1,162.1,3.98
+Uttar Pradesh,Varanasi,2024,Kharif,Maize,44514,228356.8,5.13,648.9,145.8,5.13
+Uttar Pradesh,Varanasi,2025,Kharif,Maize,13331,59856.2,4.49,1179.8,202.2,4.49
+Uttar Pradesh,Varanasi,2024,Rabi,Potato,37503,687055.0,18.32,461.5,176.0,18.32
+Uttar Pradesh,Varanasi,2025,Rabi,Potato,18698,433793.6,23.2,459.4,131.3,23.2
+Uttar Pradesh,Varanasi,2024,Whole Year,Sugarcane,5762,379024.4,65.78,966.5,203.1,65.78
+Uttar Pradesh,Varanasi,2025,Whole Year,Sugarcane,22133,1735891.2,78.43,1083.6,205.0,78.43
+Uttar Pradesh,Varanasi,2024,Kharif,Cotton,41803,114540.2,2.74,1169.0,167.7,2.74
+Uttar Pradesh,Varanasi,2025,Kharif,Cotton,5786,14407.1,2.49,1210.8,119.0,2.49
+Uttar Pradesh,Varanasi,2024,Rabi,Mustard,36479,55812.9,1.53,653.9,212.8,1.53
+Uttar Pradesh,Varanasi,2025,Rabi,Mustard,29894,55901.8,1.87,461.8,110.4,1.87
+Uttar Pradesh,Agra,2024,Rabi,Wheat,40703,167289.3,4.11,1177.0,120.0,4.11
+Uttar Pradesh,Agra,2025,Rabi,Wheat,13960,56677.6,4.06,758.1,210.5,4.06
+Uttar Pradesh,Agra,2024,Kharif,Rice,16068,60094.3,3.74,574.7,149.7,3.74
+Uttar Pradesh,Agra,2025,Kharif,Rice,40640,122732.8,3.02,1027.6,135.5,3.02
+Uttar Pradesh,Agra,2024,Kharif,Maize,21276,88720.9,4.17,1046.6,158.5,4.17
+Uttar Pradesh,Agra,2025,Kharif,Maize,28636,90489.8,3.16,1249.6,119.6,3.16
+Uttar Pradesh,Agra,2024,Rabi,Potato,29283,535293.2,18.28,1106.3,197.7,18.28
+Uttar Pradesh,Agra,2025,Rabi,Potato,42540,796774.2,18.73,618.7,181.2,18.73
+Uttar Pradesh,Agra,2024,Whole Year,Sugarcane,27867,2254719.0,80.91,883.8,200.5,80.91
+Uttar Pradesh,Agra,2025,Whole Year,Sugarcane,22064,1851610.9,83.92,512.2,193.2,83.92
+Uttar Pradesh,Agra,2024,Kharif,Cotton,24020,56927.4,2.37,1072.2,124.4,2.37
+Uttar Pradesh,Agra,2025,Kharif,Cotton,44527,94397.2,2.12,1064.9,208.1,2.12
+Uttar Pradesh,Agra,2024,Rabi,Mustard,41033,66883.8,1.63,1064.3,124.1,1.63
+Uttar Pradesh,Agra,2025,Rabi,Mustard,44673,88899.3,1.99,1188.8,134.5,1.99
+Uttar Pradesh,Meerut,2024,Rabi,Wheat,40517,146266.4,3.61,1191.2,168.0,3.61
+Uttar Pradesh,Meerut,2025,Rabi,Wheat,20633,78818.1,3.82,1239.9,179.8,3.82
+Uttar Pradesh,Meerut,2024,Kharif,Rice,20542,78675.9,3.83,570.5,165.8,3.83
+Uttar Pradesh,Meerut,2025,Kharif,Rice,36706,156367.6,4.26,1049.5,141.4,4.26
+Uttar Pradesh,Meerut,2024,Kharif,Maize,27467,124700.2,4.54,817.1,118.8,4.54
+Uttar Pradesh,Meerut,2025,Kharif,Maize,8015,30937.9,3.86,992.7,156.1,3.86
+Uttar Pradesh,Meerut,2024,Rabi,Potato,33843,724240.2,21.4,1217.1,178.8,21.4
+Uttar Pradesh,Meerut,2025,Rabi,Potato,43363,991278.2,22.86,513.9,184.4,22.86
+Uttar Pradesh,Meerut,2024,Whole Year,Sugarcane,7418,610872.3,82.35,630.8,153.0,82.35
+Uttar Pradesh,Meerut,2025,Whole Year,Sugarcane,22195,1692368.8,76.25,957.8,204.4,76.25
+Uttar Pradesh,Meerut,2024,Kharif,Cotton,32390,62188.8,1.92,911.0,128.9,1.92
+Uttar Pradesh,Meerut,2025,Kharif,Cotton,28863,75909.7,2.63,867.5,186.2,2.63
+Uttar Pradesh,Meerut,2024,Rabi,Mustard,28081,41559.9,1.48,470.5,173.2,1.48
+Uttar Pradesh,Meerut,2025,Rabi,Mustard,9739,17627.6,1.81,794.6,158.4,1.81
+Uttar Pradesh,Gorakhpur,2024,Rabi,Wheat,42379,169939.8,4.01,738.5,118.3,4.01
+Uttar Pradesh,Gorakhpur,2025,Rabi,Wheat,15266,49461.8,3.24,541.1,165.1,3.24
+Uttar Pradesh,Gorakhpur,2024,Kharif,Rice,23714,90824.6,3.83,991.2,170.2,3.83
+Uttar Pradesh,Gorakhpur,2025,Kharif,Rice,12691,36296.3,2.86,1008.4,118.0,2.86
+Uttar Pradesh,Gorakhpur,2024,Kharif,Maize,14239,73615.6,5.17,1119.6,210.4,5.17
+Uttar Pradesh,Gorakhpur,2025,Kharif,Maize,33719,163537.1,4.85,1101.2,183.7,4.85
+Uttar Pradesh,Gorakhpur,2024,Rabi,Potato,7822,174587.0,22.32,1029.2,174.3,22.32
+Uttar Pradesh,Gorakhpur,2025,Rabi,Potato,7366,163156.9,22.15,988.4,152.6,22.15
+Uttar Pradesh,Gorakhpur,2024,Whole Year,Sugarcane,15023,1068736.2,71.14,766.2,151.2,71.14
+Uttar Pradesh,Gorakhpur,2025,Whole Year,Sugarcane,41632,3356371.8,80.62,823.4,213.2,80.62
+Uttar Pradesh,Gorakhpur,2024,Kharif,Cotton,28290,72988.2,2.58,972.0,195.5,2.58
+Uttar Pradesh,Gorakhpur,2025,Kharif,Cotton,18775,45060.0,2.4,1209.0,173.7,2.4
+Uttar Pradesh,Gorakhpur,2024,Rabi,Mustard,12199,22934.1,1.88,1030.9,177.7,1.88
+Uttar Pradesh,Gorakhpur,2025,Rabi,Mustard,5221,10703.0,2.05,671.0,112.0,2.05
+Uttar Pradesh,Bareilly,2024,Rabi,Wheat,6877,27095.4,3.94,542.1,204.4,3.94
+Uttar Pradesh,Bareilly,2025,Rabi,Wheat,40309,189452.3,4.7,728.1,153.2,4.7
+Uttar Pradesh,Bareilly,2024,Kharif,Rice,35317,122196.8,3.46,712.2,130.0,3.46
+Uttar Pradesh,Bareilly,2025,Kharif,Rice,42097,174281.6,4.14,582.6,205.3,4.14
+Uttar Pradesh,Bareilly,2024,Kharif,Maize,8045,27674.8,3.44,495.7,210.0,3.44
+Uttar Pradesh,Bareilly,2025,Kharif,Maize,29519,128407.6,4.35,970.3,111.9,4.35
+Uttar Pradesh,Bareilly,2024,Rabi,Potato,35660,839436.4,23.54,745.5,187.3,23.54
+Uttar Pradesh,Bareilly,2025,Rabi,Potato,40636,961447.8,23.66,1078.6,149.1,23.66
+Uttar Pradesh,Bareilly,2024,Whole Year,Sugarcane,23488,1963831.7,83.61,905.8,188.4,83.61
+Uttar Pradesh,Bareilly,2025,Whole Year,Sugarcane,14381,1065919.7,74.12,1244.6,218.5,74.12
+Uttar Pradesh,Bareilly,2024,Kharif,Cotton,8872,16413.2,1.85,858.9,149.5,1.85
+Uttar Pradesh,Bareilly,2025,Kharif,Cotton,22420,60758.2,2.71,850.5,167.9,2.71
+Uttar Pradesh,Bareilly,2024,Rabi,Mustard,23767,42780.6,1.8,1219.7,126.2,1.8
+Uttar Pradesh,Bareilly,2025,Rabi,Mustard,16677,23514.6,1.41,1153.1,216.6,1.41
+Uttar Pradesh,Aligarh,2024,Rabi,Wheat,38396,149744.4,3.9,475.3,186.6,3.9
+Uttar Pradesh,Aligarh,2025,Rabi,Wheat,44124,148256.6,3.36,649.8,175.0,3.36
+Uttar Pradesh,Aligarh,2024,Kharif,Rice,30559,95344.1,3.12,1196.0,192.4,3.12
+Uttar Pradesh,Aligarh,2025,Kharif,Rice,17440,57203.2,3.28,668.2,119.5,3.28
+Uttar Pradesh,Aligarh,2024,Kharif,Maize,32863,155113.4,4.72,768.3,156.3,4.72
+Uttar Pradesh,Aligarh,2025,Kharif,Maize,41150,159250.5,3.87,1044.5,132.5,3.87
+Uttar Pradesh,Aligarh,2024,Rabi,Potato,17411,423261.4,24.31,626.0,195.1,24.31
+Uttar Pradesh,Aligarh,2025,Rabi,Potato,44637,827123.6,18.53,726.0,188.9,18.53
+Uttar Pradesh,Aligarh,2024,Whole Year,Sugarcane,28678,1917697.9,66.87,711.6,131.4,66.87
+Uttar Pradesh,Aligarh,2025,Whole Year,Sugarcane,22374,1729062.7,77.28,694.1,167.8,77.28
+Uttar Pradesh,Aligarh,2024,Kharif,Cotton,33367,92092.9,2.76,495.3,195.1,2.76
+Uttar Pradesh,Aligarh,2025,Kharif,Cotton,8869,24833.2,2.8,756.7,152.2,2.8
+Uttar Pradesh,Aligarh,2024,Rabi,Mustard,18645,26848.8,1.44,1239.2,123.3,1.44
+Uttar Pradesh,Aligarh,2025,Rabi,Mustard,38703,55345.3,1.43,471.9,163.6,1.43
+Madhya Pradesh,Indore,2024,Rabi,Wheat,10134,38002.5,3.75,917.4,128.5,3.75
+Madhya Pradesh,Indore,2025,Rabi,Wheat,12292,50028.4,4.07,506.8,160.3,4.07
+Madhya Pradesh,Indore,2024,Kharif,Rice,38774,131056.1,3.38,783.8,162.1,3.38
+Madhya Pradesh,Indore,2025,Kharif,Rice,26089,86093.7,3.3,1103.4,151.9,3.3
+Madhya Pradesh,Indore,2024,Kharif,Maize,9907,39231.7,3.96,1049.7,201.9,3.96
+Madhya Pradesh,Indore,2025,Kharif,Maize,19161,88715.4,4.63,580.4,176.4,4.63
+Madhya Pradesh,Indore,2024,Rabi,Potato,13086,274151.7,20.95,599.4,189.8,20.95
+Madhya Pradesh,Indore,2025,Rabi,Potato,42896,790573.3,18.43,544.5,150.9,18.43
+Madhya Pradesh,Indore,2024,Whole Year,Sugarcane,42714,3561066.2,83.37,1140.3,158.3,83.37
+Madhya Pradesh,Indore,2025,Whole Year,Sugarcane,39898,2816798.8,70.6,661.1,148.7,70.6
+Madhya Pradesh,Indore,2024,Kharif,Cotton,44346,94900.4,2.14,1016.8,164.2,2.14
+Madhya Pradesh,Indore,2025,Kharif,Cotton,31411,57796.2,1.84,696.9,213.4,1.84
+Madhya Pradesh,Indore,2024,Rabi,Mustard,9989,20477.4,2.05,818.5,113.6,2.05
+Madhya Pradesh,Indore,2025,Rabi,Mustard,11569,22096.8,1.91,1228.8,154.4,1.91
+Madhya Pradesh,Ujjain,2024,Rabi,Wheat,19859,89365.5,4.5,1011.4,169.2,4.5
+Madhya Pradesh,Ujjain,2025,Rabi,Wheat,15702,54014.9,3.44,495.3,190.2,3.44
+Madhya Pradesh,Ujjain,2024,Kharif,Rice,9522,27613.8,2.9,899.1,138.8,2.9
+Madhya Pradesh,Ujjain,2025,Kharif,Rice,44604,130689.7,2.93,1184.2,117.6,2.93
+Madhya Pradesh,Ujjain,2024,Kharif,Maize,11946,48500.8,4.06,961.3,199.2,4.06
+Madhya Pradesh,Ujjain,2025,Kharif,Maize,14460,67672.8,4.68,538.4,174.9,4.68
+Madhya Pradesh,Ujjain,2024,Rabi,Potato,27870,629583.3,22.59,1142.7,141.1,22.59
+Madhya Pradesh,Ujjain,2025,Rabi,Potato,8208,172942.6,21.07,1001.5,150.7,21.07
+Madhya Pradesh,Ujjain,2024,Whole Year,Sugarcane,29163,2011372.1,68.97,499.7,159.1,68.97
+Madhya Pradesh,Ujjain,2025,Whole Year,Sugarcane,8146,582927.8,71.56,662.1,178.7,71.56
+Madhya Pradesh,Ujjain,2024,Kharif,Cotton,20764,47964.8,2.31,988.9,180.4,2.31
+Madhya Pradesh,Ujjain,2025,Kharif,Cotton,21146,38062.8,1.8,596.6,176.0,1.8
+Madhya Pradesh,Ujjain,2024,Rabi,Mustard,23889,34400.2,1.44,1027.0,160.3,1.44
+Madhya Pradesh,Ujjain,2025,Rabi,Mustard,39019,75306.7,1.93,1160.5,211.4,1.93
+Madhya Pradesh,Sehore,2024,Rabi,Wheat,6604,29057.6,4.4,994.2,140.4,4.4
+Madhya Pradesh,Sehore,2025,Rabi,Wheat,34759,144249.9,4.15,978.2,150.2,4.15
+Madhya Pradesh,Sehore,2024,Kharif,Rice,13555,56524.3,4.17,1004.8,210.5,4.17
+Madhya Pradesh,Sehore,2025,Kharif,Rice,42705,133666.6,3.13,965.8,210.9,3.13
+Madhya Pradesh,Sehore,2024,Kharif,Maize,8622,42592.7,4.94,638.5,175.1,4.94
+Madhya Pradesh,Sehore,2025,Kharif,Maize,39805,128968.2,3.24,1204.8,182.0,3.24
+Madhya Pradesh,Sehore,2024,Rabi,Potato,41022,967709.0,23.59,884.0,112.7,23.59
+Madhya Pradesh,Sehore,2025,Rabi,Potato,31301,743085.7,23.74,825.8,135.7,23.74
+Madhya Pradesh,Sehore,2024,Whole Year,Sugarcane,13235,997786.7,75.39,486.4,165.2,75.39
+Madhya Pradesh,Sehore,2025,Whole Year,Sugarcane,9204,686066.2,74.54,1049.3,196.1,74.54
+Madhya Pradesh,Sehore,2024,Kharif,Cotton,12841,23370.6,1.82,965.9,181.4,1.82
+Madhya Pradesh,Sehore,2025,Kharif,Cotton,44441,110213.7,2.48,625.5,205.9,2.48
+Madhya Pradesh,Sehore,2024,Rabi,Mustard,28699,43622.5,1.52,781.2,135.0,1.52
+Madhya Pradesh,Sehore,2025,Rabi,Mustard,23348,33387.6,1.43,1086.9,191.9,1.43
+Madhya Pradesh,Bhopal,2024,Rabi,Wheat,14544,67629.6,4.65,852.9,152.6,4.65
+Madhya Pradesh,Bhopal,2025,Rabi,Wheat,30395,129482.7,4.26,1220.1,196.0,4.26
+Madhya Pradesh,Bhopal,2024,Kharif,Rice,25506,92331.7,3.62,526.5,119.5,3.62
+Madhya Pradesh,Bhopal,2025,Kharif,Rice,24006,87862.0,3.66,1149.0,176.6,3.66
+Madhya Pradesh,Bhopal,2024,Kharif,Maize,13107,55966.9,4.27,1187.4,145.7,4.27
+Madhya Pradesh,Bhopal,2025,Kharif,Maize,13779,52773.6,3.83,1157.0,112.5,3.83
+Madhya Pradesh,Bhopal,2024,Rabi,Potato,35798,657251.3,18.36,874.6,165.8,18.36
+Madhya Pradesh,Bhopal,2025,Rabi,Potato,22507,451490.4,20.06,888.1,154.4,20.06
+Madhya Pradesh,Bhopal,2024,Whole Year,Sugarcane,13059,1023303.2,78.36,614.2,139.6,78.36
+Madhya Pradesh,Bhopal,2025,Whole Year,Sugarcane,25143,1719781.2,68.4,932.3,174.9,68.4
+Madhya Pradesh,Bhopal,2024,Kharif,Cotton,37916,71282.1,1.88,470.5,110.3,1.88
+Madhya Pradesh,Bhopal,2025,Kharif,Cotton,33150,64311.0,1.94,756.7,181.2,1.94
+Madhya Pradesh,Bhopal,2024,Rabi,Mustard,22476,41580.6,1.85,593.7,214.5,1.85
+Madhya Pradesh,Bhopal,2025,Rabi,Mustard,42226,77695.8,1.84,657.4,188.2,1.84
+Madhya Pradesh,Gwalior,2024,Rabi,Wheat,12952,43130.2,3.33,1075.8,215.7,3.33
+Madhya Pradesh,Gwalior,2025,Rabi,Wheat,12083,52077.7,4.31,760.5,164.4,4.31
+Madhya Pradesh,Gwalior,2024,Kharif,Rice,12499,39121.9,3.13,652.6,171.7,3.13
+Madhya Pradesh,Gwalior,2025,Kharif,Rice,22723,73622.5,3.24,987.3,196.9,3.24
+Madhya Pradesh,Gwalior,2024,Kharif,Maize,37193,178154.5,4.79,926.0,130.6,4.79
+Madhya Pradesh,Gwalior,2025,Kharif,Maize,13619,58289.3,4.28,1132.6,124.5,4.28
+Madhya Pradesh,Gwalior,2024,Rabi,Potato,11733,238883.9,20.36,876.4,163.9,20.36
+Madhya Pradesh,Gwalior,2025,Rabi,Potato,22300,434181.0,19.47,645.2,176.9,19.47
+Madhya Pradesh,Gwalior,2024,Whole Year,Sugarcane,38646,3067719.5,79.38,804.3,201.6,79.38
+Madhya Pradesh,Gwalior,2025,Whole Year,Sugarcane,17245,1398569.5,81.1,1137.6,127.0,81.1
+Madhya Pradesh,Gwalior,2024,Kharif,Cotton,22391,51947.1,2.32,879.5,209.4,2.32
+Madhya Pradesh,Gwalior,2025,Kharif,Cotton,33396,68461.8,2.05,1147.2,123.3,2.05
+Madhya Pradesh,Gwalior,2024,Rabi,Mustard,33371,47720.5,1.43,1136.4,213.1,1.43
+Madhya Pradesh,Gwalior,2025,Rabi,Mustard,22722,41808.5,1.84,578.2,171.5,1.84
+Maharashtra,Nashik,2024,Rabi,Wheat,13489,56518.9,4.19,1001.2,137.0,4.19
+Maharashtra,Nashik,2025,Rabi,Wheat,38773,163622.1,4.22,482.7,148.6,4.22
+Maharashtra,Nashik,2024,Kharif,Rice,41182,116956.9,2.84,593.7,185.9,2.84
+Maharashtra,Nashik,2025,Kharif,Rice,30790,118233.6,3.84,926.6,134.8,3.84
+Maharashtra,Nashik,2024,Kharif,Maize,36671,188122.2,5.13,729.4,216.3,5.13
+Maharashtra,Nashik,2025,Kharif,Maize,10428,46508.9,4.46,741.7,197.9,4.46
+Maharashtra,Nashik,2024,Rabi,Potato,34877,721605.1,20.69,638.5,144.1,20.69
+Maharashtra,Nashik,2025,Rabi,Potato,44410,1089821.4,24.54,894.1,174.1,24.54
+Maharashtra,Nashik,2024,Whole Year,Sugarcane,44368,2993952.6,67.48,918.5,178.3,67.48
+Maharashtra,Nashik,2025,Whole Year,Sugarcane,33256,2655159.0,79.84,768.6,216.6,79.84
+Maharashtra,Nashik,2024,Kharif,Cotton,6188,16088.8,2.6,1238.9,147.1,2.6
+Maharashtra,Nashik,2025,Kharif,Cotton,7865,21471.5,2.73,888.0,112.3,2.73
+Maharashtra,Nashik,2024,Rabi,Mustard,12169,25433.2,2.09,602.6,208.5,2.09
+Maharashtra,Nashik,2025,Rabi,Mustard,26001,41601.6,1.6,673.5,143.9,1.6
+Maharashtra,Pune,2024,Rabi,Wheat,20722,72734.2,3.51,892.4,172.2,3.51
+Maharashtra,Pune,2025,Rabi,Wheat,43748,185054.0,4.23,660.3,139.0,4.23
+Maharashtra,Pune,2024,Kharif,Rice,10027,42013.1,4.19,497.5,200.7,4.19
+Maharashtra,Pune,2025,Kharif,Rice,24523,89263.7,3.64,1041.4,130.5,3.64
+Maharashtra,Pune,2024,Kharif,Maize,20642,64196.6,3.11,1022.3,197.7,3.11
+Maharashtra,Pune,2025,Kharif,Maize,5552,19765.1,3.56,1178.4,201.6,3.56
+Maharashtra,Pune,2024,Rabi,Potato,17589,362861.1,20.63,899.0,181.7,20.63
+Maharashtra,Pune,2025,Rabi,Potato,9990,248151.6,24.84,795.2,169.1,24.84
+Maharashtra,Pune,2024,Whole Year,Sugarcane,15450,1296873.0,83.94,969.1,161.5,83.94
+Maharashtra,Pune,2025,Whole Year,Sugarcane,44621,3536214.2,79.25,1217.8,150.7,79.25
+Maharashtra,Pune,2024,Kharif,Cotton,5686,15636.5,2.75,847.2,164.4,2.75
+Maharashtra,Pune,2025,Kharif,Cotton,9123,16695.1,1.83,1017.7,196.9,1.83
+Maharashtra,Pune,2024,Rabi,Mustard,34325,59725.5,1.74,677.0,195.1,1.74
+Maharashtra,Pune,2025,Rabi,Mustard,25220,50440.0,2.0,1142.6,152.1,2.0
+Maharashtra,Nagpur,2024,Rabi,Wheat,25155,103638.6,4.12,550.2,139.8,4.12
+Maharashtra,Nagpur,2025,Rabi,Wheat,39864,174604.3,4.38,1082.3,152.2,4.38
+Maharashtra,Nagpur,2024,Kharif,Rice,16867,53468.4,3.17,593.4,128.6,3.17
+Maharashtra,Nagpur,2025,Kharif,Rice,44040,125514.0,2.85,694.0,139.3,2.85
+Maharashtra,Nagpur,2024,Kharif,Maize,21110,85495.5,4.05,1175.2,114.2,4.05
+Maharashtra,Nagpur,2025,Kharif,Maize,23413,118235.6,5.05,718.0,170.1,5.05
+Maharashtra,Nagpur,2024,Rabi,Potato,37248,722611.2,19.4,743.2,114.4,19.4
+Maharashtra,Nagpur,2025,Rabi,Potato,6246,160334.8,25.67,733.6,120.9,25.67
+Maharashtra,Nagpur,2024,Whole Year,Sugarcane,10723,732273.7,68.29,1006.4,178.9,68.29
+Maharashtra,Nagpur,2025,Whole Year,Sugarcane,10296,707747.0,68.74,746.7,119.7,68.74
+Maharashtra,Nagpur,2024,Kharif,Cotton,12395,30367.8,2.45,981.6,156.2,2.45
+Maharashtra,Nagpur,2025,Kharif,Cotton,6230,15014.3,2.41,685.9,115.9,2.41
+Maharashtra,Nagpur,2024,Rabi,Mustard,23314,47327.4,2.03,602.0,219.0,2.03
+Maharashtra,Nagpur,2025,Rabi,Mustard,43749,77873.2,1.78,681.9,183.3,1.78
+Maharashtra,Ahmednagar,2024,Rabi,Wheat,19820,83442.2,4.21,548.3,128.7,4.21
+Maharashtra,Ahmednagar,2025,Rabi,Wheat,21542,97800.7,4.54,678.5,141.2,4.54
+Maharashtra,Ahmednagar,2024,Kharif,Rice,36046,148870.0,4.13,1034.7,174.8,4.13
+Maharashtra,Ahmednagar,2025,Kharif,Rice,43069,188211.5,4.37,772.2,113.2,4.37
+Maharashtra,Ahmednagar,2024,Kharif,Maize,18788,71770.2,3.82,619.4,205.7,3.82
+Maharashtra,Ahmednagar,2025,Kharif,Maize,33957,131413.6,3.87,829.7,148.0,3.87
+Maharashtra,Ahmednagar,2024,Rabi,Potato,6830,175394.4,25.68,688.2,193.4,25.68
+Maharashtra,Ahmednagar,2025,Rabi,Potato,14395,329645.5,22.9,956.2,146.1,22.9
+Maharashtra,Ahmednagar,2024,Whole Year,Sugarcane,38419,3128843.4,81.44,505.4,119.1,81.44
+Maharashtra,Ahmednagar,2025,Whole Year,Sugarcane,44921,3663307.5,81.55,695.6,139.8,81.55
+Maharashtra,Ahmednagar,2024,Kharif,Cotton,27570,52934.4,1.92,768.3,145.1,1.92
+Maharashtra,Ahmednagar,2025,Kharif,Cotton,41386,90635.3,2.19,1239.4,176.1,2.19
+Maharashtra,Ahmednagar,2024,Rabi,Mustard,31762,58759.7,1.85,801.3,215.5,1.85
+Maharashtra,Ahmednagar,2025,Rabi,Mustard,36543,66142.8,1.81,1092.9,156.3,1.81
+Maharashtra,Solapur,2024,Rabi,Wheat,20064,83065.0,4.14,767.1,134.2,4.14
+Maharashtra,Solapur,2025,Rabi,Wheat,22731,95697.5,4.21,968.8,137.3,4.21
+Maharashtra,Solapur,2024,Kharif,Rice,37907,124335.0,3.28,746.6,130.4,3.28
+Maharashtra,Solapur,2025,Kharif,Rice,30906,92718.0,3.0,977.4,133.9,3.0
+Maharashtra,Solapur,2024,Kharif,Maize,19749,94202.7,4.77,531.3,187.0,4.77
+Maharashtra,Solapur,2025,Kharif,Maize,28879,105408.3,3.65,675.7,211.9,3.65
+Maharashtra,Solapur,2024,Rabi,Potato,9740,203566.0,20.9,1105.3,212.6,20.9
+Maharashtra,Solapur,2025,Rabi,Potato,5767,144059.7,24.98,1237.4,210.6,24.98
+Maharashtra,Solapur,2024,Whole Year,Sugarcane,24440,1976951.6,80.89,1189.2,191.0,80.89
+Maharashtra,Solapur,2025,Whole Year,Sugarcane,22597,1918711.3,84.91,457.8,194.0,84.91
+Maharashtra,Solapur,2024,Kharif,Cotton,6151,16423.2,2.67,988.9,199.2,2.67
+Maharashtra,Solapur,2025,Kharif,Cotton,37311,85442.2,2.29,1050.8,144.7,2.29
+Maharashtra,Solapur,2024,Rabi,Mustard,6975,10462.5,1.5,1187.4,175.6,1.5
+Maharashtra,Solapur,2025,Rabi,Mustard,6104,9400.2,1.54,812.7,153.1,1.54
+Gujarat,Rajkot,2024,Rabi,Wheat,24160,78761.6,3.26,741.4,144.4,3.26
+Gujarat,Rajkot,2025,Rabi,Wheat,40530,145908.0,3.6,838.7,180.1,3.6
+Gujarat,Rajkot,2024,Kharif,Rice,9143,37760.6,4.13,997.3,164.4,4.13
+Gujarat,Rajkot,2025,Kharif,Rice,30660,105163.8,3.43,1028.8,210.6,3.43
+Gujarat,Rajkot,2024,Kharif,Maize,6179,25704.6,4.16,558.6,174.2,4.16
+Gujarat,Rajkot,2025,Kharif,Maize,25864,88454.9,3.42,1107.6,164.1,3.42
+Gujarat,Rajkot,2024,Rabi,Potato,17972,398259.5,22.16,1045.0,166.1,22.16
+Gujarat,Rajkot,2025,Rabi,Potato,25768,548343.0,21.28,1101.2,169.3,21.28
+Gujarat,Rajkot,2024,Whole Year,Sugarcane,40285,2755494.0,68.4,917.1,193.8,68.4
+Gujarat,Rajkot,2025,Whole Year,Sugarcane,17989,1367523.8,76.02,1177.2,166.2,76.02
+Gujarat,Rajkot,2024,Kharif,Cotton,25551,50080.0,1.96,937.8,203.1,1.96
+Gujarat,Rajkot,2025,Kharif,Cotton,35421,91032.0,2.57,477.8,178.8,2.57
+Gujarat,Rajkot,2024,Rabi,Mustard,6046,12092.0,2.0,1089.0,219.7,2.0
+Gujarat,Rajkot,2025,Rabi,Mustard,13393,21027.0,1.57,848.7,198.8,1.57
+Gujarat,Junagadh,2024,Rabi,Wheat,5677,21515.8,3.79,1057.5,193.4,3.79
+Gujarat,Junagadh,2025,Rabi,Wheat,37673,151068.7,4.01,1117.3,201.3,4.01
+Gujarat,Junagadh,2024,Kharif,Rice,33180,124093.2,3.74,1126.0,116.3,3.74
+Gujarat,Junagadh,2025,Kharif,Rice,21138,62568.5,2.96,481.5,132.0,2.96
+Gujarat,Junagadh,2024,Kharif,Maize,7574,32568.2,4.3,1151.4,171.9,4.3
+Gujarat,Junagadh,2025,Kharif,Maize,33869,134121.2,3.96,565.2,166.8,3.96
+Gujarat,Junagadh,2024,Rabi,Potato,13559,326771.9,24.1,603.1,145.9,24.1
+Gujarat,Junagadh,2025,Rabi,Potato,29718,580689.7,19.54,491.1,111.7,19.54
+Gujarat,Junagadh,2024,Whole Year,Sugarcane,13480,984040.0,73.0,496.7,151.6,73.0
+Gujarat,Junagadh,2025,Whole Year,Sugarcane,17922,1407773.1,78.55,935.4,139.4,78.55
+Gujarat,Junagadh,2024,Kharif,Cotton,22451,49167.7,2.19,774.1,192.7,2.19
+Gujarat,Junagadh,2025,Kharif,Cotton,23484,56361.6,2.4,954.5,160.2,2.4
+Gujarat,Junagadh,2024,Rabi,Mustard,7480,11220.0,1.5,1212.3,128.7,1.5
+Gujarat,Junagadh,2025,Rabi,Mustard,30537,55272.0,1.81,1183.3,121.5,1.81
+Gujarat,Ahmedabad,2024,Rabi,Wheat,8209,38418.1,4.68,551.8,116.1,4.68
+Gujarat,Ahmedabad,2025,Rabi,Wheat,17080,56705.6,3.32,1030.7,184.8,3.32
+Gujarat,Ahmedabad,2024,Kharif,Rice,32389,139596.6,4.31,559.0,212.1,4.31
+Gujarat,Ahmedabad,2025,Kharif,Rice,34357,141550.8,4.12,1077.3,161.4,4.12
+Gujarat,Ahmedabad,2024,Kharif,Maize,33570,144686.7,4.31,952.3,182.3,4.31
+Gujarat,Ahmedabad,2025,Kharif,Maize,41219,195790.2,4.75,972.1,129.4,4.75
+Gujarat,Ahmedabad,2024,Rabi,Potato,39807,866200.3,21.76,1197.3,114.7,21.76
+Gujarat,Ahmedabad,2025,Rabi,Potato,26405,587511.2,22.25,484.8,135.1,22.25
+Gujarat,Ahmedabad,2024,Whole Year,Sugarcane,28478,2066078.9,72.55,1126.4,127.5,72.55
+Gujarat,Ahmedabad,2025,Whole Year,Sugarcane,42086,3504080.4,83.26,578.1,173.7,83.26
+Gujarat,Ahmedabad,2024,Kharif,Cotton,28299,61408.8,2.17,671.5,122.6,2.17
+Gujarat,Ahmedabad,2025,Kharif,Cotton,34911,67029.1,1.92,942.7,133.0,1.92
+Gujarat,Ahmedabad,2024,Rabi,Mustard,33122,50676.7,1.53,594.3,110.4,1.53
+Gujarat,Ahmedabad,2025,Rabi,Mustard,44780,94038.0,2.1,495.6,116.7,2.1
+Gujarat,Surat,2024,Rabi,Wheat,14556,63755.3,4.38,1166.3,177.6,4.38
+Gujarat,Surat,2025,Rabi,Wheat,5616,26114.4,4.65,942.3,176.5,4.65
+Gujarat,Surat,2024,Kharif,Rice,12106,40676.2,3.36,457.6,153.0,3.36
+Gujarat,Surat,2025,Kharif,Rice,41448,132219.1,3.19,806.2,154.8,3.19
+Gujarat,Surat,2024,Kharif,Maize,43858,153064.4,3.49,966.8,168.6,3.49
+Gujarat,Surat,2025,Kharif,Maize,42879,182235.8,4.25,1075.5,121.3,4.25
+Gujarat,Surat,2024,Rabi,Potato,41259,975362.8,23.64,506.5,188.5,23.64
+Gujarat,Surat,2025,Rabi,Potato,8504,164892.6,19.39,1191.5,149.7,19.39
+Gujarat,Surat,2024,Whole Year,Sugarcane,40145,3277839.2,81.65,932.0,211.4,81.65
+Gujarat,Surat,2025,Whole Year,Sugarcane,6746,464462.1,68.85,1186.4,115.0,68.85
+Gujarat,Surat,2024,Kharif,Cotton,24691,66665.7,2.7,1239.8,209.1,2.7
+Gujarat,Surat,2025,Kharif,Cotton,12599,29985.6,2.38,750.6,180.9,2.38
+Gujarat,Surat,2024,Rabi,Mustard,23551,38623.6,1.64,999.0,126.3,1.64
+Gujarat,Surat,2025,Rabi,Mustard,28655,58169.6,2.03,620.2,165.3,2.03
+Gujarat,Vadodara,2024,Rabi,Wheat,15399,70835.4,4.6,944.8,150.1,4.6
+Gujarat,Vadodara,2025,Rabi,Wheat,20937,73279.5,3.5,955.2,132.3,3.5
+Gujarat,Vadodara,2024,Kharif,Rice,12421,38132.5,3.07,686.5,116.3,3.07
+Gujarat,Vadodara,2025,Kharif,Rice,41854,138536.7,3.31,930.2,146.1,3.31
+Gujarat,Vadodara,2024,Kharif,Maize,16984,67086.8,3.95,721.7,174.7,3.95
+Gujarat,Vadodara,2025,Kharif,Maize,34653,158710.7,4.58,756.2,208.3,4.58
+Gujarat,Vadodara,2024,Rabi,Potato,38180,850268.6,22.27,458.1,167.4,22.27
+Gujarat,Vadodara,2025,Rabi,Potato,15912,361679.8,22.73,862.9,183.2,22.73
+Gujarat,Vadodara,2024,Whole Year,Sugarcane,44647,3435140.2,76.94,791.3,194.2,76.94
+Gujarat,Vadodara,2025,Whole Year,Sugarcane,11035,812617.4,73.64,1099.9,219.3,73.64
+Gujarat,Vadodara,2024,Kharif,Cotton,34481,96546.8,2.8,559.1,184.8,2.8
+Gujarat,Vadodara,2025,Kharif,Cotton,12670,26860.4,2.12,863.6,135.2,2.12
+Gujarat,Vadodara,2024,Rabi,Mustard,31552,51745.3,1.64,750.4,207.8,1.64
+Gujarat,Vadodara,2025,Rabi,Mustard,37313,70521.6,1.89,1148.4,134.9,1.89
+West Bengal,Burdwan,2024,Rabi,Wheat,5464,20599.3,3.77,606.8,121.2,3.77
+West Bengal,Burdwan,2025,Rabi,Wheat,7759,36932.8,4.76,1130.5,182.0,4.76
+West Bengal,Burdwan,2024,Kharif,Rice,6759,25211.1,3.73,663.4,130.5,3.73
+West Bengal,Burdwan,2025,Kharif,Rice,10137,33959.0,3.35,578.9,145.8,3.35
+West Bengal,Burdwan,2024,Kharif,Maize,43252,171277.9,3.96,500.7,178.5,3.96
+West Bengal,Burdwan,2025,Kharif,Maize,26082,87113.9,3.34,729.8,122.6,3.34
+West Bengal,Burdwan,2024,Rabi,Potato,40341,738240.3,18.3,1142.9,120.0,18.3
+West Bengal,Burdwan,2025,Rabi,Potato,13893,257298.4,18.52,593.6,130.8,18.52
+West Bengal,Burdwan,2024,Whole Year,Sugarcane,41139,2935267.6,71.35,623.7,183.6,71.35
+West Bengal,Burdwan,2025,Whole Year,Sugarcane,8947,750027.0,83.83,921.9,192.7,83.83
+West Bengal,Burdwan,2024,Kharif,Cotton,15122,40829.4,2.7,804.8,171.3,2.7
+West Bengal,Burdwan,2025,Kharif,Cotton,17039,41915.9,2.46,1163.6,110.4,2.46
+West Bengal,Burdwan,2024,Rabi,Mustard,26557,44084.6,1.66,1082.7,177.5,1.66
+West Bengal,Burdwan,2025,Rabi,Mustard,31565,52397.9,1.66,845.7,169.1,1.66
+West Bengal,Hooghly,2024,Rabi,Wheat,41709,156825.8,3.76,842.7,144.1,3.76
+West Bengal,Hooghly,2025,Rabi,Wheat,27939,93036.9,3.33,1042.7,153.7,3.33
+West Bengal,Hooghly,2024,Kharif,Rice,44785,131220.1,2.93,1245.0,183.9,2.93
+West Bengal,Hooghly,2025,Kharif,Rice,16284,46083.7,2.83,827.2,210.0,2.83
+West Bengal,Hooghly,2024,Kharif,Maize,10555,43169.9,4.09,803.1,119.7,4.09
+West Bengal,Hooghly,2025,Kharif,Maize,5497,22757.6,4.14,1047.6,209.6,4.14
+West Bengal,Hooghly,2024,Rabi,Potato,12508,308072.0,24.63,616.8,201.0,24.63
+West Bengal,Hooghly,2025,Rabi,Potato,5279,97080.8,18.39,923.3,202.5,18.39
+West Bengal,Hooghly,2024,Whole Year,Sugarcane,12724,997052.6,78.36,955.1,209.6,78.36
+West Bengal,Hooghly,2025,Whole Year,Sugarcane,19234,1354458.3,70.42,1221.3,172.7,70.42
+West Bengal,Hooghly,2024,Kharif,Cotton,42433,104385.2,2.46,1183.8,162.0,2.46
+West Bengal,Hooghly,2025,Kharif,Cotton,33862,70433.0,2.08,574.0,160.8,2.08
+West Bengal,Hooghly,2024,Rabi,Mustard,17273,33855.1,1.96,619.3,188.8,1.96
+West Bengal,Hooghly,2025,Rabi,Mustard,35862,69213.7,1.93,718.3,188.2,1.93
+West Bengal,Murshidabad,2024,Rabi,Wheat,27808,89541.8,3.22,1104.8,135.4,3.22
+West Bengal,Murshidabad,2025,Rabi,Wheat,28438,130246.0,4.58,605.5,202.2,4.58
+West Bengal,Murshidabad,2024,Kharif,Rice,23931,101228.1,4.23,833.8,139.2,4.23
+West Bengal,Murshidabad,2025,Kharif,Rice,20225,66944.8,3.31,595.6,189.4,3.31
+West Bengal,Murshidabad,2024,Kharif,Maize,25345,125964.6,4.97,1005.3,148.5,4.97
+West Bengal,Murshidabad,2025,Kharif,Maize,19285,84661.1,4.39,838.4,130.6,4.39
+West Bengal,Murshidabad,2024,Rabi,Potato,34508,678427.3,19.66,1154.6,204.0,19.66
+West Bengal,Murshidabad,2025,Rabi,Potato,22645,537592.3,23.74,501.6,164.1,23.74
+West Bengal,Murshidabad,2024,Whole Year,Sugarcane,5286,433240.6,81.96,673.0,215.1,81.96
+West Bengal,Murshidabad,2025,Whole Year,Sugarcane,7214,610665.1,84.65,576.4,220.0,84.65
+West Bengal,Murshidabad,2024,Kharif,Cotton,18486,49727.3,2.69,499.5,205.0,2.69
+West Bengal,Murshidabad,2025,Kharif,Cotton,32906,77658.2,2.36,1165.1,111.0,2.36
+West Bengal,Murshidabad,2024,Rabi,Mustard,5121,8500.9,1.66,838.8,138.3,1.66
+West Bengal,Murshidabad,2025,Rabi,Mustard,7590,15104.1,1.99,601.4,174.4,1.99
+West Bengal,Nadia,2024,Rabi,Wheat,30958,129404.4,4.18,814.4,181.3,4.18
+West Bengal,Nadia,2025,Rabi,Wheat,8793,36842.7,4.19,1119.1,180.4,4.19
+West Bengal,Nadia,2024,Kharif,Rice,17635,74596.1,4.23,908.0,113.5,4.23
+West Bengal,Nadia,2025,Kharif,Rice,32063,92341.4,2.88,744.2,161.7,2.88
+West Bengal,Nadia,2024,Kharif,Maize,44633,185673.3,4.16,533.6,178.7,4.16
+West Bengal,Nadia,2025,Kharif,Maize,33769,116165.4,3.44,871.7,126.8,3.44
+West Bengal,Nadia,2024,Rabi,Potato,11679,240353.8,20.58,1155.1,214.2,20.58
+West Bengal,Nadia,2025,Rabi,Potato,15480,337928.4,21.83,719.6,120.0,21.83
+West Bengal,Nadia,2024,Whole Year,Sugarcane,31476,2338352.0,74.29,1234.6,197.9,74.29
+West Bengal,Nadia,2025,Whole Year,Sugarcane,9126,755450.3,82.78,1075.1,208.8,82.78
+West Bengal,Nadia,2024,Kharif,Cotton,27405,68512.5,2.5,681.7,188.8,2.5
+West Bengal,Nadia,2025,Kharif,Cotton,27359,64567.2,2.36,827.8,209.8,2.36
+West Bengal,Nadia,2024,Rabi,Mustard,8960,13619.2,1.52,696.7,200.2,1.52
+West Bengal,Nadia,2025,Rabi,Mustard,26799,50650.1,1.89,1103.3,171.8,1.89

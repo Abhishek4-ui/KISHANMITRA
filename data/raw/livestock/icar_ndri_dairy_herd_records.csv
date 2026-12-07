@@ -1,0 +1,6 @@
+cattle_id,species,breed,age_years,lactation_stage,daily_milk_yield_litres,fat_pct,snf_pct,somatic_cell_count,bcs_score,health_status
+NDRI-COW-101,Cattle,Murrah Cross,4.5,Early Lactation (Day 45),22.4,4.35,8.75,140000,3.25,Healthy - High Producer
+NDRI-COW-102,Cattle,Sahiwal (Indigenous),5.2,Mid Lactation (Day 120),14.8,5.1,9.15,115000,3.5,Healthy - High Fat A2 Milk
+NDRI-COW-103,Cattle,Gir,6.0,Late Lactation (Day 240),11.2,4.8,8.9,160000,3.0,Healthy
+NDRI-BUF-201,Buffalo,Murrah,5.8,Early Lactation (Day 30),18.5,7.4,9.6,130000,3.75,Healthy - Premium Fat
+NDRI-COW-104,Cattle,HF Crossbred,3.8,Early Lactation (Day 50),26.8,3.7,8.45,420000,2.75,Alert: Sub-clinical Mastitis Risk (Elevated SCC)

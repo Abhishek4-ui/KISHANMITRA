@@ -1,0 +1,57 @@
+{
+  "dataset_id": "weed_taxonomy_database",
+  "filename": "weed_taxonomy_database.csv",
+  "total_rows": 5,
+  "total_columns": 6,
+  "columns": [
+    "weed_name",
+    "botanical_name",
+    "weed_type",
+    "habitat",
+    "severity_index",
+    "herbicide_solution"
+  ],
+  "missing_values": {
+    "weed_name": 0,
+    "botanical_name": 0,
+    "weed_type": 0,
+    "habitat": 0,
+    "severity_index": 0,
+    "herbicide_solution": 0
+  },
+  "missing_percentages": {
+    "weed_name": 0.0,
+    "botanical_name": 0.0,
+    "weed_type": 0.0,
+    "habitat": 0.0,
+    "severity_index": 0.0,
+    "herbicide_solution": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {},
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "weed_name": {
+      "Parthenium / Carrot Grass": 1,
+      "Gulli Danda / Phalaris": 1,
+      "Motha / Nut Grass": 1,
+      "Bathua / Pigweed": 1,
+      "Jangli Dhan / Barnyard Grass": 1
+    },
+    "botanical_name": {
+      "Parthenium hysterophorus": 1,
+      "Phalaris minor": 1,
+      "Cyperus rotundus": 1,
+      "Chenopodium album": 1,
+      "Echinochloa crus-galli": 1
+    },
+    "weed_type": {
+      "Narrow-leaf Grass": 2,
+      "Broadleaf Herbaceous": 1,
+      "Perennial Sedge": 1,
+      "Broadleaf Annual": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

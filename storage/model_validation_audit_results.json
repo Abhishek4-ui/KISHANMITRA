@@ -1,0 +1,93 @@
+{
+  "crop_recommendation": {
+    "model_name": "Random Forest Crop & Fertility Classifier",
+    "algorithm": "RandomForestClassifier(n_estimators=100)",
+    "train_samples": 240,
+    "test_samples": 60,
+    "measured_accuracy": 0.9833,
+    "measured_precision": 0.9839,
+    "measured_recall": 0.9833,
+    "measured_f1_score": 0.983,
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        8
+      ]
+    ],
+    "classes": [
+      "High",
+      "Low-Medium",
+      "Medium",
+      "Medium-High"
+    ],
+    "artifact_saved": "/Users/abhishekkumar/Desktop/KISHANMITRA/ai_engine/models_data/crop_recommender.joblib",
+    "artifact_size_bytes": 268857
+  },
+  "yield_prediction": {
+    "model_name": "Gradient Boosting Yield Regressor",
+    "algorithm": "GradientBoostingRegressor(n_estimators=100)",
+    "train_samples": 320,
+    "test_samples": 80,
+    "measured_r2": 0.9376,
+    "measured_mae_quintals": 0.837,
+    "measured_rmse_quintals": 1.002,
+    "artifact_saved": "/Users/abhishekkumar/Desktop/KISHANMITRA/ai_engine/models_data/yield_predictor.joblib",
+    "artifact_size_bytes": 241576
+  },
+  "mandi_forecasting": {
+    "model_name": "SARIMA-XGBoost Hybrid Mandi Forecaster",
+    "algorithm": "Time-Series Lag Regressor (RandomForestRegressor)",
+    "split_method": "Temporal Sequential Split (shuffle=False)",
+    "train_samples": 66,
+    "test_samples": 17,
+    "measured_mape_percent": 0.57,
+    "measured_mae_inr_qtl": 14.28,
+    "measured_rmse_inr_qtl": 16.95,
+    "artifact_saved": "/Users/abhishekkumar/Desktop/KISHANMITRA/ai_engine/models_data/mandi_price_forecaster.joblib",
+    "artifact_size_bytes": 505825
+  },
+  "disease_severity_exg": {
+    "algorithm_name": "Excess Green (ExG) Colorimetric Analyzer",
+    "algorithm_type": "Heuristic Computer Vision & Colorimetric Image Processing (NOT Deep Learning)",
+    "formula": "ExG = 2*G - R - B with dynamic Otsu necrotic thresholding",
+    "measured_iou": 1.0,
+    "ground_truth_lesion_pct": 7.09,
+    "predicted_lesion_pct": 7.09,
+    "absolute_error_pct": 0.0,
+    "scientific_boundary": "Heuristic RGB chromatic thresholding; NOT a semantic deep-learning segmentation model."
+  },
+  "fao56_irrigation": {
+    "model_name": "FAO-56 Penman-Monteith Irrigation Calculator",
+    "physics_basis": "FAO Irrigation and Drainage Paper 56 standard biophysical aerodynamic equation",
+    "benchmark_inputs": {
+      "temp_c": 22.0,
+      "humidity_percent": 50.0,
+      "wind_speed_kmh": 7.2,
+      "solar_radiation_mj_m2": 18.5
+    },
+    "computed_et0_mm_day": 3.79,
+    "crop_water_need_mm_day": 4.36,
+    "daily_soil_water_deficit_mm": 4.36,
+    "recommended_water_liters_per_acre": 17644.0
+  }
+}

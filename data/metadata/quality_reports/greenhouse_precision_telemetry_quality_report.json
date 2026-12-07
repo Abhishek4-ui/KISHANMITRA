@@ -1,0 +1,113 @@
+{
+  "dataset_id": "greenhouse_precision_telemetry",
+  "filename": "greenhouse_precision_telemetry.csv",
+  "total_rows": 3,
+  "total_columns": 10,
+  "columns": [
+    "timestamp",
+    "facility",
+    "indoor_temp_c",
+    "indoor_rh_pct",
+    "co2_ppm",
+    "par_umol_m2_s",
+    "ec_ms_cm",
+    "solution_ph",
+    "vpd_kpa",
+    "fertigation_status"
+  ],
+  "missing_values": {
+    "timestamp": 0,
+    "facility": 0,
+    "indoor_temp_c": 0,
+    "indoor_rh_pct": 0,
+    "co2_ppm": 0,
+    "par_umol_m2_s": 0,
+    "ec_ms_cm": 0,
+    "solution_ph": 0,
+    "vpd_kpa": 0,
+    "fertigation_status": 0
+  },
+  "missing_percentages": {
+    "timestamp": 0.0,
+    "facility": 0.0,
+    "indoor_temp_c": 0.0,
+    "indoor_rh_pct": 0.0,
+    "co2_ppm": 0.0,
+    "par_umol_m2_s": 0.0,
+    "ec_ms_cm": 0.0,
+    "solution_ph": 0.0,
+    "vpd_kpa": 0.0,
+    "fertigation_status": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "indoor_temp_c": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 23.4,
+      "max": 28.2,
+      "mean": 26.47
+    },
+    "indoor_rh_pct": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 49.0,
+      "max": 68.5,
+      "mean": 56.5
+    },
+    "co2_ppm": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 720.0,
+      "max": 850.0,
+      "mean": 783.33
+    },
+    "par_umol_m2_s": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 620.0,
+      "max": 1050.0,
+      "mean": 883.33
+    },
+    "ec_ms_cm": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 2.2,
+      "max": 2.4,
+      "mean": 2.3
+    },
+    "solution_ph": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 6.1,
+      "max": 6.3,
+      "mean": 6.2
+    },
+    "vpd_kpa": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.95,
+      "max": 1.62,
+      "mean": 1.35
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "timestamp": {
+      "2026-11-25T08:00:00Z": 1,
+      "2026-11-25T11:00:00Z": 1,
+      "2026-11-25T14:00:00Z": 1
+    },
+    "facility": {
+      "Polyhouse Alpha (Tomato)": 2,
+      "Hydroponic Bay Beta (Bell Pepper)": 1
+    },
+    "fertigation_status": {
+      "Normal Active Transpiration": 1,
+      "Active Fogger Regulation": 1,
+      "Pulse Dosing Cycle Dispatched": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

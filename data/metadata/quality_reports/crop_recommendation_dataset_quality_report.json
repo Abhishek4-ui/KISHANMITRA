@@ -1,0 +1,105 @@
+{
+  "dataset_id": "crop_recommendation_dataset",
+  "filename": "crop_recommendation_dataset.csv",
+  "total_rows": 1000,
+  "total_columns": 8,
+  "columns": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall",
+    "label"
+  ],
+  "missing_values": {
+    "N": 0,
+    "P": 0,
+    "K": 0,
+    "temperature": 0,
+    "humidity": 0,
+    "ph": 0,
+    "rainfall": 0,
+    "label": 0
+  },
+  "missing_percentages": {
+    "N": 0.0,
+    "P": 0.0,
+    "K": 0.0,
+    "temperature": 0.0,
+    "humidity": 0.0,
+    "ph": 0.0,
+    "rainfall": 0.0,
+    "label": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "N": {
+      "outliers_count": 1,
+      "outliers_pct": 0.1,
+      "min": 12.0,
+      "max": 198.0,
+      "mean": 56.11
+    },
+    "P": {
+      "outliers_count": 64,
+      "outliers_pct": 6.4,
+      "min": 9.0,
+      "max": 156.0,
+      "mean": 47.93
+    },
+    "K": {
+      "outliers_count": 83,
+      "outliers_pct": 8.3,
+      "min": 7.0,
+      "max": 233.0,
+      "mean": 47.34
+    },
+    "temperature": {
+      "outliers_count": 4,
+      "outliers_pct": 0.4,
+      "min": 10.81,
+      "max": 38.95,
+      "mean": 25.01
+    },
+    "humidity": {
+      "outliers_count": 17,
+      "outliers_pct": 1.7,
+      "min": 10.0,
+      "max": 99.0,
+      "mean": 69.72
+    },
+    "ph": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 4.7,
+      "max": 8.31,
+      "mean": 6.52
+    },
+    "rainfall": {
+      "outliers_count": 5,
+      "outliers_pct": 0.5,
+      "min": 15.39,
+      "max": 318.74,
+      "mean": 102.49
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "label": {
+      "rice": 40,
+      "wheat": 40,
+      "maize": 40,
+      "chickpea": 40,
+      "kidneybeans": 40,
+      "pigeonpeas": 40,
+      "mothbeans": 40,
+      "mungbean": 40,
+      "blackgram": 40,
+      "lentil": 40
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

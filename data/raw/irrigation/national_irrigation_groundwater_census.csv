@@ -1,0 +1,15 @@
+state_name,net_irrigated_area_pct,primary_source,groundwater_stage_pct,category,source
+Punjab,98.7,"Tube Wells (73%), Canals (27%)",164.0,Over-Exploited,CGWB & 6th MI Census
+Haryana,91.2,"Tube Wells (60%), Canals (40%)",134.0,Over-Exploited,CGWB & 6th MI Census
+Uttar Pradesh,86.5,"Tube Wells (83%), Canals (15%)",74.0,Semi-Critical / Safe,CGWB & 6th MI Census
+Bihar,69.3,"Tube Wells (65%), Canals (28%)",52.0,Safe,CGWB & 6th MI Census
+West Bengal,62.4,"Shallow Tube Wells, Tanks",46.0,Safe,CGWB & 6th MI Census
+Rajasthan,44.5,"Tube Wells (71%), Canals (24%)",151.0,Over-Exploited,CGWB & 6th MI Census
+Madhya Pradesh,52.8,"Wells & Tube Wells (67%), Canals (22%)",56.0,Safe,CGWB & 6th MI Census
+Gujarat,53.6,"Tube Wells, Narmada Canal Network",54.0,Safe,CGWB & 6th MI Census
+Maharashtra,21.4,"Dug Wells, Bore Wells, Canals",54.0,Safe,CGWB & 6th MI Census
+Karnataka,34.2,"Bore Wells (51%), Canals (32%)",69.0,Semi-Critical,CGWB & 6th MI Census
+Andhra Pradesh,49.8,"Canals (44%), Tube Wells (41%)",32.0,Safe,CGWB & 6th MI Census
+Tamil Nadu,58.6,"Wells (56%), Canals (24%), Tanks (19%)",82.0,Critical,CGWB & 6th MI Census
+Odisha,36.2,"Canals (52%), Lift Irrigation (31%)",30.0,Safe,CGWB & 6th MI Census
+Assam,12.5,"Shallow Tube Wells, River Lift",14.0,Safe,CGWB & 6th MI Census

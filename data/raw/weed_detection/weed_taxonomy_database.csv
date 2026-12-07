@@ -1,0 +1,6 @@
+weed_name,botanical_name,weed_type,habitat,severity_index,herbicide_solution
+Parthenium / Carrot Grass,Parthenium hysterophorus,Broadleaf Herbaceous,"Upland fields, Bunds, Fallow lands",High - Allelopathic toxicity to crops,"2,4-D Ethyl Ester @ 1.5 kg a.i./ha or Metribuzin 70% WP"
+Gulli Danda / Phalaris,Phalaris minor,Narrow-leaf Grass,Irrigated Wheat Fields of Indo-Gangetic Plains,Severe - Mimics wheat tillers,Clodinafop-propargyl 15% WP @ 400g/ha or Sulfosulfuron 75% WG
+Motha / Nut Grass,Cyperus rotundus,Perennial Sedge,"Paddy, Maize, Sugarcane Alluvial soils",Severe - Underground tuber network,Halosulfuron-methyl 75% WG @ 90g/ha in moist soil
+Bathua / Pigweed,Chenopodium album,Broadleaf Annual,"Wheat, Mustard, Potato Rabi cycles",Moderate - Competes for Soil Nitrogen,"2,4-D Sodium Salt 80% WP @ 625g/ha post-emergence"
+Jangli Dhan / Barnyard Grass,Echinochloa crus-galli,Narrow-leaf Grass,Transplanted and Direct-Seeded Rice,Severe - C4 efficiency steals nutrients,Bispyribac-sodium 10% SC @ 200 ml/ha at 15-20 DAT

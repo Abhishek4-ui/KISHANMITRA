@@ -1,0 +1,14 @@
+state_name,crop_category,crop_name,area_ha,production_mt,yield_t_ha,source
+Andhra Pradesh,Fruits,Mango,380000,4500000,11.84,NHB 2024-25
+Maharashtra,Fruits,Pomegranate,165000,2100000,12.72,NHB 2024-25
+Maharashtra,Fruits,Grapes,115000,2700000,23.47,NHB 2024-25
+Himachal Pradesh,Fruits,Apple,112000,720000,6.42,NHB 2024-25
+Jammu and Kashmir,Fruits,Apple,165000,1950000,11.81,NHB 2024-25
+Uttar Pradesh,Vegetables,Potato,620000,15500000,25.0,NHB 2024-25
+West Bengal,Vegetables,Potato,460000,12800000,27.82,NHB 2024-25
+Bihar,Fruits,Litchi,36000,320000,8.88,NHB 2024-25
+Karnataka,Plantation,Arecanut,280000,560000,2.0,NHB 2024-25
+Kerala,Spices,Cardamom,40000,12000,0.3,NHB 2024-25
+Gujarat,Spices,Cumin,350000,240000,0.68,NHB 2024-25
+Sikkim,Organic Spices,Large Cardamom,24000,5200,0.22,NHB 2024-25
+Tamil Nadu,Fruits,Banana,120000,4800000,40.0,NHB 2024-25

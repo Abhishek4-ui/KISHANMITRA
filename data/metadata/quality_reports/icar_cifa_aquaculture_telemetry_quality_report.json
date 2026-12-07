@@ -1,0 +1,119 @@
+{
+  "dataset_id": "icar_cifa_aquaculture_telemetry",
+  "filename": "icar_cifa_aquaculture_telemetry.csv",
+  "total_rows": 3,
+  "total_columns": 12,
+  "columns": [
+    "pond_id",
+    "state",
+    "district",
+    "species",
+    "pond_area_ha",
+    "water_temp_c",
+    "dissolved_oxygen_mg_l",
+    "water_ph",
+    "ammonia_mg_l",
+    "turbidity_ntu",
+    "avg_body_weight_g",
+    "health_status"
+  ],
+  "missing_values": {
+    "pond_id": 0,
+    "state": 0,
+    "district": 0,
+    "species": 0,
+    "pond_area_ha": 0,
+    "water_temp_c": 0,
+    "dissolved_oxygen_mg_l": 0,
+    "water_ph": 0,
+    "ammonia_mg_l": 0,
+    "turbidity_ntu": 0,
+    "avg_body_weight_g": 0,
+    "health_status": 0
+  },
+  "missing_percentages": {
+    "pond_id": 0.0,
+    "state": 0.0,
+    "district": 0.0,
+    "species": 0.0,
+    "pond_area_ha": 0.0,
+    "water_temp_c": 0.0,
+    "dissolved_oxygen_mg_l": 0.0,
+    "water_ph": 0.0,
+    "ammonia_mg_l": 0.0,
+    "turbidity_ntu": 0.0,
+    "avg_body_weight_g": 0.0,
+    "health_status": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "pond_area_ha": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.5,
+      "max": 1.2,
+      "mean": 0.83
+    },
+    "water_temp_c": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 26.5,
+      "max": 28.0,
+      "mean": 27.23
+    },
+    "dissolved_oxygen_mg_l": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 3.2,
+      "max": 6.2,
+      "mean": 5.07
+    },
+    "water_ph": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 7.6,
+      "max": 8.1,
+      "mean": 7.87
+    },
+    "ammonia_mg_l": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.02,
+      "max": 0.18,
+      "mean": 0.08
+    },
+    "turbidity_ntu": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 18.0,
+      "max": 52.0,
+      "mean": 31.33
+    },
+    "avg_body_weight_g": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 38.0,
+      "max": 920.0,
+      "mean": 546.0
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "pond_id": {
+      "POND-BIHAR-01": 1,
+      "POND-BIHAR-02": 1,
+      "POND-WB-03": 1
+    },
+    "state": {
+      "Bihar": 2,
+      "West Bengal": 1
+    },
+    "district": {
+      "Samastipur": 1,
+      "Muzaffarpur": 1,
+      "North 24 Parganas": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

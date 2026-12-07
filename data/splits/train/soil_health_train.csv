@@ -1,0 +1,14 @@
+state,district,zone,ph,ec_ds_m,organic_carbon_pct,available_n_kg_ha,available_p_kg_ha,available_k_kg_ha,zinc_ppm,iron_ppm,soil_texture_class,fertility_index
+Bihar,Patna,Middle Gangetic Plain (Zone IV),7.42,0.42,0.58,210.5,18.4,240.0,0.72,6.8,Sandy Loam,77.8
+Bihar,Muzaffarpur,Middle Gangetic Plain (Zone IV),7.85,0.38,0.49,185.0,14.2,195.0,0.55,5.4,Calcareous Silt Loam,64.5
+Haryana,Kurukshetra,Trans-Gangetic Plain (Zone VI),7.95,0.54,0.56,230.0,22.0,260.0,0.88,6.1,Loam,84.8
+Karnataka,Shimoga,Southern Transition Zone,5.95,0.18,0.85,290.0,28.0,180.0,1.25,14.5,Red Laterite Loam,97.8
+Gujarat,Rajkot,North Saurashtra,7.9,0.75,0.48,175.0,16.0,350.0,0.65,6.0,Medium Black Vertisol,78.8
+Madhya Pradesh,Indore,Malwa Plateau,7.8,0.45,0.65,235.0,17.5,410.0,0.82,8.5,Deep Black Clay (Vertisol),96.6
+Punjab,Bhatinda,South-Western Semi-Arid,8.2,0.85,0.38,160.0,15.5,320.0,0.58,5.1,Loamy Sand,71.3
+Uttar Pradesh,Varanasi,Middle Gangetic Plain,7.3,0.35,0.54,215.0,19.5,235.0,0.76,6.9,Alluvial Silt Loam,77.9
+Bihar,Gaya,South Bihar Alluvial Plain,6.8,0.28,0.44,195.0,16.5,215.0,0.62,7.1,Clay Loam,68.3
+Tamil Nadu,Thanjavur,Cauvery Delta Zone,6.85,0.38,0.6,240.0,22.5,260.0,0.84,8.1,Deltaic Alluvium Clay,87.4
+Haryana,Karnal,Trans-Gangetic Plain (Zone VI),8.12,0.68,0.62,245.0,26.5,285.0,0.95,5.8,Loam,94.7
+Punjab,Ludhiana,Trans-Gangetic Plain (Zone VI),7.65,0.48,0.68,270.0,31.0,290.0,1.12,7.4,Loam,100.0
+Uttar Pradesh,Agra,South-Western Semi-Arid Plain,8.1,0.92,0.35,150.0,13.5,275.0,0.52,4.9,Sandy Clay Loam,63.5

@@ -1,0 +1,4 @@
+timestamp,facility,indoor_temp_c,indoor_rh_pct,co2_ppm,par_umol_m2_s,ec_ms_cm,solution_ph,vpd_kpa,fertigation_status
+2026-11-25T08:00:00Z,Polyhouse Alpha (Tomato),23.4,68.5,850,620,2.2,6.1,0.95,Normal Active Transpiration
+2026-11-25T11:00:00Z,Polyhouse Alpha (Tomato),27.8,52.0,780,980,2.3,6.2,1.48,Active Fogger Regulation
+2026-11-25T14:00:00Z,Hydroponic Bay Beta (Bell Pepper),28.2,49.0,720,1050,2.4,6.3,1.62,Pulse Dosing Cycle Dispatched

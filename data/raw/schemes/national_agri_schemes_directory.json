@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "source": "Ministry of Agriculture and Farmers Welfare, Govt of India",
+    "last_verified": "2026-11-25",
+    "scope": "National and State Agricultural Welfare Schemes"
+  },
+  "central_schemes": [
+    {
+      "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "category": "Direct Income Support",
+      "eligibility": "All landholding farmer families across India",
+      "benefit": "Rs 6,000 per annum transferred directly in 3 equal instalments of Rs 2,000",
+      "portal_url": "https://pmkisan.gov.in"
+    },
+    {
+      "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "category": "Crop Insurance",
+      "eligibility": "Farmers growing notified crops in notified areas",
+      "benefit": "Uniform premium of 2% for Kharif, 1.5% for Rabi, and 5% for Annual Commercial/Horticultural crops; comprehensive risk cover against non-preventable natural risks",
+      "portal_url": "https://pmfby.gov.in"
+    },
+    {
+      "scheme_name": "Agriculture Infrastructure Fund (AIF)",
+      "category": "Financing Facility",
+      "eligibility": "Primary Agricultural Credit Societies, FPOs, Agri-entrepreneurs, Startups",
+      "benefit": "Medium-long term debt financing for post-harvest management infrastructure with 3% interest subvention up to Rs 2 crore",
+      "portal_url": "https://agriinfra.dac.gov.in"
+    },
+    {
+      "scheme_name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+      "category": "Farm Mechanization Subsidy",
+      "eligibility": "Individual small, marginal, and SC/ST farmers, Custom Hiring Centres",
+      "benefit": "40% to 50% subsidy on purchase of agricultural equipment, tractors, harvesters, and drones",
+      "portal_url": "https://agrimachinery.nic.in"
+    },
+    {
+      "scheme_name": "Soil Health Card Scheme (SHC)",
+      "category": "Soil Intelligence & Nutrient Management",
+      "eligibility": "All farmers nationwide",
+      "benefit": "Free soil test analysis every 2 years with crop-specific fertilizer and micronutrient advisory",
+      "portal_url": "https://soilhealth.dac.gov.in"
+    },
+    {
+      "scheme_name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY - Per Drop More Crop)",
+      "category": "Micro-Irrigation Subsidy",
+      "eligibility": "All farmers investing in drip or sprinkler systems",
+      "benefit": "Up to 55% subsidy for small & marginal farmers and 45% for other farmers",
+      "portal_url": "https://pmksy.gov.in"
+    }
+  ],
+  "key_state_schemes": [
+    {
+      "state": "Telangana",
+      "scheme_name": "Rythu Bandhu",
+      "benefit": "Rs 10,000 per acre per year investment support"
+    },
+    {
+      "state": "Odisha",
+      "scheme_name": "KALIA (Krushak Assistance for Livelihood and Income Augmentation)",
+      "benefit": "Financial assistance of Rs 10,000 per family for cultivation"
+    },
+    {
+      "state": "Madhya Pradesh",
+      "scheme_name": "Mukhyamantri Kisan Kalyan Yojana",
+      "benefit": "Rs 6,000 additional annual financial assistance complementing PM-KISAN"
+    },
+    {
+      "state": "Haryana",
+      "scheme_name": "Bhavantar Bharpayee Yojana",
+      "benefit": "Risk mitigation for horticultural crops by compensating the difference if market prices fall below protected base"
+    },
+    {
+      "state": "Karnataka",
+      "scheme_name": "Raitha Siri Scheme",
+      "benefit": "Rs 10,000 per hectare incentive for minor millet growers"
+    },
+    {
+      "state": "Maharashtra",
+      "scheme_name": "Namo Shetkari Mahasanman Nidhi Yojana",
+      "benefit": "Rs 6,000 per year supplemental direct income transfer to farmers"
+    }
+  ]
+}

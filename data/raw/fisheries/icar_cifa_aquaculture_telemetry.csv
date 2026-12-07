@@ -1,0 +1,4 @@
+pond_id,state,district,species,pond_area_ha,water_temp_c,dissolved_oxygen_mg_l,water_ph,ammonia_mg_l,turbidity_ntu,avg_body_weight_g,health_status
+POND-BIHAR-01,Bihar,Samastipur,Rohu & Catla (Poly-culture),0.8,26.5,5.8,7.6,0.03,24.0,680,Optimal Oxygen & Growth
+POND-BIHAR-02,Bihar,Muzaffarpur,Pangasius,1.2,27.2,3.2,8.1,0.18,52.0,920,Warning: Hypoxia Risk - Aerator Dispatch Recommended
+POND-WB-03,West Bengal,North 24 Parganas,Tiger Shrimp (P. monodon),0.5,28.0,6.2,7.9,0.02,18.0,38,High Quality Water Profile

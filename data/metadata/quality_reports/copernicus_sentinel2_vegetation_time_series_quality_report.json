@@ -1,0 +1,182 @@
+{
+  "dataset_id": "copernicus_sentinel2_vegetation_time_series",
+  "filename": "copernicus_sentinel2_vegetation_time_series.csv",
+  "total_rows": 28,
+  "total_columns": 17,
+  "columns": [
+    "satellite_mission",
+    "mgrs_tile",
+    "acquisition_date",
+    "latitude",
+    "longitude",
+    "cloud_cover_pct",
+    "b02_blue",
+    "b03_green",
+    "b04_red",
+    "b08_nir",
+    "b11_swir1",
+    "b12_swir2",
+    "ndvi",
+    "ndwi",
+    "evi",
+    "savi",
+    "canopy_status"
+  ],
+  "missing_values": {
+    "satellite_mission": 0,
+    "mgrs_tile": 0,
+    "acquisition_date": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "cloud_cover_pct": 0,
+    "b02_blue": 0,
+    "b03_green": 0,
+    "b04_red": 0,
+    "b08_nir": 0,
+    "b11_swir1": 0,
+    "b12_swir2": 0,
+    "ndvi": 0,
+    "ndwi": 0,
+    "evi": 0,
+    "savi": 0,
+    "canopy_status": 0
+  },
+  "missing_percentages": {
+    "satellite_mission": 0.0,
+    "mgrs_tile": 0.0,
+    "acquisition_date": 0.0,
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "cloud_cover_pct": 0.0,
+    "b02_blue": 0.0,
+    "b03_green": 0.0,
+    "b04_red": 0.0,
+    "b08_nir": 0.0,
+    "b11_swir1": 0.0,
+    "b12_swir2": 0.0,
+    "ndvi": 0.0,
+    "ndwi": 0.0,
+    "evi": 0.0,
+    "savi": 0.0,
+    "canopy_status": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "latitude": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 25.6,
+      "max": 29.69,
+      "mean": 27.22
+    },
+    "longitude": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 76.99,
+      "max": 85.36,
+      "mean": 82.3
+    },
+    "cloud_cover_pct": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.0,
+      "max": 16.4,
+      "mean": 8.35
+    },
+    "b02_blue": {
+      "outliers_count": 1,
+      "outliers_pct": 3.57,
+      "min": 0.03,
+      "max": 0.08,
+      "mean": 0.04
+    },
+    "b03_green": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.08,
+      "max": 0.1,
+      "mean": 0.09
+    },
+    "b04_red": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.08,
+      "max": 0.13,
+      "mean": 0.1
+    },
+    "b08_nir": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.2,
+      "max": 0.38,
+      "mean": 0.3
+    },
+    "b11_swir1": {
+      "outliers_count": 1,
+      "outliers_pct": 3.57,
+      "min": 0.16,
+      "max": 0.2,
+      "mean": 0.18
+    },
+    "b12_swir2": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.14,
+      "max": 0.17,
+      "mean": 0.15
+    },
+    "ndvi": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.29,
+      "max": 0.63,
+      "mean": 0.48
+    },
+    "ndwi": {
+      "outliers_count": 1,
+      "outliers_pct": 3.57,
+      "min": -0.63,
+      "max": -0.32,
+      "mean": -0.54
+    },
+    "evi": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.17,
+      "max": 0.47,
+      "mean": 0.31
+    },
+    "savi": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.17,
+      "max": 0.46,
+      "mean": 0.33
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "satellite_mission": {
+      "Sentinel-2 MSI L2A": 27,
+      "Sentinel-2C MSI L2A": 1
+    },
+    "mgrs_tile": {
+      "44RPR": 18,
+      "43RBN": 10
+    },
+    "acquisition_date": {
+      "2026-11-15": 3,
+      "2026-11-10": 3,
+      "2026-11-05": 3,
+      "2026-10-31": 3,
+      "2026-10-26": 3,
+      "2026-10-21": 3,
+      "2026-10-16": 3,
+      "2026-10-11": 3,
+      "2026-10-06": 3,
+      "2026-11-25": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

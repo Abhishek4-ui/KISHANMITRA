@@ -1,0 +1,114 @@
+{
+  "dataset_id": "agmarknet_modal_prices_master",
+  "filename": "agmarknet_modal_prices_master.csv",
+  "total_rows": 1398,
+  "total_columns": 10,
+  "columns": [
+    "state",
+    "district",
+    "market",
+    "commodity",
+    "variety",
+    "min_price",
+    "max_price",
+    "modal_price",
+    "arrival_date",
+    "arrivals_tonnes"
+  ],
+  "missing_values": {
+    "state": 0,
+    "district": 0,
+    "market": 0,
+    "commodity": 0,
+    "variety": 0,
+    "min_price": 0,
+    "max_price": 0,
+    "modal_price": 0,
+    "arrival_date": 0,
+    "arrivals_tonnes": 0
+  },
+  "missing_percentages": {
+    "state": 0.0,
+    "district": 0.0,
+    "market": 0.0,
+    "commodity": 0.0,
+    "variety": 0.0,
+    "min_price": 0.0,
+    "max_price": 0.0,
+    "modal_price": 0.0,
+    "arrival_date": 0.0,
+    "arrivals_tonnes": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "min_price": {
+      "outliers_count": 7,
+      "outliers_pct": 0.5,
+      "min": 336.4,
+      "max": 85000.0,
+      "mean": 3490.79
+    },
+    "max_price": {
+      "outliers_count": 7,
+      "outliers_pct": 0.5,
+      "min": 379.4,
+      "max": 110000.0,
+      "mean": 3959.82
+    },
+    "modal_price": {
+      "outliers_count": 7,
+      "outliers_pct": 0.5,
+      "min": 357.9,
+      "max": 96000.0,
+      "mean": 3726.17
+    },
+    "arrivals_tonnes": {
+      "outliers_count": 88,
+      "outliers_pct": 6.29,
+      "min": 45.0,
+      "max": 4498.0,
+      "mean": 1780.17
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "state": {
+      "Haryana": 273,
+      "Punjab": 273,
+      "Uttar Pradesh": 273,
+      "Madhya Pradesh": 93,
+      "Himachal Pradesh": 91,
+      "Uttarakhand": 91,
+      "Jammu & Kashmir": 91,
+      "Delhi": 91,
+      "Chandigarh": 91,
+      "Rajasthan": 3
+    },
+    "district": {
+      "Karnal": 91,
+      "Kurukshetra": 91,
+      "Sirsa": 91,
+      "Ludhiana": 91,
+      "Khanna": 91,
+      "Jalandhar": 91,
+      "Meerut": 91,
+      "Agra": 91,
+      "Varanasi": 91,
+      "Shimla": 91
+    },
+    "market": {
+      "Karnal": 91,
+      "Thanesar": 91,
+      "Sirsa": 91,
+      "Ludhiana": 91,
+      "Khanna": 91,
+      "Jalandhar": 91,
+      "Meerut": 91,
+      "Agra": 91,
+      "Varanasi": 91,
+      "Shimla": 91
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

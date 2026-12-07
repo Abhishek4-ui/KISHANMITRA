@@ -1,0 +1,119 @@
+{
+  "dataset_id": "crop_yield_production_statistics",
+  "filename": "crop_yield_production_statistics.csv",
+  "total_rows": 3465,
+  "total_columns": 10,
+  "columns": [
+    "State_Name",
+    "District_Name",
+    "Crop_Year",
+    "Season",
+    "Crop",
+    "Area_Hectares",
+    "Production_Tonnes",
+    "Yield_Tonnes_Per_Hectare",
+    "Annual_Rainfall_mm",
+    "Fertilizer_Consumption_kg_ha"
+  ],
+  "missing_values": {
+    "State_Name": 0,
+    "District_Name": 0,
+    "Crop_Year": 0,
+    "Season": 0,
+    "Crop": 0,
+    "Area_Hectares": 0,
+    "Production_Tonnes": 0,
+    "Yield_Tonnes_Per_Hectare": 0,
+    "Annual_Rainfall_mm": 0,
+    "Fertilizer_Consumption_kg_ha": 0
+  },
+  "missing_percentages": {
+    "State_Name": 0.0,
+    "District_Name": 0.0,
+    "Crop_Year": 0.0,
+    "Season": 0.0,
+    "Crop": 0.0,
+    "Area_Hectares": 0.0,
+    "Production_Tonnes": 0.0,
+    "Yield_Tonnes_Per_Hectare": 0.0,
+    "Annual_Rainfall_mm": 0.0,
+    "Fertilizer_Consumption_kg_ha": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "Crop_Year": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 2015.0,
+      "max": 2025.0,
+      "mean": 2020.0
+    },
+    "Area_Hectares": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 5020.0,
+      "max": 44996.0,
+      "mean": 25131.69
+    },
+    "Production_Tonnes": {
+      "outliers_count": 561,
+      "outliers_pct": 16.19,
+      "min": 7547.0,
+      "max": 3776766.1,
+      "mean": 408747.97
+    },
+    "Yield_Tonnes_Per_Hectare": {
+      "outliers_count": 495,
+      "outliers_pct": 14.29,
+      "min": 1.4,
+      "max": 85.0,
+      "mean": 16.13
+    },
+    "Annual_Rainfall_mm": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 450.2,
+      "max": 1250.0,
+      "mean": 844.19
+    },
+    "Fertilizer_Consumption_kg_ha": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 110.1,
+      "max": 220.0,
+      "mean": 164.51
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "State_Name": {
+      "Bihar": 616,
+      "Haryana": 462,
+      "Punjab": 462,
+      "Uttar Pradesh": 462,
+      "Madhya Pradesh": 385,
+      "Maharashtra": 385,
+      "Gujarat": 385,
+      "West Bengal": 308
+    },
+    "District_Name": {
+      "Patna": 77,
+      "Muzaffarpur": 77,
+      "Gaya": 77,
+      "Bhagalpur": 77,
+      "Darbhanga": 77,
+      "Rohtas": 77,
+      "Samastipur": 77,
+      "Purnia": 77,
+      "Karnal": 77,
+      "Kurukshetra": 77
+    },
+    "Season": {
+      "Rabi": 1485,
+      "Kharif": 1485,
+      "Whole Year": 495
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

@@ -1,0 +1,121 @@
+{
+  "dataset_id": "nasa_openmeteo_agro_weather",
+  "filename": "nasa_openmeteo_agro_weather.csv",
+  "total_rows": 51,
+  "total_columns": 10,
+  "columns": [
+    "date",
+    "location",
+    "latitude",
+    "longitude",
+    "t2m_max_c",
+    "t2m_min_c",
+    "precipitation_mm",
+    "rh2m_pct",
+    "ws10m_max_kmh",
+    "et0_fao56_mm_day"
+  ],
+  "missing_values": {
+    "date": 0,
+    "location": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "t2m_max_c": 0,
+    "t2m_min_c": 0,
+    "precipitation_mm": 0,
+    "rh2m_pct": 0,
+    "ws10m_max_kmh": 0,
+    "et0_fao56_mm_day": 0
+  },
+  "missing_percentages": {
+    "date": 0.0,
+    "location": 0.0,
+    "latitude": 0.0,
+    "longitude": 0.0,
+    "t2m_max_c": 0.0,
+    "t2m_min_c": 0.0,
+    "precipitation_mm": 0.0,
+    "rh2m_pct": 0.0,
+    "ws10m_max_kmh": 0.0,
+    "et0_fao56_mm_day": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "latitude": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 29.68,
+      "max": 29.68,
+      "mean": 29.68
+    },
+    "longitude": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 76.99,
+      "max": 76.99,
+      "mean": 76.99
+    },
+    "t2m_max_c": {
+      "outliers_count": 13,
+      "outliers_pct": 25.49,
+      "min": 25.0,
+      "max": 33.2,
+      "mean": 29.13
+    },
+    "t2m_min_c": {
+      "outliers_count": 4,
+      "outliers_pct": 7.84,
+      "min": 12.5,
+      "max": 24.7,
+      "mean": 18.65
+    },
+    "precipitation_mm": {
+      "outliers_count": 8,
+      "outliers_pct": 15.69,
+      "min": 0.0,
+      "max": 15.7,
+      "mean": 0.68
+    },
+    "rh2m_pct": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 55.0,
+      "max": 85.0,
+      "mean": 67.75
+    },
+    "ws10m_max_kmh": {
+      "outliers_count": 2,
+      "outliers_pct": 3.92,
+      "min": 5.0,
+      "max": 23.9,
+      "mean": 12.3
+    },
+    "et0_fao56_mm_day": {
+      "outliers_count": 1,
+      "outliers_pct": 1.96,
+      "min": 1.76,
+      "max": 4.53,
+      "mean": 3.34
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "date": {
+      "2026-10-01": 1,
+      "2026-10-02": 1,
+      "2026-10-03": 1,
+      "2026-10-04": 1,
+      "2026-10-05": 1,
+      "2026-10-06": 1,
+      "2026-10-07": 1,
+      "2026-10-08": 1,
+      "2026-10-09": 1,
+      "2026-10-10": 1
+    },
+    "location": {
+      "Karnal, Haryana": 51
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

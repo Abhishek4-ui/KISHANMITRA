@@ -1,0 +1,147 @@
+{
+  "dataset_id": "soil_health_national_grid",
+  "filename": "soil_health_national_grid.csv",
+  "total_rows": 16,
+  "total_columns": 12,
+  "columns": [
+    "state",
+    "district",
+    "zone",
+    "ph",
+    "ec_ds_m",
+    "organic_carbon_pct",
+    "available_n_kg_ha",
+    "available_p_kg_ha",
+    "available_k_kg_ha",
+    "zinc_ppm",
+    "iron_ppm",
+    "soil_texture_class"
+  ],
+  "missing_values": {
+    "state": 0,
+    "district": 0,
+    "zone": 0,
+    "ph": 0,
+    "ec_ds_m": 0,
+    "organic_carbon_pct": 0,
+    "available_n_kg_ha": 0,
+    "available_p_kg_ha": 0,
+    "available_k_kg_ha": 0,
+    "zinc_ppm": 0,
+    "iron_ppm": 0,
+    "soil_texture_class": 0
+  },
+  "missing_percentages": {
+    "state": 0.0,
+    "district": 0.0,
+    "zone": 0.0,
+    "ph": 0.0,
+    "ec_ds_m": 0.0,
+    "organic_carbon_pct": 0.0,
+    "available_n_kg_ha": 0.0,
+    "available_p_kg_ha": 0.0,
+    "available_k_kg_ha": 0.0,
+    "zinc_ppm": 0.0,
+    "iron_ppm": 0.0,
+    "soil_texture_class": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "ph": {
+      "outliers_count": 1,
+      "outliers_pct": 6.25,
+      "min": 5.95,
+      "max": 8.35,
+      "mean": 7.56
+    },
+    "ec_ds_m": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.18,
+      "max": 1.15,
+      "mean": 0.54
+    },
+    "organic_carbon_pct": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.32,
+      "max": 0.85,
+      "mean": 0.55
+    },
+    "available_n_kg_ha": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 140.0,
+      "max": 290.0,
+      "mean": 213.47
+    },
+    "available_p_kg_ha": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 12.0,
+      "max": 31.0,
+      "mean": 19.88
+    },
+    "available_k_kg_ha": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 180.0,
+      "max": 410.0,
+      "mean": 278.75
+    },
+    "zinc_ppm": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 0.48,
+      "max": 1.25,
+      "mean": 0.78
+    },
+    "iron_ppm": {
+      "outliers_count": 1,
+      "outliers_pct": 6.25,
+      "min": 4.5,
+      "max": 14.5,
+      "mean": 7.03
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "state": {
+      "Bihar": 4,
+      "Haryana": 3,
+      "Punjab": 2,
+      "Uttar Pradesh": 2,
+      "Madhya Pradesh": 1,
+      "Maharashtra": 1,
+      "Gujarat": 1,
+      "Karnataka": 1,
+      "Tamil Nadu": 1
+    },
+    "district": {
+      "Patna": 1,
+      "Muzaffarpur": 1,
+      "Gaya": 1,
+      "Bhagalpur": 1,
+      "Karnal": 1,
+      "Kurukshetra": 1,
+      "Sirsa": 1,
+      "Ludhiana": 1,
+      "Bhatinda": 1,
+      "Varanasi": 1
+    },
+    "zone": {
+      "Trans-Gangetic Plain (Zone VI)": 3,
+      "Middle Gangetic Plain (Zone IV)": 2,
+      "South Bihar Alluvial Plain": 2,
+      "Arid Western Plain": 1,
+      "South-Western Semi-Arid": 1,
+      "Middle Gangetic Plain": 1,
+      "South-Western Semi-Arid Plain": 1,
+      "Malwa Plateau": 1,
+      "Western Maharashtra Plateau": 1,
+      "North Saurashtra": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

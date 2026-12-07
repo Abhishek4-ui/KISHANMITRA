@@ -1,0 +1,63 @@
+{
+  "dataset_id": "icar_pest_ipm_database",
+  "filename": "icar_pest_ipm_database.csv",
+  "total_rows": 6,
+  "total_columns": 7,
+  "columns": [
+    "pest_name",
+    "scientific_name",
+    "target_crops",
+    "pest_type",
+    "economic_threshold_level",
+    "symptoms",
+    "ipm_control_measure"
+  ],
+  "missing_values": {
+    "pest_name": 0,
+    "scientific_name": 0,
+    "target_crops": 0,
+    "pest_type": 0,
+    "economic_threshold_level": 0,
+    "symptoms": 0,
+    "ipm_control_measure": 0
+  },
+  "missing_percentages": {
+    "pest_name": 0.0,
+    "scientific_name": 0.0,
+    "target_crops": 0.0,
+    "pest_type": 0.0,
+    "economic_threshold_level": 0.0,
+    "symptoms": 0.0,
+    "ipm_control_measure": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {},
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "pest_name": {
+      "Yellow Stem Borer": 1,
+      "Brown Planthopper (BPH)": 1,
+      "Fall Armyworm": 1,
+      "Pink Bollworm": 1,
+      "Whitefly": 1,
+      "Aphids (Mahun)": 1
+    },
+    "scientific_name": {
+      "Scirpophaga incertulas": 1,
+      "Nilaparvata lugens": 1,
+      "Spodoptera frugiperda": 1,
+      "Pectinophora gossypiella": 1,
+      "Bemisia tabaci": 1,
+      "Lipaphis erysimi": 1
+    },
+    "target_crops": {
+      "Rice": 2,
+      "Maize, Sorghum": 1,
+      "Cotton": 1,
+      "Cotton, Tomato, Chilli": 1,
+      "Mustard, Wheat": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

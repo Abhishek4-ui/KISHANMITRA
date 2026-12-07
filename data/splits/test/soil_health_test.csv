@@ -1,0 +1,4 @@
+state,district,zone,ph,ec_ds_m,organic_carbon_pct,available_n_kg_ha,available_p_kg_ha,available_k_kg_ha,zinc_ppm,iron_ppm,soil_texture_class,fertility_index
+Bihar,Bhagalpur,South Bihar Alluvial Plain,7.15,0.32,0.52,225.0,21.0,255.0,0.81,6.2,Silt Clay,81.7
+Haryana,Sirsa,Arid Western Plain,8.35,1.15,0.32,140.0,12.0,310.0,0.48,4.5,Sandy Loam,63.2
+Maharashtra,Nashik,Western Maharashtra Plateau,7.5,0.55,0.72,250.0,24.0,380.0,0.91,9.2,Medium Black Soil,100.0

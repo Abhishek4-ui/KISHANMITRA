@@ -1,0 +1,211 @@
+state,district,market,commodity,variety,min_price,max_price,modal_price,arrival_date,arrivals_tonnes,price_lag_1,price_lag_7
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6188.2,6978.2,6583.2,2026-10-29,736.1,6610.0,6542.1
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,5994.6,6759.8,6377.2,2026-10-30,1117.2,6583.2,6352.5
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6133.5,6916.5,6525.0,2026-10-31,1224.6,6377.2,6393.9
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6173.3,6961.3,6567.3,2026-11-01,1277.6,6525.0,6559.5
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6237.3,7033.5,6635.4,2026-11-02,996.2,6567.3,6541.8
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6294.4,7098.0,6696.2,2026-11-03,1431.1,6635.4,6359.8
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6254.4,7052.8,6653.6,2026-11-04,860.5,6696.2,6610.0
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6128.1,6910.5,6519.3,2026-11-05,1072.2,6653.6,6583.2
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6232.9,7028.5,6630.7,2026-11-06,1288.7,6519.3,6377.2
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6034.7,6805.1,6419.9,2026-11-07,1367.8,6630.7,6525.0
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6113.3,6893.7,6503.5,2026-11-08,953.5,6419.9,6567.3
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6187.3,6977.1,6582.2,2026-11-09,687.1,6503.5,6635.4
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6233.2,7029.0,6631.1,2026-11-10,869.5,6582.2,6696.2
+Jammu & Kashmir,Srinagar,Parimpora,Apple,Kullu Delicious,6261.8,7061.2,6661.5,2026-11-11,1049.3,6631.1,6653.6
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6876.7,7754.5,7315.6,2026-10-29,513.3,7412.4,7435.9
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6677.1,7529.5,7103.3,2026-10-30,562.7,7315.6,7380.3
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6687.8,7541.6,7114.7,2026-10-31,706.2,7103.3,7169.5
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6964.1,7853.1,7408.6,2026-11-01,421.5,7114.7,7357.7
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6825.9,7697.3,7261.6,2026-11-02,683.0,7408.6,7048.5
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6798.5,7666.5,7232.5,2026-11-03,442.4,7261.6,7158.1
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6445.9,7268.7,6857.3,2026-11-04,588.5,7232.5,7412.4
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6855.8,7731.0,7293.4,2026-11-05,486.5,6857.3,7315.6
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6775.6,7640.6,7208.1,2026-11-06,874.0,7293.4,7103.3
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6425.8,7246.2,6836.0,2026-11-07,581.2,7208.1,7114.7
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6588.5,7429.5,7009.0,2026-11-08,699.0,6836.0,7408.6
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6992.5,7885.1,7438.8,2026-11-09,625.9,7009.0,7261.6
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6930.1,7814.9,7372.5,2026-11-10,810.4,7438.8,7232.5
+Himachal Pradesh,Shimla,Shimla,Apple,Royal Delicious,6582.8,7423.2,7003.0,2026-11-11,647.9,7372.5,6857.3
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6800.3,7668.5,7234.4,2026-10-29,693.6,7429.8,7319.2
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6937.8,7823.4,7380.6,2026-10-30,1169.2,7234.4,6956.0
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6775.0,7640.0,7207.5,2026-10-31,968.7,7380.6,7233.6
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6662.4,7513.0,7087.7,2026-11-01,1042.3,7207.5,7083.8
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6733.7,7593.3,7163.5,2026-11-02,1018.4,7087.7,7409.0
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6819.7,7690.3,7255.0,2026-11-03,1424.8,7163.5,7157.1
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6566.7,7404.9,6985.8,2026-11-04,853.5,7255.0,7429.8
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6853.4,7728.2,7290.8,2026-11-05,1137.5,6985.8,7234.4
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6889.8,7769.4,7329.6,2026-11-06,1057.9,7290.8,7380.6
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6808.0,7677.2,7242.6,2026-11-07,1135.5,7329.6,7207.5
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6569.8,7408.4,6989.1,2026-11-08,1145.6,7242.6,7087.7
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6695.9,7550.7,7123.3,2026-11-09,922.7,6989.1,7163.5
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6706.0,7562.0,7134.0,2026-11-10,1109.4,7123.3,7255.0
+Haryana,Sirsa,Sirsa,Cotton,Bt Cotton,6853.1,7727.9,7290.5,2026-11-11,860.4,7134.0,6985.8
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3496.6,3943.0,3719.8,2026-10-29,1098.8,3611.3,3587.0
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3372.5,3803.1,3587.8,2026-10-30,932.3,3719.8,3716.1
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3610.1,4070.9,3840.5,2026-10-31,1023.8,3587.8,3704.4
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3366.8,3796.6,3581.7,2026-11-01,971.6,3840.5,3769.7
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3424.9,3862.1,3643.5,2026-11-02,1059.1,3581.7,3594.6
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3435.8,3874.4,3655.1,2026-11-03,761.5,3643.5,3687.4
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3477.4,3921.4,3699.4,2026-11-04,753.7,3655.1,3611.3
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3548.9,4001.9,3775.4,2026-11-05,1006.1,3699.4,3719.8
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3471.7,3914.9,3693.3,2026-11-06,969.2,3775.4,3587.8
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3565.8,4021.0,3793.4,2026-11-07,1222.3,3693.3,3840.5
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3440.9,3880.1,3660.5,2026-11-08,996.5,3793.4,3581.7
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3502.1,3949.1,3725.6,2026-11-09,857.7,3660.5,3643.5
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3481.2,3925.6,3703.4,2026-11-10,846.6,3725.6,3655.1
+Uttarakhand,Udham Singh Nagar,Kashipur,Paddy (Dhan)(Basmati),PB-1509,3479.5,3923.7,3701.6,2026-11-11,876.7,3703.4,3699.4
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4009.7,4521.5,4265.6,2026-10-29,788.2,4231.5,4204.6
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4133.0,4660.6,4396.8,2026-10-30,1334.4,4265.6,4389.2
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4138.5,4666.9,4402.7,2026-10-31,1010.6,4396.8,4272.4
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,3984.0,4492.6,4238.3,2026-11-01,1036.3,4402.7,4298.1
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4034.3,4549.3,4291.8,2026-11-02,1251.9,4238.3,4199.1
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4096.1,4618.9,4357.5,2026-11-03,1167.4,4291.8,4286.9
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4068.1,4587.5,4327.8,2026-11-04,1046.5,4357.5,4231.5
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4092.3,4614.7,4353.5,2026-11-05,963.9,4327.8,4265.6
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4070.0,4589.6,4329.8,2026-11-06,980.6,4353.5,4396.8
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,3951.0,4455.4,4203.2,2026-11-07,1040.1,4329.8,4402.7
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4093.7,4616.3,4355.0,2026-11-08,1201.0,4203.2,4238.3
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4187.7,4722.3,4455.0,2026-11-09,814.7,4355.0,4291.8
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,3993.7,4503.5,4248.6,2026-11-10,1075.2,4455.0,4357.5
+Punjab,Ludhiana,Ludhiana,Paddy (Dhan)(Basmati),Basmati 1121,4097.6,4620.8,4359.2,2026-11-11,1153.7,4248.6,4327.8
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4148.5,4678.1,4413.3,2026-10-29,1473.2,4526.9,4398.3
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4256.9,4800.3,4528.6,2026-10-30,1298.9,4413.3,4428.0
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4181.7,4715.5,4448.6,2026-10-31,1655.5,4528.6,4359.8
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4271.0,4816.2,4543.6,2026-11-01,1538.2,4448.6,4217.4
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4105.4,4629.4,4367.4,2026-11-02,1409.9,4543.6,4398.7
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4094.5,4617.3,4355.9,2026-11-03,1547.6,4367.4,4285.1
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4010.2,4522.2,4266.2,2026-11-04,1447.0,4355.9,4526.9
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4238.0,4779.0,4508.5,2026-11-05,1447.8,4266.2,4413.3
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4032.8,4547.6,4290.2,2026-11-06,1269.4,4508.5,4528.6
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4159.6,4690.6,4425.1,2026-11-07,1375.2,4290.2,4448.6
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4191.6,4726.6,4459.1,2026-11-08,1565.3,4425.1,4543.6
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4222.7,4761.7,4492.2,2026-11-09,1385.3,4459.1,4367.4
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,4164.4,4696.0,4430.2,2026-11-10,1434.9,4492.2,4355.9
+Haryana,Kurukshetra,Thanesar,Paddy (Dhan)(Basmati),Basmati 1121,3999.0,4509.6,4254.3,2026-11-11,1325.9,4430.2,4266.2
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1142.4,1288.2,1215.3,2026-10-29,4252.6,1220.7,1248.7
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1165.0,1313.8,1239.4,2026-10-30,4286.2,1215.3,1278.5
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1168.9,1318.1,1243.5,2026-10-31,4121.8,1239.4,1228.1
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1179.5,1330.1,1254.8,2026-11-01,4468.0,1243.5,1239.1
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1199.6,1352.8,1276.2,2026-11-02,3978.8,1254.8,1284.6
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1151.5,1298.5,1225.0,2026-11-03,4047.9,1276.2,1227.5
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1205.4,1359.2,1282.3,2026-11-04,4082.1,1225.0,1220.7
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1166.3,1315.1,1240.7,2026-11-05,4042.2,1282.3,1215.3
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1138.9,1284.3,1211.6,2026-11-06,4498.0,1240.7,1239.4
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1189.0,1340.8,1264.9,2026-11-07,4198.8,1211.6,1243.5
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1169.1,1318.3,1243.7,2026-11-08,4173.2,1264.9,1254.8
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1158.4,1306.2,1232.3,2026-11-09,4335.9,1243.7,1276.2
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1214.5,1369.5,1292.0,2026-11-10,4037.8,1232.3,1225.0
+Uttar Pradesh,Agra,Agra,Potato,Kufri Bahar,1164.0,1312.6,1238.3,2026-11-11,4014.9,1292.0,1282.3
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1072.4,1209.2,1140.8,2026-10-29,1841.3,1123.3,1141.7
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1107.5,1248.9,1178.2,2026-10-30,1869.5,1140.8,1144.3
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1070.2,1206.8,1138.5,2026-10-31,1894.2,1178.2,1140.9
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1075.3,1212.5,1143.9,2026-11-01,1842.9,1138.5,1082.7
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1020.5,1150.7,1085.6,2026-11-02,1644.4,1143.9,1111.0
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1034.4,1166.4,1100.4,2026-11-03,1619.5,1085.6,1080.8
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1054.5,1189.1,1121.8,2026-11-04,2018.6,1100.4,1123.3
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1033.9,1165.9,1099.9,2026-11-05,1818.1,1121.8,1140.8
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1038.0,1170.6,1104.3,2026-11-06,1897.5,1099.9,1178.2
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1051.1,1185.3,1118.2,2026-11-07,1874.9,1104.3,1138.5
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1095.1,1234.9,1165.0,2026-11-08,1871.6,1118.2,1143.9
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1083.3,1221.7,1152.5,2026-11-09,2074.7,1165.0,1085.6
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1054.7,1189.3,1122.0,2026-11-10,1649.3,1152.5,1100.4
+Punjab,Jalandhar,Jalandhar,Potato,Kufri Jyoti,1088.0,1226.8,1157.4,2026-11-11,1925.1,1122.0,1121.8
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4732.8,5337.0,5034.9,2026-10-29,2290.4,5033.2,5049.0
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4726.3,5329.7,5028.0,2026-10-30,2320.7,5034.9,5041.5
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4609.9,5198.5,4904.2,2026-10-31,1995.4,5028.0,4818.5
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4794.6,5406.6,5100.6,2026-11-01,2600.2,4904.2,5048.9
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4671.3,5267.7,4969.5,2026-11-02,2423.6,5100.6,5204.9
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4617.8,5207.4,4912.6,2026-11-03,1998.9,4969.5,5011.1
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4631.4,5222.6,4927.0,2026-11-04,2209.6,4912.6,5033.2
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4756.8,5364.0,5060.4,2026-11-05,2089.2,4927.0,5034.9
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4728.7,5332.3,5030.5,2026-11-06,2081.3,5060.4,5028.0
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4701.7,5301.9,5001.8,2026-11-07,2185.0,5030.5,4904.2
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4694.5,5293.7,4994.1,2026-11-08,2041.7,5001.8,5100.6
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4739.7,5344.7,5042.2,2026-11-09,2171.1,4994.1,4969.5
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4549.9,5130.7,4840.3,2026-11-10,2022.3,5042.2,4912.6
+Madhya Pradesh,Indore,Indore,Soyabean,Yellow,4693.7,5292.9,4993.3,2026-11-11,2083.2,4840.3,4927.0
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,363.6,410.0,386.8,2026-10-29,3750.8,392.1,384.2
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,359.9,405.9,382.9,2026-10-30,3962.2,386.8,383.5
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,352.6,397.6,375.1,2026-10-31,3904.7,382.9,379.1
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,355.9,401.3,378.6,2026-11-01,3892.7,375.1,400.0
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,363.4,409.8,386.6,2026-11-02,4134.4,378.6,371.8
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,365.2,411.8,388.5,2026-11-03,3746.3,386.6,383.3
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,370.9,418.3,394.6,2026-11-04,3777.7,388.5,392.1
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,353.3,398.3,375.8,2026-11-05,3690.1,394.6,386.8
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,336.4,379.4,357.9,2026-11-06,3722.2,375.8,382.9
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,366.2,413.0,389.6,2026-11-07,3968.5,357.9,375.1
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,344.6,388.6,366.6,2026-11-08,3882.4,389.6,378.6
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,372.0,419.4,395.7,2026-11-09,3846.5,366.6,386.6
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,357.8,403.4,380.6,2026-11-10,3806.9,395.7,388.5
+Uttar Pradesh,Meerut,Meerut,Sugarcane,Co-0238,357.1,402.7,379.9,2026-11-11,3696.7,380.6,394.6
+Delhi,North Delhi,Azadpur,Wheat,Dara,2380.5,2684.5,2532.5,2026-10-29,3042.3,2591.4,2634.0
+Delhi,North Delhi,Azadpur,Wheat,Dara,2438.7,2750.1,2594.4,2026-10-30,2986.0,2532.5,2615.1
+Delhi,North Delhi,Azadpur,Wheat,Dara,2396.4,2702.4,2549.4,2026-10-31,3215.9,2594.4,2538.7
+Delhi,North Delhi,Azadpur,Wheat,Dara,2420.3,2729.3,2574.8,2026-11-01,3242.1,2549.4,2639.7
+Delhi,North Delhi,Azadpur,Wheat,Dara,2503.3,2822.9,2663.1,2026-11-02,3251.6,2574.8,2508.6
+Delhi,North Delhi,Azadpur,Wheat,Dara,2438.3,2749.5,2593.9,2026-11-03,3356.1,2663.1,2640.1
+Delhi,North Delhi,Azadpur,Wheat,Dara,2446.5,2758.9,2602.7,2026-11-04,3125.8,2593.9,2591.4
+Delhi,North Delhi,Azadpur,Wheat,Dara,2438.2,2749.4,2593.8,2026-11-05,3214.0,2602.7,2532.5
+Delhi,North Delhi,Azadpur,Wheat,Dara,2391.0,2696.2,2543.6,2026-11-06,2977.8,2593.8,2594.4
+Delhi,North Delhi,Azadpur,Wheat,Dara,2460.3,2774.3,2617.3,2026-11-07,3096.8,2543.6,2549.4
+Delhi,North Delhi,Azadpur,Wheat,Dara,2290.3,2582.7,2436.5,2026-11-08,3122.9,2617.3,2574.8
+Delhi,North Delhi,Azadpur,Wheat,Dara,2476.7,2792.9,2634.8,2026-11-09,3405.3,2436.5,2663.1
+Delhi,North Delhi,Azadpur,Wheat,Dara,2397.2,2703.2,2550.2,2026-11-10,3225.2,2634.8,2593.9
+Delhi,North Delhi,Azadpur,Wheat,Dara,2359.3,2660.5,2509.9,2026-11-11,3516.1,2550.2,2602.7
+Haryana,Karnal,Karnal,Wheat,DBW-187,2274.4,2564.8,2419.6,2026-10-29,1416.6,2438.9,2357.7
+Haryana,Karnal,Karnal,Wheat,DBW-187,2270.1,2559.9,2415.0,2026-10-30,1643.4,2419.6,2447.2
+Haryana,Karnal,Karnal,Wheat,DBW-187,2254.8,2542.6,2398.7,2026-10-31,1464.4,2415.0,2420.7
+Haryana,Karnal,Karnal,Wheat,DBW-187,2268.2,2557.8,2413.0,2026-11-01,1582.2,2398.7,2411.0
+Haryana,Karnal,Karnal,Wheat,DBW-187,2308.7,2603.5,2456.1,2026-11-02,1543.0,2413.0,2525.0
+Haryana,Karnal,Karnal,Wheat,DBW-187,2238.8,2524.6,2381.7,2026-11-03,1410.4,2456.1,2454.3
+Haryana,Karnal,Karnal,Wheat,DBW-187,2284.6,2576.2,2430.4,2026-11-04,1733.8,2381.7,2438.9
+Haryana,Karnal,Karnal,Wheat,DBW-187,2307.6,2602.2,2454.9,2026-11-05,1766.2,2430.4,2419.6
+Haryana,Karnal,Karnal,Wheat,DBW-187,2225.9,2510.1,2368.0,2026-11-06,1516.5,2454.9,2415.0
+Haryana,Karnal,Karnal,Wheat,DBW-187,2378.1,2681.7,2529.9,2026-11-07,1591.7,2368.0,2398.7
+Haryana,Karnal,Karnal,Wheat,DBW-187,2246.2,2533.0,2389.6,2026-11-08,1576.7,2529.9,2413.0
+Haryana,Karnal,Karnal,Wheat,DBW-187,2282.7,2574.1,2428.4,2026-11-09,1458.7,2389.6,2456.1
+Haryana,Karnal,Karnal,Wheat,DBW-187,2276.2,2566.8,2421.5,2026-11-10,1571.3,2428.4,2381.7
+Haryana,Karnal,Karnal,Wheat,DBW-187,2228.0,2512.4,2370.2,2026-11-11,1541.9,2421.5,2430.4
+Punjab,Khanna,Khanna,Wheat,HD-3086,2284.7,2576.3,2430.5,2026-10-29,2240.8,2444.2,2398.0
+Punjab,Khanna,Khanna,Wheat,HD-3086,2325.5,2622.3,2473.9,2026-10-30,2335.0,2430.5,2519.2
+Punjab,Khanna,Khanna,Wheat,HD-3086,2214.7,2497.5,2356.1,2026-10-31,1923.8,2473.9,2398.9
+Punjab,Khanna,Khanna,Wheat,HD-3086,2277.7,2568.5,2423.1,2026-11-01,2235.2,2356.1,2461.9
+Punjab,Khanna,Khanna,Wheat,HD-3086,2245.8,2532.6,2389.2,2026-11-02,2094.7,2423.1,2438.1
+Punjab,Khanna,Khanna,Wheat,HD-3086,2302.2,2596.2,2449.2,2026-11-03,2190.4,2389.2,2471.6
+Punjab,Khanna,Khanna,Wheat,HD-3086,2267.9,2557.5,2412.7,2026-11-04,2232.8,2449.2,2444.2
+Punjab,Khanna,Khanna,Wheat,HD-3086,2310.3,2605.3,2457.8,2026-11-05,2205.2,2412.7,2430.5
+Punjab,Khanna,Khanna,Wheat,HD-3086,2329.4,2626.8,2478.1,2026-11-06,1982.2,2457.8,2473.9
+Punjab,Khanna,Khanna,Wheat,HD-3086,2353.4,2653.8,2503.6,2026-11-07,2184.9,2478.1,2356.1
+Punjab,Khanna,Khanna,Wheat,HD-3086,2317.5,2613.3,2465.4,2026-11-08,1744.3,2503.6,2423.1
+Punjab,Khanna,Khanna,Wheat,HD-3086,2242.0,2528.2,2385.1,2026-11-09,2047.5,2465.4,2389.2
+Punjab,Khanna,Khanna,Wheat,HD-3086,2325.3,2622.1,2473.7,2026-11-10,1992.1,2385.1,2449.2
+Punjab,Khanna,Khanna,Wheat,HD-3086,2352.5,2652.9,2502.7,2026-11-11,1893.0,2473.7,2412.7
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2302.7,2596.7,2449.7,2026-10-29,246.4,2478.4,2447.8
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2322.4,2618.8,2470.6,2026-10-30,368.6,2449.7,2453.1
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2372.1,2674.9,2523.5,2026-10-31,599.7,2470.6,2377.1
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2264.4,2553.4,2408.9,2026-11-01,489.8,2523.5,2508.4
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2271.2,2561.2,2416.2,2026-11-02,405.7,2408.9,2462.1
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2281.5,2572.7,2427.1,2026-11-03,586.3,2416.2,2543.5
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2311.2,2606.2,2458.7,2026-11-04,549.7,2427.1,2478.4
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2299.3,2592.9,2446.1,2026-11-05,445.0,2458.7,2449.7
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2330.9,2628.5,2479.7,2026-11-06,604.5,2446.1,2470.6
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2374.3,2677.5,2525.9,2026-11-07,441.9,2479.7,2523.5
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2410.2,2717.8,2564.0,2026-11-08,478.4,2525.9,2408.9
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2248.2,2535.2,2391.7,2026-11-09,489.3,2564.0,2416.2
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2284.1,2575.7,2429.9,2026-11-10,675.5,2391.7,2427.1
+Chandigarh,Chandigarh,Sector 26 Grain Market,Wheat,Kanak,2285.8,2577.6,2431.7,2026-11-11,215.9,2429.9,2458.7
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2278.6,2569.4,2424.0,2026-10-29,1374.8,2404.3,2542.0
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2249.3,2536.5,2392.9,2026-10-30,1495.5,2424.0,2517.1
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2233.7,2518.9,2376.3,2026-10-31,1281.3,2392.9,2481.3
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2253.9,2541.7,2397.8,2026-11-01,1299.4,2376.3,2348.9
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2298.5,2591.9,2445.2,2026-11-02,1269.7,2397.8,2427.2
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2280.2,2571.2,2425.7,2026-11-03,1314.2,2445.2,2489.3
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2300.7,2594.5,2447.6,2026-11-04,1549.0,2425.7,2404.3
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2154.9,2430.1,2292.5,2026-11-05,1556.5,2447.6,2424.0
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2244.8,2531.4,2388.1,2026-11-06,1257.7,2292.5,2392.9
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2224.7,2508.7,2366.7,2026-11-07,1404.9,2388.1,2376.3
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2204.7,2486.1,2345.4,2026-11-08,1420.3,2366.7,2397.8
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2242.8,2529.2,2386.0,2026-11-09,1383.5,2345.4,2445.2
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2263.8,2552.8,2408.3,2026-11-10,1689.0,2386.0,2425.7
+Uttar Pradesh,Varanasi,Varanasi,Wheat,Sharbati,2275.6,2566.2,2420.9,2026-11-11,1295.3,2408.3,2447.6

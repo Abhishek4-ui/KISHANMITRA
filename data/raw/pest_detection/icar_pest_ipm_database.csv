@@ -1,0 +1,7 @@
+pest_name,scientific_name,target_crops,pest_type,economic_threshold_level,symptoms,ipm_control_measure
+Yellow Stem Borer,Scirpophaga incertulas,Rice,Lepidoptera,2 egg masses/sq.m or 5% dead hearts,"Dead hearts in vegetative stage, White heads in flowering stage",Pheromone traps @ 20/ha; Trichogramma japonicum release; Chlorantraniliprole 18.5% SC
+Brown Planthopper (BPH),Nilaparvata lugens,Rice,Homoptera,5-10 insects/hill,"Hopper burn, drying of tillers in circular patches",Alternate wetting and drying (AWD); Avoid excess Nitrogen; Pymetrozine 50% WG @ 300g/ha
+Fall Armyworm,Spodoptera frugiperda,"Maize, Sorghum",Lepidoptera,10% infested whorls (vegetative),"Ragged whorl feeding, large sawdust-like fecal frass in central whorl",Intercropping with pulses; Nomuraea rileyi spray; Emamectin benzoate 5% SG @ 0.4g/litre
+Pink Bollworm,Pectinophora gossypiella,Cotton,Lepidoptera,8 moths/trap/night for 3 days or 10% rosette flowers,"Rosetted flowers, double seeds inside locules, lint staining",Pheromone traps; Destruction of crop residues; Spinetoram 11.7% SC @ 428 ml/ha
+Whitefly,Bemisia tabaci,"Cotton, Tomato, Chilli",Homoptera,6-8 adults/leaf,"Yellowing and upward curling of leaves, sooty mould due to honeydew, CLCuD vector",Yellow sticky traps @ 25/ha; Neem oil 1500 ppm; Diafenthiuron 50% WP @ 600g/ha
+Aphids (Mahun),Lipaphis erysimi,"Mustard, Wheat",Homoptera,20% plants infested or 50 aphids/10 cm twig,"Stunted curling inflorescence, sticky honeydew secretion",Conservation of Coccinellid ladybird predators; Thiamethoxam 25% WG @ 100g/ha

@@ -1,0 +1,113 @@
+{
+  "dataset_id": "icar_ndri_dairy_herd_records",
+  "filename": "icar_ndri_dairy_herd_records.csv",
+  "total_rows": 5,
+  "total_columns": 11,
+  "columns": [
+    "cattle_id",
+    "species",
+    "breed",
+    "age_years",
+    "lactation_stage",
+    "daily_milk_yield_litres",
+    "fat_pct",
+    "snf_pct",
+    "somatic_cell_count",
+    "bcs_score",
+    "health_status"
+  ],
+  "missing_values": {
+    "cattle_id": 0,
+    "species": 0,
+    "breed": 0,
+    "age_years": 0,
+    "lactation_stage": 0,
+    "daily_milk_yield_litres": 0,
+    "fat_pct": 0,
+    "snf_pct": 0,
+    "somatic_cell_count": 0,
+    "bcs_score": 0,
+    "health_status": 0
+  },
+  "missing_percentages": {
+    "cattle_id": 0.0,
+    "species": 0.0,
+    "breed": 0.0,
+    "age_years": 0.0,
+    "lactation_stage": 0.0,
+    "daily_milk_yield_litres": 0.0,
+    "fat_pct": 0.0,
+    "snf_pct": 0.0,
+    "somatic_cell_count": 0.0,
+    "bcs_score": 0.0,
+    "health_status": 0.0
+  },
+  "duplicate_rows": 0,
+  "outlier_summary": {
+    "age_years": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 3.8,
+      "max": 6.0,
+      "mean": 5.06
+    },
+    "daily_milk_yield_litres": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 11.2,
+      "max": 26.8,
+      "mean": 18.74
+    },
+    "fat_pct": {
+      "outliers_count": 1,
+      "outliers_pct": 20.0,
+      "min": 3.7,
+      "max": 7.4,
+      "mean": 5.07
+    },
+    "snf_pct": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 8.45,
+      "max": 9.6,
+      "mean": 8.97
+    },
+    "somatic_cell_count": {
+      "outliers_count": 1,
+      "outliers_pct": 20.0,
+      "min": 115000.0,
+      "max": 420000.0,
+      "mean": 193000.0
+    },
+    "bcs_score": {
+      "outliers_count": 0,
+      "outliers_pct": 0.0,
+      "min": 2.75,
+      "max": 3.75,
+      "mean": 3.25
+    }
+  },
+  "geographic_bounds_valid": true,
+  "categorical_distribution": {
+    "cattle_id": {
+      "NDRI-COW-101": 1,
+      "NDRI-COW-102": 1,
+      "NDRI-COW-103": 1,
+      "NDRI-BUF-201": 1,
+      "NDRI-COW-104": 1
+    },
+    "species": {
+      "Cattle": 4,
+      "Buffalo": 1
+    },
+    "breed": {
+      "Murrah Cross": 1,
+      "Sahiwal (Indigenous)": 1,
+      "Gir": 1,
+      "Murrah": 1,
+      "HF Crossbred": 1
+    }
+  },
+  "overall_quality_score": 100.0,
+  "quality_status": "EXCELLENT"
+}

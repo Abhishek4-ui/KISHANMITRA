@@ -1,0 +1,26 @@
+{
+  "dataset_id": "crop_disease_images",
+  "total_classes": 16,
+  "total_images": 80,
+  "class_distribution": {
+    "tomato_healthy": 5,
+    "tomato_early_blight": 5,
+    "cotton_healthy": 5,
+    "cotton_bacterial_blight": 5,
+    "maize_common_rust": 5,
+    "potato_late_blight": 5,
+    "wheat_healthy": 5,
+    "wheat_leaf_rust": 5,
+    "potato_early_blight": 5,
+    "maize_healthy": 5,
+    "rice_blast": 5,
+    "rice_bacterial_leaf_blight": 5,
+    "wheat_yellow_rust": 5,
+    "potato_healthy": 5,
+    "rice_healthy": 5,
+    "tomato_late_blight": 5
+  },
+  "corrupt_images_count": 0,
+  "corrupt_images": [],
+  "quality_status": "VALIDATED"
+}

@@ -1,125 +1,253 @@
-# KISHANMITRA (किसानमित्र)
-### Enterprise-Grade AI/ML Agriculture Intelligence, Smart Farming & Research Platform
-**Tagline:** *Smart Farming. Intelligent Decisions. Better Harvests.*  
-**Developer:** Abhishek Kumar  
-**Country:** India  
-**Project Category:** Enterprise-Grade Agriculture Technology SaaS Platform & B.Tech CSE AI/ML Major Project
+# KishanMitra
 
----
+**Smart Farming. Intelligent Decisions. Better Harvests.**
 
-## 🌾 Project Overview
+KishanMitra is an AI-powered agriculture platform designed to help farmers make informed decisions using agricultural data, machine learning, weather intelligence, crop monitoring, and digital farming tools.
 
-**KishanMitra** is a full-stack, enterprise-grade agricultural intelligence platform built from scratch to empower Indian agriculture with genuine artificial intelligence, predictive machine learning, Copernicus Sentinel-2 satellite intelligence, and real-time market data integration.
+The platform brings essential farming resources together in one place, covering crop health, soil management, irrigation, market information, farm planning, and agricultural assistance.
 
-The platform is strictly organized around **EXACTLY THREE ROLE WORKSPACES**:
+## Overview
 
-1. **FARMER PORTAL**: Direct registration for farmers. Manages multi-farm boundary parcels, ResNet-50 foliar disease diagnostics across 11 crops with lesion severity scoring, FAO-56 Penman-Monteith smart irrigation calculations, Digital Farm Twin What-If simulations, Copernicus Sentinel-2 multispectral vegetation index tracking (NDVI, NDWI, EVI, SAVI), AGMARKNET daily mandi price forecasts (7/15/30 days), and bilingual voice/text AI assistant.
-2. **AI/ML RESEARCH LAB**: Application and admin-approval gated workspace for agricultural scientists. Manages benchmark datasets with CC-BY-4.0 / GODL license attribution, executes reproducible ML training jobs in isolated sandboxes, inspects interactive confusion matrices, ROC curves, and SHAP feature importance attributions, and submits candidate model promotion requests to Admin.
-3. **ADMIN CONTROL CENTER**: Provisioned via secure server bootstrap secret. Controls platform governance, reviews researcher applications, inspects candidate model promotion requests before production rollout, monitors real-time integration status of external APIs (IMD, AGMARKNET, Copernicus, Gemini, Groq, Storage) without exposing credentials, and audits immutable security trails.
+Agriculture involves several decisions throughout the crop lifecycle. Farmers need reliable information about crop health, soil conditions, weather, irrigation, fertilizers, market prices, and farm profitability.
 
----
+KishanMitra aims to simplify these decisions through an integrated digital platform that combines full-stack web development with AI/ML-based agricultural intelligence.
 
-## 🏛️ Enterprise Technology Stack
+## Key Features
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend** | React 18, Vite, JavaScript / JSX (No TypeScript), Tailwind CSS, React Router v6, TanStack Query, Recharts, Leaflet, Lucide Icons, PWA Support |
-| **Backend** | Python 3.11+, FastAPI (Async), Pydantic v2, JWT Access & Refresh Tokens, Passlib / Bcrypt, WebSockets, OpenAPI Documentation |
-| **Database & Cache** | MongoDB Atlas (Motor async driver) with resilient zero-dependency in-memory async fallback, Redis with in-memory event bus fallback |
-| **AI / Machine Learning** | Scikit-learn (Random Forest, Gradient Boosting), ResNet-50 Vision Feature Extraction, Leaf Severity Segmentation, SARIMA & Holt-Winters Hybrid Forecaster, FAO-56 Penman-Monteith Engine |
-| **Satellite & Earth Observation** | Copernicus Data Space Ecosystem, Sentinel-2 MSI Multi-spectral Bands (B02 Blue, B04 Red, B08 NIR, B11 SWIR) for NDVI, NDWI, EVI, and SAVI calculations |
-| **Real-Time Data Integration** | India Meteorological Department (IMD) API, Open-Meteo, AGMARKNET & Open Government Data Platform India (data.gov.in) |
-| **Localization** | 14 Indian Languages supported (Hindi, English, Maithili, Bhojpuri, Punjabi, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Odia, Assamese) |
+### Farm Management
+- Farmer dashboard
+- Farm registration and management
+- Crop and field information
+- Farm planning and activity tracking
+- Agricultural reports and analytics
 
----
+### AI-Powered Crop Intelligence
+- Crop disease identification
+- Disease severity analysis
+- Pest and insect identification
+- Weed classification
+- Nutrient deficiency analysis
+- Crop recommendation
+- Crop yield estimation
+- Sowing and harvest planning
 
-## 🔐 Role-Based Access Matrix
+### Soil and Irrigation Intelligence
+- Soil health analysis
+- Soil parameter management
+- Fertilizer recommendations
+- Irrigation planning
+- Water requirement estimation
+- Climate and weather risk insights
 
-| Feature / Workspace | FARMER | RESEARCHER | ADMIN |
-| :--- | :---: | :---: | :---: |
-| Self-Registration | ✅ Allowed | ⚠️ Application Only | ❌ Bootstrap Only |
-| Farm Registry & Boundary Mapper | ✅ | ❌ | ❌ |
-| AI Crop Doctor & Leaf Severity Meter | ✅ | ✅ | ✅ |
-| Digital Farm Twin What-If Simulator | ✅ | ❌ | ❌ |
-| FAO-56 Smart Irrigation Scheduling | ✅ | ❌ | ❌ |
-| Mandi Daily Prices & 15-Day AI Forecasts | ✅ | ✅ | ✅ |
-| Dataset Registry & License Tracking | ❌ | ✅ | ✅ |
-| Model Training Sandbox & SHAP Analytics | ❌ | ✅ | ❌ |
-| Model Promotion Submission | ❌ | ✅ | ❌ |
-| Direct Production Deployment | ❌ | ❌ (Forbidden) | ✅ |
-| Review Researcher Applications | ❌ | ❌ | ✅ |
-| API Integration Center & Diagnostic Pings | ❌ | ❌ | ✅ |
-| Immutable Security Audit Logs | ❌ | ❌ | ✅ |
+### Weather and Satellite Monitoring
+- Weather information
+- Crop condition monitoring
+- Satellite-based vegetation analysis
+- NDVI, NDWI, EVI and SAVI indices
+- Crop stress assessment
+- Flood and drought monitoring
 
----
+### Agricultural Market Intelligence
+- Mandi price information
+- Market price forecasting
+- Selling decision support
+- Farm cost and profit calculation
 
-## 🚀 Quickstart & Local Installation (macOS M2 / Windows / Linux)
+### Digital Farming Tools
+- Digital farm simulation
+- Crop rotation planning
+- Crop quality grading
+- Storage and shelf-life guidance
+- Agricultural document processing
+- Crop insurance assistance
 
-### 1. Prerequisites
-- Python 3.10+ (tested on Python 3.11 - 3.14)
-- Node.js 18+ and npm
+### Farmer Support
+- Agricultural AI assistant
+- Farming knowledge resources
+- Government scheme information
+- Farm accounting and inventory
+- Agriculture marketplace
+- Equipment rental
+- Farmer networking
+- FPO and cooperative support
 
-### 2. Backend Setup
-```bash
-# In project root
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r backend/requirements.txt
+### Additional Agricultural Domains
+- Warehouse and cold storage management
+- Supply chain tracking
+- QR-based product traceability
+- Agriculture finance assistance
+- Livestock and dairy intelligence
+- Fisheries intelligence
+- Greenhouse and hydroponics support
 
-# Run FastAPI backend (Port 8000)
-uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload
+### AI/ML Research Lab
+- Agricultural model experimentation
+- Model training and evaluation
+- Dataset management
+- Model performance analysis
+- Research-oriented visualization
+
+*Feature availability depends on the implementation and configuration of the current application version.*
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, Vite, JavaScript, JSX |
+| UI | HTML5, CSS3, Responsive Design |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| AI/ML Service | Python, FastAPI |
+| Research Interface | Streamlit |
+| Machine Learning | Scikit-learn and applicable ML libraries |
+| Version Control | Git and GitHub |
+| Deployment | Vercel, Render, MongoDB Atlas |
+
+## Architecture
+
+KishanMitra uses a modular architecture in which the frontend, backend, database, and AI/ML services work together.
+
+```text
+                 KISHANMITRA
+                      |
+              React + Vite
+                  Frontend
+                      |
+              Node.js + Express
+                  Backend
+                 /       \
+                /         \
+          MongoDB       FastAPI
+          Database     AI/ML Service
+                           |
+                     ML Models
+                           |
+                    Predictions
 ```
-Interactive OpenAPI Swagger Docs will be live at: `http://localhost:8000/docs`
 
-### 3. Frontend Setup
+The Streamlit research interface is maintained as a separate component where applicable.
+
+## Project Structure
+
+The repository contains the application source code and configuration for its frontend, backend, AI/ML services, and supporting components.
+
+Refer to the actual repository directories for the current implementation and service-specific setup instructions.
+
+## Getting Started
+
+### Prerequisites
+
+Install the following before running the project:
+
+- Node.js and npm
+- Python 3
+- MongoDB or a MongoDB Atlas database
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd KishanMitra
+```
+
+Replace `YOUR_GITHUB_REPOSITORY_URL` with the actual repository URL.
+
+### 2. Configure Environment Variables
+
+Create environment files according to the existing service configuration.
+
+Never commit actual credentials or `.env` files.
+
+Example configuration names:
+
+```env
+MONGODB_URI=
+JWT_SECRET=
+PORT=
+```
+
+Configure frontend and AI service URLs using the environment variable names defined in their respective source code.
+
+### 3. Install Frontend Dependencies
+
+Navigate to the actual frontend directory:
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
-Frontend web application will be live at: `http://localhost:5173`
 
-### 4. Running Automated Test Suite
+### 4. Start the Backend
+
+Navigate to the backend directory:
+
 ```bash
-# In project root with active venv:
-pytest tests/ -v
+cd backend
+npm install
+npm run dev
 ```
-*Current test suite: 16 test cases covering auth workflows, role escalation prevention, multi-tenant isolation, AI models, and real-time integrations. 100% passing.*
 
----
+Use the startup script defined in the backend's `package.json` if it differs.
 
-## 🐳 Docker Deployment
+### 5. Start the AI/ML Service
 
-To launch the full stack (FastAPI Backend + Vite Nginx Frontend + MongoDB + Redis):
+Navigate to the actual AI service directory:
+
 ```bash
-docker-compose up -d --build
+pip install -r requirements.txt
 ```
-- Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:8000`
-- MongoDB: `mongodb://localhost:27017`
+
+Start the service using its configured FastAPI entry point and deployment command.
+
+### 6. Start the Research Lab
+
+If the Streamlit research component is included in the current checkout, install its dependencies and start it using the configured Streamlit entry point.
+
+**Note:** Directory names, scripts and entry points above must match the actual repository. Check the service-specific configuration before running these commands.
+
+## External Integrations
+
+Depending on configuration and provider availability, the platform can use external services for:
+
+- Weather information
+- Agricultural market information
+- Satellite and geospatial data
+- AI-assisted services
+- Image and file storage
+- Payment processing
+
+Required API credentials should be configured through secure environment variables.
+
+## Security
+
+- Environment-based secret management
+- Authentication and authorization
+- Protected API endpoints
+- Secure database connection
+- Input validation
+- Controlled file uploads
+- Role-based access restrictions where applicable
+
+## Development
+
+Contributions and improvements should maintain the existing project architecture and coding conventions.
+
+Before submitting changes:
+
+1. Check the existing implementation.
+2. Keep frontend and backend changes compatible.
+3. Validate API integrations.
+4. Run available tests.
+5. Verify that existing features continue to work.
+
+## Project Status
+
+KishanMitra is an actively developed agricultural technology project.
+
+Its features, integrations, and deployment configuration may evolve as development continues.
 
 ---
 
-## 🔑 Evaluator Demo Credentials
-
-The platform includes convenient one-click demo credentials for quick evaluation:
-
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| **FARMER** | `ramesh.kumar@kishanmitra.in` | `Password123#Secure` |
-| **RESEARCHER** | `dr.sharma@agri-iari.org` | `ResearcherPassword2026#` |
-| **ADMIN** | `admin@kishanmitra.in` | `KishanMitraAdminPass2026#Secure` |
-
-*Admin Bootstrap Secret:* `KishanMitraSuperAdmin2026!`
-
----
-
-## 📜 Compliance, Licenses & Research Citations
-- **Sentinel-2 Data**: Copernicus Data Space Ecosystem Open Access Hub. Optical scenes processed with surface reflectance; strictly never marketed as live streaming video.
-- **Mandi Data**: AGMARKNET, Directorate of Marketing & Inspection, Government of India.
-- **Weather Data**: India Meteorological Department (api.imd.gov.in) & Open-Meteo.
-- **Research Datasets**: ICAR Open Data & PlantVillage (licensed under Creative Commons Attribution 4.0 International CC-BY-4.0).
-- **Irrigation Physics**: FAO Irrigation and Drainage Paper No. 56 (Crop Evapotranspiration - Guidelines for Computing Crop Water Requirements).
-
----
-© 2026 KishanMitra | Engineered by Abhishek Kumar
+**KishanMitra — Smart Farming. Intelligent Decisions. Better Harvests.**

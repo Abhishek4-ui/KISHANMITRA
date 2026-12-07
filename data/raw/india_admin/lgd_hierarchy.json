@@ -1,0 +1,1778 @@
+{
+  "version": "LGD-2026.1",
+  "authority": "Local Government Directory, Ministry of Panchayati Raj, Govt of India",
+  "total_states_uts": 36,
+  "total_districts_monitored": 163,
+  "states": [
+    {
+      "state_name": "Andaman and Nicobar Islands",
+      "state_lgd_code": 35,
+      "entity_type": "Union Territory",
+      "zone": "Island",
+      "capital": "Port Blair",
+      "lat": 11.6234,
+      "lon": 92.7265,
+      "total_districts": 3,
+      "districts": [
+        {
+          "name": "South Andaman",
+          "code": 601,
+          "lat": 11.6667,
+          "lon": 92.7333,
+          "zone": "Zone 15 - Island Region",
+          "crops": "Paddy, Coconut, Arecanut, Banana"
+        },
+        {
+          "name": "North and Middle Andaman",
+          "code": 602,
+          "lat": 12.5,
+          "lon": 92.9,
+          "zone": "Zone 15 - Island Region",
+          "crops": "Paddy, Pulses, Vegetables, Fruits"
+        },
+        {
+          "name": "Nicobar",
+          "code": 603,
+          "lat": 9.15,
+          "lon": 92.75,
+          "zone": "Zone 15 - Island Region",
+          "crops": "Coconut, Arecanut, Cassava"
+        }
+      ]
+    },
+    {
+      "state_name": "Andhra Pradesh",
+      "state_lgd_code": 28,
+      "entity_type": "State",
+      "zone": "South",
+      "capital": "Amaravati",
+      "lat": 16.5062,
+      "lon": 80.648,
+      "total_districts": 26,
+      "districts": [
+        {
+          "name": "Guntur",
+          "code": 503,
+          "lat": 16.3067,
+          "lon": 80.4365,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Chilli, Cotton, Paddy, Tobacco"
+        },
+        {
+          "name": "Kurnool",
+          "code": 504,
+          "lat": 15.8281,
+          "lon": 78.0373,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Groundnut, Sunflower, Bengal Gram, Cotton"
+        },
+        {
+          "name": "Krishna",
+          "code": 505,
+          "lat": 16.5062,
+          "lon": 80.648,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Sugarcane, Mango, Pulses"
+        },
+        {
+          "name": "Anantapur",
+          "code": 506,
+          "lat": 14.6819,
+          "lon": 77.6006,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Groundnut, Sweet Orange, Pomegranate"
+        },
+        {
+          "name": "East Godavari",
+          "code": 507,
+          "lat": 16.9891,
+          "lon": 82.2475,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Coconut, Oil Palm, Cashew"
+        },
+        {
+          "name": "West Godavari",
+          "code": 508,
+          "lat": 16.7107,
+          "lon": 81.0952,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Sugarcane, Maize, Cocoa"
+        },
+        {
+          "name": "Visakhapatnam",
+          "code": 509,
+          "lat": 17.6868,
+          "lon": 83.2185,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Millets, Coffee, Turmeric"
+        },
+        {
+          "name": "Prakasam",
+          "code": 510,
+          "lat": 15.5057,
+          "lon": 80.0499,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Tobacco, Cotton, Bengal Gram, Chillies"
+        }
+      ]
+    },
+    {
+      "state_name": "Arunachal Pradesh",
+      "state_lgd_code": 12,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Itanagar",
+      "lat": 27.0844,
+      "lon": 93.6053,
+      "total_districts": 28,
+      "districts": [
+        {
+          "name": "Papum Pare",
+          "code": 232,
+          "lat": 27.15,
+          "lon": 93.65,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Rice, Maize, Ginger, Orange"
+        },
+        {
+          "name": "West Kameng",
+          "code": 233,
+          "lat": 27.2644,
+          "lon": 92.4219,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Apple, Kiwi, Maize, Potato"
+        },
+        {
+          "name": "Changlang",
+          "code": 234,
+          "lat": 27.1265,
+          "lon": 95.735,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Tea, Cardamom, Ginger, Mustard"
+        },
+        {
+          "name": "Lower Subansiri",
+          "code": 235,
+          "lat": 27.5452,
+          "lon": 93.834,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Kiwi, Large Cardamom"
+        },
+        {
+          "name": "Bichom",
+          "code": 1787,
+          "lat": 27.28,
+          "lon": 92.55,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Maize, Ginger, Orange"
+        },
+        {
+          "name": "Keyi Panyor",
+          "code": 1788,
+          "lat": 27.42,
+          "lon": 93.75,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Kiwi, Large Cardamom, Millet"
+        }
+      ]
+    },
+    {
+      "state_name": "Assam",
+      "state_lgd_code": 18,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Dispur",
+      "lat": 26.1433,
+      "lon": 91.7898,
+      "total_districts": 35,
+      "districts": [
+        {
+          "name": "Kamrup Metropolitan",
+          "code": 280,
+          "lat": 26.1445,
+          "lon": 91.7362,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Vegetables, Jute, Mustard"
+        },
+        {
+          "name": "Jorhat",
+          "code": 281,
+          "lat": 26.7509,
+          "lon": 94.2037,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Tea, Paddy, Sugarcane, Vegetables"
+        },
+        {
+          "name": "Nagaon",
+          "code": 282,
+          "lat": 26.3464,
+          "lon": 92.684,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Jute, Mustard, Pulses"
+        },
+        {
+          "name": "Cachar",
+          "code": 283,
+          "lat": 24.817,
+          "lon": 92.7986,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Tea, Pineapple, Arecanut"
+        },
+        {
+          "name": "Dibrugarh",
+          "code": 284,
+          "lat": 27.4728,
+          "lon": 94.912,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Tea, Paddy, Mustard, Potato"
+        },
+        {
+          "name": "Sonitpur",
+          "code": 285,
+          "lat": 26.6528,
+          "lon": 92.7926,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Tea, Paddy, Jute, Litchi"
+        }
+      ]
+    },
+    {
+      "state_name": "Bihar",
+      "state_lgd_code": 10,
+      "entity_type": "State",
+      "zone": "East",
+      "capital": "Patna",
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "total_districts": 38,
+      "districts": [
+        {
+          "name": "Patna",
+          "code": 188,
+          "lat": 25.5941,
+          "lon": 85.1376,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Paddy, Wheat, Maize, Lentil"
+        },
+        {
+          "name": "Muzaffarpur",
+          "code": 189,
+          "lat": 26.1209,
+          "lon": 85.3647,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Litchi, Paddy, Wheat, Maize"
+        },
+        {
+          "name": "Gaya",
+          "code": 190,
+          "lat": 24.7914,
+          "lon": 85.0002,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Paddy, Wheat, Gram, Mustard"
+        },
+        {
+          "name": "Bhagalpur",
+          "code": 191,
+          "lat": 25.2425,
+          "lon": 87.0139,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Silk, Paddy, Wheat, Mango, Maize"
+        },
+        {
+          "name": "Rohtas",
+          "code": 192,
+          "lat": 24.9565,
+          "lon": 84.0152,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Paddy (Rice Bowl), Wheat, Gram"
+        },
+        {
+          "name": "Samastipur",
+          "code": 193,
+          "lat": 25.8627,
+          "lon": 85.7811,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Tobacco, Maize, Potato, Spices"
+        },
+        {
+          "name": "Purnia",
+          "code": 194,
+          "lat": 25.7771,
+          "lon": 87.4753,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Maize, Jute, Paddy, Makhana"
+        },
+        {
+          "name": "Nalanda",
+          "code": 195,
+          "lat": 25.1982,
+          "lon": 85.5149,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Potato, Onion, Paddy, Wheat"
+        }
+      ]
+    },
+    {
+      "state_name": "Chandigarh",
+      "state_lgd_code": 4,
+      "entity_type": "Union Territory",
+      "zone": "North",
+      "capital": "Chandigarh",
+      "lat": 30.7333,
+      "lon": 76.7794,
+      "total_districts": 1,
+      "districts": [
+        {
+          "name": "Chandigarh",
+          "code": 44,
+          "lat": 30.7333,
+          "lon": 76.7794,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Urban Horticulture, Floriculture, Vegetables"
+        }
+      ]
+    },
+    {
+      "state_name": "Chhattisgarh",
+      "state_lgd_code": 22,
+      "entity_type": "State",
+      "zone": "Central",
+      "capital": "Raipur",
+      "lat": 21.2514,
+      "lon": 81.6296,
+      "total_districts": 33,
+      "districts": [
+        {
+          "name": "Raipur",
+          "code": 378,
+          "lat": 21.2514,
+          "lon": 81.6296,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Lathyrus, Gram, Soybean"
+        },
+        {
+          "name": "Durg",
+          "code": 379,
+          "lat": 21.1904,
+          "lon": 81.2849,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Wheat, Vegetables, Mustard"
+        },
+        {
+          "name": "Bilaspur",
+          "code": 380,
+          "lat": 22.0797,
+          "lon": 82.1409,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Arhar, Mustard, Maize"
+        },
+        {
+          "name": "Bastar",
+          "code": 381,
+          "lat": 19.0744,
+          "lon": 82.0289,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Minor Millets (Kodo-Kutki), Tendu, Tamarind"
+        },
+        {
+          "name": "Rajnandgaon",
+          "code": 382,
+          "lat": 21.0974,
+          "lon": 81.0388,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Gram, Soybean, Groundnut"
+        }
+      ]
+    },
+    {
+      "state_name": "Dadra and Nagar Haveli and Daman and Diu",
+      "state_lgd_code": 26,
+      "entity_type": "Union Territory",
+      "zone": "West",
+      "capital": "Daman",
+      "lat": 20.3974,
+      "lon": 72.8328,
+      "total_districts": 3,
+      "districts": [
+        {
+          "name": "Daman",
+          "code": 464,
+          "lat": 20.3974,
+          "lon": 72.8328,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Paddy, Coconut, Sapota, Fish"
+        },
+        {
+          "name": "Diu",
+          "code": 465,
+          "lat": 20.7144,
+          "lon": 70.9874,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Bajra, Coconut, Marine Fish"
+        },
+        {
+          "name": "Dadra and Nagar Haveli",
+          "code": 466,
+          "lat": 20.2766,
+          "lon": 73.0083,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Paddy, Ragi, Small Millets, Pulses"
+        }
+      ]
+    },
+    {
+      "state_name": "Delhi",
+      "state_lgd_code": 7,
+      "entity_type": "Union Territory",
+      "zone": "North",
+      "capital": "New Delhi",
+      "lat": 28.6139,
+      "lon": 77.209,
+      "total_districts": 11,
+      "districts": [
+        {
+          "name": "North Delhi",
+          "code": 78,
+          "lat": 28.718,
+          "lon": 77.133,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Vegetables, Floriculture, Wheat, Mustard"
+        },
+        {
+          "name": "South West Delhi",
+          "code": 79,
+          "lat": 28.5921,
+          "lon": 77.046,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Wheat, Mustard, Vegetables, Fodder"
+        }
+      ]
+    },
+    {
+      "state_name": "Goa",
+      "state_lgd_code": 30,
+      "entity_type": "State",
+      "zone": "West",
+      "capital": "Panaji",
+      "lat": 15.4909,
+      "lon": 73.8278,
+      "total_districts": 2,
+      "districts": [
+        {
+          "name": "North Goa",
+          "code": 552,
+          "lat": 15.5494,
+          "lon": 73.8184,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Paddy, Cashew, Coconut, Arecanut, Mango"
+        },
+        {
+          "name": "South Goa",
+          "code": 553,
+          "lat": 15.2736,
+          "lon": 73.958,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Paddy, Sugarcane, Coconut, Black Pepper"
+        }
+      ]
+    },
+    {
+      "state_name": "Gujarat",
+      "state_lgd_code": 24,
+      "entity_type": "State",
+      "zone": "West",
+      "capital": "Gandhinagar",
+      "lat": 23.2156,
+      "lon": 72.6369,
+      "total_districts": 33,
+      "districts": [
+        {
+          "name": "Ahmedabad",
+          "code": 438,
+          "lat": 23.0225,
+          "lon": 72.5714,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Wheat, Cotton, Paddy, Castor"
+        },
+        {
+          "name": "Rajkot",
+          "code": 439,
+          "lat": 22.3039,
+          "lon": 70.8022,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Groundnut, Cotton, Cumin, Sesame"
+        },
+        {
+          "name": "Surat",
+          "code": 440,
+          "lat": 21.1702,
+          "lon": 72.8311,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Sugarcane, Banana, Paddy, Vegetables"
+        },
+        {
+          "name": "Banaskantha",
+          "code": 441,
+          "lat": 24.1724,
+          "lon": 72.4346,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Potato, Mustard, Castor, Isabgol, Dairy"
+        },
+        {
+          "name": "Junagadh",
+          "code": 442,
+          "lat": 21.5222,
+          "lon": 70.4579,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Groundnut, Kesar Mango, Wheat, Cotton"
+        },
+        {
+          "name": "Anand",
+          "code": 443,
+          "lat": 22.5645,
+          "lon": 72.9289,
+          "zone": "Zone 13 - Gujarat Plains and Hills Region",
+          "crops": "Dairy, Tobacco, Banana, Paddy, Maize"
+        }
+      ]
+    },
+    {
+      "state_name": "Haryana",
+      "state_lgd_code": 6,
+      "entity_type": "State",
+      "zone": "North",
+      "capital": "Chandigarh",
+      "lat": 29.0588,
+      "lon": 76.0856,
+      "total_districts": 22,
+      "districts": [
+        {
+          "name": "Karnal",
+          "code": 68,
+          "lat": 29.6857,
+          "lon": 76.9905,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Basmati Rice, Wheat, Sugarcane, Mustard"
+        },
+        {
+          "name": "Hisar",
+          "code": 69,
+          "lat": 29.1492,
+          "lon": 75.7217,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Cotton, Wheat, Mustard, Pearl Millet"
+        },
+        {
+          "name": "Ambala",
+          "code": 70,
+          "lat": 30.3782,
+          "lon": 76.7767,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Paddy, Wheat, Sugarcane, Sunflower"
+        },
+        {
+          "name": "Sirsa",
+          "code": 71,
+          "lat": 29.5349,
+          "lon": 75.0295,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Cotton, Wheat, Mustard, Guar"
+        },
+        {
+          "name": "Kurukshetra",
+          "code": 72,
+          "lat": 29.9695,
+          "lon": 76.8783,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Paddy, Wheat, Potato, Sunflower"
+        }
+      ]
+    },
+    {
+      "state_name": "Himachal Pradesh",
+      "state_lgd_code": 2,
+      "entity_type": "State",
+      "zone": "North",
+      "capital": "Shimla",
+      "lat": 31.1048,
+      "lon": 77.1734,
+      "total_districts": 12,
+      "districts": [
+        {
+          "name": "Shimla",
+          "code": 15,
+          "lat": 31.1048,
+          "lon": 77.1734,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Apple, Potato, Maize, Peas, Stone Fruits"
+        },
+        {
+          "name": "Kullu",
+          "code": 16,
+          "lat": 31.9579,
+          "lon": 77.1095,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Apple, Plum, Pomegranate, Trout"
+        },
+        {
+          "name": "Kangra",
+          "code": 17,
+          "lat": 32.0998,
+          "lon": 76.2691,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Tea, Paddy, Wheat, Maize, Citrus"
+        },
+        {
+          "name": "Solan",
+          "code": 18,
+          "lat": 30.9084,
+          "lon": 77.0999,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Tomato (Off-season), Mushroom, Ginger, Capsicum"
+        }
+      ]
+    },
+    {
+      "state_name": "Jammu and Kashmir",
+      "state_lgd_code": 1,
+      "entity_type": "Union Territory",
+      "zone": "North",
+      "capital": "Srinagar",
+      "lat": 34.0837,
+      "lon": 74.7973,
+      "total_districts": 20,
+      "districts": [
+        {
+          "name": "Srinagar",
+          "code": 1,
+          "lat": 34.0837,
+          "lon": 74.7973,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Saffron, Apple, Cherry, Almond, Walnut"
+        },
+        {
+          "name": "Jammu",
+          "code": 2,
+          "lat": 32.7266,
+          "lon": 74.857,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Basmati Rice, Wheat, Mustard, Maize"
+        },
+        {
+          "name": "Baramulla",
+          "code": 3,
+          "lat": 34.2094,
+          "lon": 74.3436,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Apple, Walnut, Maize, Paddy"
+        },
+        {
+          "name": "Anantnag",
+          "code": 4,
+          "lat": 33.7311,
+          "lon": 75.1487,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Rice, Apple, Walnut, Trout, Pulses"
+        }
+      ]
+    },
+    {
+      "state_name": "Jharkhand",
+      "state_lgd_code": 20,
+      "entity_type": "State",
+      "zone": "East",
+      "capital": "Ranchi",
+      "lat": 23.3441,
+      "lon": 85.3096,
+      "total_districts": 24,
+      "districts": [
+        {
+          "name": "Ranchi",
+          "code": 322,
+          "lat": 23.3441,
+          "lon": 85.3096,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Vegetables, Maize, Pulses"
+        },
+        {
+          "name": "Dhanbad",
+          "code": 323,
+          "lat": 23.7957,
+          "lon": 86.4304,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Maize, Mustard, Vegetables"
+        },
+        {
+          "name": "East Singhbhum",
+          "code": 324,
+          "lat": 22.8046,
+          "lon": 86.2029,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Minor Millets, Lac, Mustard"
+        },
+        {
+          "name": "Hazaribagh",
+          "code": 325,
+          "lat": 23.9925,
+          "lon": 85.3637,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy, Potato, Maize, Tomato"
+        }
+      ]
+    },
+    {
+      "state_name": "Karnataka",
+      "state_lgd_code": 29,
+      "entity_type": "State",
+      "zone": "South",
+      "capital": "Bengaluru",
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "total_districts": 31,
+      "districts": [
+        {
+          "name": "Bengaluru Rural",
+          "code": 516,
+          "lat": 13.2384,
+          "lon": 77.5346,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Ragi, Silk (Sericulture), Grapes, Vegetables"
+        },
+        {
+          "name": "Belagavi",
+          "code": 517,
+          "lat": 15.8497,
+          "lon": 74.4977,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Sugarcane, Soybean, Maize, Cotton"
+        },
+        {
+          "name": "Mysuru",
+          "code": 518,
+          "lat": 12.2958,
+          "lon": 76.6394,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Paddy, Ragi, Sugarcane, Cotton, Tobacco"
+        },
+        {
+          "name": "Dharwad",
+          "code": 519,
+          "lat": 15.4589,
+          "lon": 75.0078,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Cotton, Bengal Gram, Soybean, Chilli"
+        },
+        {
+          "name": "Shivamogga",
+          "code": 520,
+          "lat": 13.9299,
+          "lon": 75.5681,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Arecanut, Paddy, Ginger, Vanilla"
+        },
+        {
+          "name": "Kalaburagi",
+          "code": 521,
+          "lat": 17.3297,
+          "lon": 76.8343,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Tur (Red Gram Bowl), Sunflower, Jowar"
+        }
+      ]
+    },
+    {
+      "state_name": "Kerala",
+      "state_lgd_code": 32,
+      "entity_type": "State",
+      "zone": "South",
+      "capital": "Thiruvananthapuram",
+      "lat": 8.5241,
+      "lon": 76.9366,
+      "total_districts": 14,
+      "districts": [
+        {
+          "name": "Thiruvananthapuram",
+          "code": 554,
+          "lat": 8.5241,
+          "lon": 76.9366,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Coconut, Tapioca, Banana, Rubber"
+        },
+        {
+          "name": "Ernakulam",
+          "code": 555,
+          "lat": 9.9816,
+          "lon": 76.2999,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Paddy, Nutmeg, Pineapple, Fisheries"
+        },
+        {
+          "name": "Kozhikode",
+          "code": 556,
+          "lat": 11.2588,
+          "lon": 75.7804,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Coconut, Pepper, Arecanut, Ginger"
+        },
+        {
+          "name": "Palakkad",
+          "code": 557,
+          "lat": 10.7867,
+          "lon": 76.6548,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Paddy (Granary of Kerala), Groundnut, Sugarcane"
+        },
+        {
+          "name": "Wayanad",
+          "code": 558,
+          "lat": 11.6854,
+          "lon": 76.132,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Coffee, Pepper, Tea, Cardamom, Ginger"
+        },
+        {
+          "name": "Idukki",
+          "code": 559,
+          "lat": 9.8494,
+          "lon": 76.979,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Cardamom (Queen of Spices), Tea, Pepper"
+        }
+      ]
+    },
+    {
+      "state_name": "Ladakh",
+      "state_lgd_code": 37,
+      "entity_type": "Union Territory",
+      "zone": "North",
+      "capital": "Leh",
+      "lat": 34.1526,
+      "lon": 77.5771,
+      "total_districts": 4,
+      "districts": [
+        {
+          "name": "Leh",
+          "code": 9,
+          "lat": 34.1526,
+          "lon": 77.5771,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Barley, Seabuckthorn, Apricot, Pashmina Goat"
+        },
+        {
+          "name": "Kargil",
+          "code": 10,
+          "lat": 34.5539,
+          "lon": 76.1349,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Apricot, Barley, Wheat, Yak Products"
+        },
+        {
+          "name": "Zanskar",
+          "code": 1789,
+          "lat": 33.48,
+          "lon": 76.92,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Barley, Peas, Fodder, Yak Dairy"
+        },
+        {
+          "name": "Nubra",
+          "code": 1790,
+          "lat": 34.72,
+          "lon": 77.55,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Apricot, Seabuckthorn, Barley, Double-hump Camel"
+        }
+      ]
+    },
+    {
+      "state_name": "Lakshadweep",
+      "state_lgd_code": 31,
+      "entity_type": "Union Territory",
+      "zone": "Island",
+      "capital": "Kavaratti",
+      "lat": 10.5669,
+      "lon": 72.642,
+      "total_districts": 1,
+      "districts": [
+        {
+          "name": "Lakshadweep",
+          "code": 551,
+          "lat": 10.5669,
+          "lon": 72.642,
+          "zone": "Zone 15 - Island Region",
+          "crops": "Coconut, Tuna Fisheries, Desiccated Coconut"
+        }
+      ]
+    },
+    {
+      "state_name": "Madhya Pradesh",
+      "state_lgd_code": 23,
+      "entity_type": "State",
+      "zone": "Central",
+      "capital": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "total_districts": 55,
+      "districts": [
+        {
+          "name": "Bhopal",
+          "code": 389,
+          "lat": 23.2599,
+          "lon": 77.4126,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Wheat, Soybean, Gram, Mustard"
+        },
+        {
+          "name": "Indore",
+          "code": 390,
+          "lat": 22.7196,
+          "lon": 75.8577,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Soybean, Wheat, Potato, Onion, Garlic"
+        },
+        {
+          "name": "Ujjain",
+          "code": 391,
+          "lat": 23.1765,
+          "lon": 75.7885,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Soybean, Wheat, Gram, Garlic"
+        },
+        {
+          "name": "Hoshangabad",
+          "code": 392,
+          "lat": 22.7519,
+          "lon": 77.7289,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Wheat (Sharbati), Paddy, Gram, Moong"
+        },
+        {
+          "name": "Gwalior",
+          "code": 393,
+          "lat": 26.2183,
+          "lon": 78.1828,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Mustard, Wheat, Bajra, Potato"
+        },
+        {
+          "name": "Jabalpur",
+          "code": 394,
+          "lat": 23.1815,
+          "lon": 79.9864,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Paddy, Green Pea, Gram, Lentil"
+        },
+        {
+          "name": "Chhindwara",
+          "code": 395,
+          "lat": 22.0574,
+          "lon": 78.9382,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Maize (Corn City), Cotton, Orange, Potato"
+        }
+      ]
+    },
+    {
+      "state_name": "Maharashtra",
+      "state_lgd_code": 27,
+      "entity_type": "State",
+      "zone": "West",
+      "capital": "Mumbai",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "total_districts": 36,
+      "districts": [
+        {
+          "name": "Nashik",
+          "code": 477,
+          "lat": 19.9975,
+          "lon": 73.7898,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Onion, Grapes, Tomato, Pomegranate, Soybean"
+        },
+        {
+          "name": "Pune",
+          "code": 478,
+          "lat": 18.5204,
+          "lon": 73.8567,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Sugarcane, Floriculture, Soybean, Bajra"
+        },
+        {
+          "name": "Nagpur",
+          "code": 479,
+          "lat": 21.1458,
+          "lon": 79.0882,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Orange (Nagpur Santra), Cotton, Soybean, Tur"
+        },
+        {
+          "name": "Kolhapur",
+          "code": 480,
+          "lat": 16.705,
+          "lon": 74.2433,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Sugarcane, Jaggery, Paddy, Soybean, Dairy"
+        },
+        {
+          "name": "Aurangabad",
+          "code": 481,
+          "lat": 19.8762,
+          "lon": 75.3433,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Cotton, Maize, Bajra, Sweet Lime (Mosambi)"
+        },
+        {
+          "name": "Solapur",
+          "code": 482,
+          "lat": 17.6599,
+          "lon": 75.9064,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Pomegranate (Bhagwa), Jowar, Sugarcane, Grape"
+        },
+        {
+          "name": "Amravati",
+          "code": 483,
+          "lat": 20.932,
+          "lon": 77.7523,
+          "zone": "Zone 9 - Western Plateau and Hills Region",
+          "crops": "Cotton, Soybean, Tur, Orange"
+        }
+      ]
+    },
+    {
+      "state_name": "Manipur",
+      "state_lgd_code": 14,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Imphal",
+      "lat": 24.817,
+      "lon": 93.9368,
+      "total_districts": 16,
+      "districts": [
+        {
+          "name": "Imphal West",
+          "code": 253,
+          "lat": 24.817,
+          "lon": 93.9368,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Black Rice (Chak-hao), Vegetables"
+        },
+        {
+          "name": "Bishnupur",
+          "code": 254,
+          "lat": 24.63,
+          "lon": 93.76,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Cabbage, Fish, Water Chestnut"
+        },
+        {
+          "name": "Churachandpur",
+          "code": 255,
+          "lat": 24.3333,
+          "lon": 93.6667,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Ginger, Turmeric, Maize, Pineapple"
+        }
+      ]
+    },
+    {
+      "state_name": "Meghalaya",
+      "state_lgd_code": 17,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Shillong",
+      "lat": 25.5788,
+      "lon": 91.8933,
+      "total_districts": 12,
+      "districts": [
+        {
+          "name": "East Khasi Hills",
+          "code": 273,
+          "lat": 25.5788,
+          "lon": 91.8933,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Potato, Strawberry, Broomgrass, Honey"
+        },
+        {
+          "name": "West Jaintia Hills",
+          "code": 274,
+          "lat": 25.45,
+          "lon": 92.2,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Lakadong Turmeric (High Curcumin), Ginger"
+        },
+        {
+          "name": "Ri Bhoi",
+          "code": 275,
+          "lat": 25.9,
+          "lon": 91.88,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Pineapple, Ginger, Maize, Fishery"
+        }
+      ]
+    },
+    {
+      "state_name": "Mizoram",
+      "state_lgd_code": 15,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Aizawl",
+      "lat": 23.7271,
+      "lon": 92.7176,
+      "total_districts": 11,
+      "districts": [
+        {
+          "name": "Aizawl",
+          "code": 262,
+          "lat": 23.7271,
+          "lon": 92.7176,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Ginger, Chilli (Bird's Eye), Passion Fruit"
+        },
+        {
+          "name": "Champhai",
+          "code": 263,
+          "lat": 23.4757,
+          "lon": 93.3283,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Grape (Champagne grape), Rice, Passion Fruit"
+        },
+        {
+          "name": "Kolasib",
+          "code": 264,
+          "lat": 24.2246,
+          "lon": 92.6756,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Oil Palm, Arecanut, Banana, Turmeric"
+        }
+      ]
+    },
+    {
+      "state_name": "Nagaland",
+      "state_lgd_code": 13,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Kohima",
+      "lat": 25.6751,
+      "lon": 94.1086,
+      "total_districts": 16,
+      "districts": [
+        {
+          "name": "Kohima",
+          "code": 243,
+          "lat": 25.6751,
+          "lon": 94.1086,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy (Terrace rice), Naga Chilli (Bhut Jolokia)"
+        },
+        {
+          "name": "Mokokchung",
+          "code": 244,
+          "lat": 26.3248,
+          "lon": 94.5126,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Cardamom, Maize, Soybean, Coffee"
+        },
+        {
+          "name": "Dimapur",
+          "code": 245,
+          "lat": 25.9095,
+          "lon": 93.7265,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Pineapple, Mustard, Paddy, Vegetables"
+        }
+      ]
+    },
+    {
+      "state_name": "Odisha",
+      "state_lgd_code": 21,
+      "entity_type": "State",
+      "zone": "East",
+      "capital": "Bhubaneswar",
+      "lat": 20.2961,
+      "lon": 85.8245,
+      "total_districts": 30,
+      "districts": [
+        {
+          "name": "Khurda",
+          "code": 347,
+          "lat": 20.1809,
+          "lon": 85.621,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Pulses, Vegetables, Coconut"
+        },
+        {
+          "name": "Cuttack",
+          "code": 348,
+          "lat": 20.4625,
+          "lon": 85.8828,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy (CRRI hub), Jute, Vegetables, Fish"
+        },
+        {
+          "name": "Bargarh",
+          "code": 349,
+          "lat": 21.3333,
+          "lon": 83.6167,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Paddy (Rice Bowl of Odisha), Sugarcane"
+        },
+        {
+          "name": "Ganjam",
+          "code": 350,
+          "lat": 19.38,
+          "lon": 85.05,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Cashew, Kewda, Green Gram"
+        },
+        {
+          "name": "Koraput",
+          "code": 351,
+          "lat": 18.8135,
+          "lon": 82.7118,
+          "zone": "Zone 7 - Eastern Plateau and Hills Region",
+          "crops": "Finger Millet (Ragi), Coffee, Ginger, Pepper"
+        }
+      ]
+    },
+    {
+      "state_name": "Puducherry",
+      "state_lgd_code": 34,
+      "entity_type": "Union Territory",
+      "zone": "South",
+      "capital": "Puducherry",
+      "lat": 11.9416,
+      "lon": 79.8083,
+      "total_districts": 4,
+      "districts": [
+        {
+          "name": "Puducherry",
+          "code": 598,
+          "lat": 11.9416,
+          "lon": 79.8083,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Sugarcane, Coconut, Marine Fish"
+        },
+        {
+          "name": "Karaikal",
+          "code": 599,
+          "lat": 10.9254,
+          "lon": 79.838,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Pulses, Fisheries, Coconut"
+        },
+        {
+          "name": "Mahe",
+          "code": 600,
+          "lat": 11.7003,
+          "lon": 75.5342,
+          "zone": "Zone 12 - Western Coast Plains and Ghat Region",
+          "crops": "Coconut, Pepper, Spices"
+        },
+        {
+          "name": "Yanam",
+          "code": 601,
+          "lat": 16.7333,
+          "lon": 82.2167,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy, Coconut, Shrimp Aquaculture"
+        }
+      ]
+    },
+    {
+      "state_name": "Punjab",
+      "state_lgd_code": 3,
+      "entity_type": "State",
+      "zone": "North",
+      "capital": "Chandigarh",
+      "lat": 31.1471,
+      "lon": 75.3412,
+      "total_districts": 23,
+      "districts": [
+        {
+          "name": "Ludhiana",
+          "code": 34,
+          "lat": 30.901,
+          "lon": 75.8573,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Wheat, Paddy, Potato, Maize, Dairy"
+        },
+        {
+          "name": "Amritsar",
+          "code": 35,
+          "lat": 31.634,
+          "lon": 74.8723,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Basmati Rice, Wheat, Pea, Pear"
+        },
+        {
+          "name": "Jalandhar",
+          "code": 36,
+          "lat": 31.326,
+          "lon": 75.5762,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Potato (Seed Potato Hub), Wheat, Paddy, Maize"
+        },
+        {
+          "name": "Bathinda",
+          "code": 37,
+          "lat": 30.211,
+          "lon": 74.9455,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Cotton (White Gold Belt), Wheat, Mustard, Kinnow"
+        },
+        {
+          "name": "Sangrur",
+          "code": 38,
+          "lat": 30.2458,
+          "lon": 75.8421,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Paddy, Wheat, Barley, Mustard"
+        }
+      ]
+    },
+    {
+      "state_name": "Rajasthan",
+      "state_lgd_code": 8,
+      "entity_type": "State",
+      "zone": "North",
+      "capital": "Jaipur",
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "total_districts": 50,
+      "districts": [
+        {
+          "name": "Jaipur",
+          "code": 85,
+          "lat": 26.9124,
+          "lon": 75.7873,
+          "zone": "Zone 14 - Western Dry Region",
+          "crops": "Wheat, Mustard, Bajra, Barley, Gram"
+        },
+        {
+          "name": "Jodhpur",
+          "code": 86,
+          "lat": 26.2389,
+          "lon": 73.0243,
+          "zone": "Zone 14 - Western Dry Region",
+          "crops": "Bajra, Moong, Cumin, Guar, Isabgol"
+        },
+        {
+          "name": "Kota",
+          "code": 87,
+          "lat": 25.2138,
+          "lon": 75.8648,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Soybean, Wheat, Mustard, Garlic, Coriander"
+        },
+        {
+          "name": "Sri Ganganagar",
+          "code": 88,
+          "lat": 29.9038,
+          "lon": 73.8772,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Wheat, Cotton, Kinnow (Citrus Bowl), Mustard"
+        },
+        {
+          "name": "Bikaner",
+          "code": 89,
+          "lat": 28.0229,
+          "lon": 73.3119,
+          "zone": "Zone 14 - Western Dry Region",
+          "crops": "Moth Bean, Groundnut, Gram, Dates, Camel Milk"
+        },
+        {
+          "name": "Alwar",
+          "code": 90,
+          "lat": 27.553,
+          "lon": 76.6346,
+          "zone": "Zone 6 - Trans-Gangetic Plain Region",
+          "crops": "Mustard (Oilseed Hub), Bajra, Wheat, Onion"
+        }
+      ]
+    },
+    {
+      "state_name": "Sikkim",
+      "state_lgd_code": 11,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Gangtok",
+      "lat": 27.3389,
+      "lon": 88.6065,
+      "total_districts": 6,
+      "districts": [
+        {
+          "name": "East Sikkim (Gangtok)",
+          "code": 228,
+          "lat": 27.3389,
+          "lon": 88.6065,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Organic Large Cardamom, Ginger, Kiwi, Cymbidium Orchid"
+        },
+        {
+          "name": "West Sikkim (Gyalshing)",
+          "code": 229,
+          "lat": 27.2833,
+          "lon": 88.25,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Organic Maize, Buckwheat, Cherry Pepper (Dalle Khursani)"
+        },
+        {
+          "name": "South Sikkim (Namchi)",
+          "code": 230,
+          "lat": 27.1667,
+          "lon": 88.35,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Organic Large Cardamom, Mandarin Orange, Ginger"
+        },
+        {
+          "name": "North Sikkim (Mangan)",
+          "code": 231,
+          "lat": 27.5,
+          "lon": 88.5333,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Large Cardamom, Apple, Buckwheat"
+        }
+      ]
+    },
+    {
+      "state_name": "Tamil Nadu",
+      "state_lgd_code": 33,
+      "entity_type": "State",
+      "zone": "South",
+      "capital": "Chennai",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "total_districts": 38,
+      "districts": [
+        {
+          "name": "Coimbatore",
+          "code": 562,
+          "lat": 11.0168,
+          "lon": 76.9558,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Cotton, Maize, Coconut, Poultry, Sugarcane"
+        },
+        {
+          "name": "Thanjavur",
+          "code": 563,
+          "lat": 10.787,
+          "lon": 79.1378,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Paddy (Rice Bowl of TN), Coconut, Black Gram"
+        },
+        {
+          "name": "Madurai",
+          "code": 564,
+          "lat": 9.9252,
+          "lon": 78.1198,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Paddy, Jasmine (Madurai Malli), Pulses, Banana"
+        },
+        {
+          "name": "Salem",
+          "code": 565,
+          "lat": 11.6643,
+          "lon": 78.146,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Tapioca (Sago Hub), Mango, Turmeric, Coffee"
+        },
+        {
+          "name": "Erode",
+          "code": 566,
+          "lat": 11.341,
+          "lon": 77.7172,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Turmeric (Yellow City), Sugarcane, Banana, Maize"
+        },
+        {
+          "name": "Tiruchirappalli",
+          "code": 567,
+          "lat": 10.7905,
+          "lon": 78.7047,
+          "zone": "Zone 11 - East Coast Plains and Hills",
+          "crops": "Banana, Paddy, Sugarcane, Onion"
+        }
+      ]
+    },
+    {
+      "state_name": "Telangana",
+      "state_lgd_code": 36,
+      "entity_type": "State",
+      "zone": "South",
+      "capital": "Hyderabad",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "total_districts": 33,
+      "districts": [
+        {
+          "name": "Warangal",
+          "code": 501,
+          "lat": 17.9689,
+          "lon": 79.5941,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Cotton, Chilli, Paddy, Maize"
+        },
+        {
+          "name": "Nizamabad",
+          "code": 502,
+          "lat": 18.6725,
+          "lon": 78.0941,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Turmeric, Paddy, Sugarcane, Soybean"
+        },
+        {
+          "name": "Karimnagar",
+          "code": 503,
+          "lat": 18.4386,
+          "lon": 79.1288,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Paddy, Cotton, Maize, Groundnut"
+        },
+        {
+          "name": "Khammam",
+          "code": 504,
+          "lat": 17.2473,
+          "lon": 80.1514,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Chilli, Cotton, Paddy, Mango"
+        },
+        {
+          "name": "Nalgonda",
+          "code": 505,
+          "lat": 17.0575,
+          "lon": 79.2684,
+          "zone": "Zone 10 - Southern Plateau and Hills",
+          "crops": "Sweet Orange (Mosambi), Paddy, Cotton"
+        }
+      ]
+    },
+    {
+      "state_name": "Tripura",
+      "state_lgd_code": 16,
+      "entity_type": "State",
+      "zone": "North East",
+      "capital": "Agartala",
+      "lat": 23.8315,
+      "lon": 91.2868,
+      "total_districts": 8,
+      "districts": [
+        {
+          "name": "West Tripura (Agartala)",
+          "code": 265,
+          "lat": 23.8315,
+          "lon": 91.2868,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Rubber, Paddy, Tea, Pineapple (Queen Pineapple)"
+        },
+        {
+          "name": "South Tripura",
+          "code": 266,
+          "lat": 23.23,
+          "lon": 91.5,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Jackfruit, Betel Nut, Mustard"
+        },
+        {
+          "name": "Gomati",
+          "code": 267,
+          "lat": 23.53,
+          "lon": 91.48,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Paddy, Fishery, Banana, Vegetables"
+        }
+      ]
+    },
+    {
+      "state_name": "Uttar Pradesh",
+      "state_lgd_code": 9,
+      "entity_type": "State",
+      "zone": "North",
+      "capital": "Lucknow",
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "total_districts": 75,
+      "districts": [
+        {
+          "name": "Varanasi",
+          "code": 135,
+          "lat": 25.3176,
+          "lon": 82.9739,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Vegetables (IIVR hub), Paddy, Wheat, Mango"
+        },
+        {
+          "name": "Lucknow",
+          "code": 136,
+          "lat": 26.8467,
+          "lon": 80.9462,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Mango (Dasheri), Wheat, Paddy, Mint (Mentha)"
+        },
+        {
+          "name": "Agra",
+          "code": 137,
+          "lat": 27.1767,
+          "lon": 78.0081,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Potato (Potato Capital), Mustard, Bajra, Wheat"
+        },
+        {
+          "name": "Bareilly",
+          "code": 138,
+          "lat": 28.367,
+          "lon": 79.4304,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Sugarcane, Wheat, Paddy, Mint"
+        },
+        {
+          "name": "Meerut",
+          "code": 139,
+          "lat": 28.9845,
+          "lon": 77.7064,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Sugarcane (Sugar Belt), Wheat, Maize, Potato"
+        },
+        {
+          "name": "Gorakhpur",
+          "code": 140,
+          "lat": 26.7606,
+          "lon": 83.3732,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Sugarcane, Paddy, Wheat, Lentil"
+        },
+        {
+          "name": "Prayagraj (Allahabad)",
+          "code": 141,
+          "lat": 25.4358,
+          "lon": 81.8463,
+          "zone": "Zone 4 - Middle Gangetic Plain Region",
+          "crops": "Guava (Allahabad Safeda), Wheat, Paddy, Mustard"
+        },
+        {
+          "name": "Aligarh",
+          "code": 142,
+          "lat": 27.8974,
+          "lon": 78.088,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Wheat, Mustard, Bajra, Potato, Dairy"
+        },
+        {
+          "name": "Jhansi",
+          "code": 143,
+          "lat": 25.4484,
+          "lon": 78.5685,
+          "zone": "Zone 8 - Central Plateau and Hills Region",
+          "crops": "Bundelkhand Pulses, Gram, Sesame, Groundnut"
+        }
+      ]
+    },
+    {
+      "state_name": "Uttarakhand",
+      "state_lgd_code": 5,
+      "entity_type": "State",
+      "zone": "North",
+      "capital": "Dehradun",
+      "lat": 30.3165,
+      "lon": 78.0322,
+      "total_districts": 13,
+      "districts": [
+        {
+          "name": "Dehradun",
+          "code": 56,
+          "lat": 30.3165,
+          "lon": 78.0322,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Basmati Rice, Litchi, Mango, Tea"
+        },
+        {
+          "name": "Haridwar",
+          "code": 57,
+          "lat": 29.9457,
+          "lon": 78.1642,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Sugarcane, Paddy, Wheat, Mango"
+        },
+        {
+          "name": "Udham Singh Nagar",
+          "code": 58,
+          "lat": 28.98,
+          "lon": 79.52,
+          "zone": "Zone 5 - Upper Gangetic Plain Region",
+          "crops": "Paddy (Tarai Rice Bowl), Wheat, Sugarcane, Poplar"
+        },
+        {
+          "name": "Nainital",
+          "code": 59,
+          "lat": 29.3919,
+          "lon": 79.4542,
+          "zone": "Zone 1 - Western Himalayan Region",
+          "crops": "Peach, Plum, Apple, Off-season Vegetables"
+        }
+      ]
+    },
+    {
+      "state_name": "West Bengal",
+      "state_lgd_code": 19,
+      "entity_type": "State",
+      "zone": "East",
+      "capital": "Kolkata",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "total_districts": 23,
+      "districts": [
+        {
+          "name": "Bardhaman (Purba Bardhaman)",
+          "code": 308,
+          "lat": 23.2324,
+          "lon": 87.8615,
+          "zone": "Zone 3 - Lower Gangetic Plain Region",
+          "crops": "Paddy (Rice Bowl of Bengal), Potato, Mustard, Jute"
+        },
+        {
+          "name": "Hooghly",
+          "code": 309,
+          "lat": 22.903,
+          "lon": 88.3968,
+          "zone": "Zone 3 - Lower Gangetic Plain Region",
+          "crops": "Potato, Jute, Paddy, Vegetables"
+        },
+        {
+          "name": "Nadia",
+          "code": 310,
+          "lat": 23.471,
+          "lon": 88.5565,
+          "zone": "Zone 3 - Lower Gangetic Plain Region",
+          "crops": "Jute, Paddy, Oilseeds, Floriculture, Banana"
+        },
+        {
+          "name": "Murshidabad",
+          "code": 311,
+          "lat": 24.1759,
+          "lon": 88.2802,
+          "zone": "Zone 3 - Lower Gangetic Plain Region",
+          "crops": "Jute, Silk (Mulberry), Paddy, Mango, Mustard"
+        },
+        {
+          "name": "Darjeeling",
+          "code": 312,
+          "lat": 27.041,
+          "lon": 88.2663,
+          "zone": "Zone 2 - Eastern Himalayan Region",
+          "crops": "Darjeeling GI Tea, Cardamom, Mandarin Orange, Ginger"
+        },
+        {
+          "name": "Malda",
+          "code": 313,
+          "lat": 25.0,
+          "lon": 88.1333,
+          "zone": "Zone 3 - Lower Gangetic Plain Region",
+          "crops": "Mango (Fazli/Himsagar), Silk, Jute, Paddy"
+        }
+      ]
+    }
+  ],
+  "total_districts_canonical": 790,
+  "snapshot_timestamp": "2026-11-25T16:00:00+05:30"
+}

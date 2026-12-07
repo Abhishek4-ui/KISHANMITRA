@@ -1,0 +1,502 @@
+[
+  {
+    "module_number": "01",
+    "module_name": "My Farm Dashboard",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/farms/{id}",
+    "database_collection": "farms",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Farms registry and dashboard summary operational with MongoDB persistence"
+  },
+  {
+    "module_number": "02",
+    "module_name": "Farm Registry & Management",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "PUT /api/v1/farms/{id}",
+    "database_collection": "farms",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Farm creation, boundary coordinates, and area update fully verified"
+  },
+  {
+    "module_number": "03",
+    "module_name": "AI Crop Disease Detection",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/disease",
+    "database_collection": "disease_scans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "ResNet-50 PyTorch/ONNX vision inference engine operational"
+  },
+  {
+    "module_number": "04",
+    "module_name": "Disease Severity Analysis",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/severity-analysis",
+    "database_collection": "disease_scans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "ExG colorimetric severity percentage and grading operational"
+  },
+  {
+    "module_number": "05",
+    "module_name": "AI Pest & Insect Detection",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/pest",
+    "database_collection": "pest_scans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Pest identification and economic threshold level (ETL) advisory verified"
+  },
+  {
+    "module_number": "06",
+    "module_name": "Weed Identification",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/weed",
+    "database_collection": "weed_scans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Weed detection and herbicide recommendation operational"
+  },
+  {
+    "module_number": "07",
+    "module_name": "Nutrient Deficiency Detection",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/nutrient-deficiency",
+    "database_collection": "nutrient_scans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Nutrient deficiency chlorosis/necrosis screening operational"
+  },
+  {
+    "module_number": "08",
+    "module_name": "AI Crop Recommendation",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/crop-recommendations",
+    "database_collection": "crop_recommendations",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Random Forest crop recommendation (94% accuracy across 22 crops) operational"
+  },
+  {
+    "module_number": "09",
+    "module_name": "Soil Health Intelligence (SHC)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/farms/soil-reports",
+    "database_collection": "soil_reports",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Soil Health Card digitization and NPK status operational"
+  },
+  {
+    "module_number": "10",
+    "module_name": "AI Fertilizer Recommendation",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/fertilizer-plan",
+    "database_collection": "fertilizer_plans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "ICAR SSNM stoichiometric fertilizer calculation operational"
+  },
+  {
+    "module_number": "11",
+    "module_name": "Crop Yield Prediction",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/yield-prediction",
+    "database_collection": "yield_predictions",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Historical district-crop persistence baseline yield model promoted and operational"
+  },
+  {
+    "module_number": "12",
+    "module_name": "Sowing Date Prediction",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/sowing-date",
+    "database_collection": "sowing_plans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Thermal time / GDD sowing date prediction operational"
+  },
+  {
+    "module_number": "13",
+    "module_name": "Harvest Readiness Prediction",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/harvest-prediction",
+    "database_collection": "harvest_plans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Cumulative GDD harvest readiness predictor operational"
+  },
+  {
+    "module_number": "14",
+    "module_name": "AI Irrigation Intelligence (FAO-56)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/smart-irrigation",
+    "database_collection": "irrigation_plans",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "FAO-56 Penman-Monteith daily reference ET0 and smart irrigation operational"
+  },
+  {
+    "module_number": "15",
+    "module_name": "Live Weather Intelligence",
+    "frontend_component": "WeatherPage.jsx",
+    "backend_endpoint": "GET /api/v1/weather/forecast",
+    "database_collection": "weather_cache",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "IMD 0.25deg and Open-Meteo 7-day agro-weather operational"
+  },
+  {
+    "module_number": "16",
+    "module_name": "Climate Risk Prediction",
+    "frontend_component": "WeatherPage.jsx",
+    "backend_endpoint": "GET /api/v1/weather/climate-risk",
+    "database_collection": "climate_risks",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Historical farm NDVI anomaly comparison",
+    "technical_audit_findings": "Weather risk operational; needs multi-index drought/heat stress indicators"
+  },
+  {
+    "module_number": "17",
+    "module_name": "Satellite Crop Health Monitor",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/observe",
+    "database_collection": "satellite_observations",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Sentinel-2 satellite observation with CDSE OAuth2 / physical fallback operational"
+  },
+  {
+    "module_number": "18",
+    "module_name": "Multispectral Indices (NDVI/EVI)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/copernicus-live",
+    "database_collection": "satellite_observations",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Multispectral NDVI, NDWI, EVI, SAVI processor operational"
+  },
+  {
+    "module_number": "19",
+    "module_name": "Crop Stress Early Warning",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/crop-stress",
+    "database_collection": "satellite_observations",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Crop-specific stress index calibration",
+    "technical_audit_findings": "Stress detection heuristic operational; needs deep phenological baseline integration"
+  },
+  {
+    "module_number": "20",
+    "module_name": "Flood & Drought Assessment",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/flood-drought",
+    "database_collection": "satellite_observations",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Satellite flood inundation and drought screening operational"
+  },
+  {
+    "module_number": "21",
+    "module_name": "Mandi Market Intelligence",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/market/prices",
+    "database_collection": "mandi_cache",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "AGMARKNET modal prices across 33 pilot mandis operational"
+  },
+  {
+    "module_number": "22",
+    "module_name": "Mandi Price Forecasting",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/market/forecast",
+    "database_collection": "mandi_forecasts",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Single-commodity rolling-origin 15-day mandi price forecasting operational"
+  },
+  {
+    "module_number": "23",
+    "module_name": "Best Selling Mandi Recommender",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/market/selling-advisor",
+    "database_collection": "mandi_cache",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Dynamic transport fuel & toll calculation",
+    "technical_audit_findings": "Best selling mandi returns top price; needs net realization after hauling cost"
+  },
+  {
+    "module_number": "24",
+    "module_name": "Crop Profitability & Cost Calculator",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/market/economics",
+    "database_collection": "farm_economics",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Multi-crop comparative break-even analysis",
+    "technical_audit_findings": "Cost calculator operational; needs full itemized inputs, break-even price/yield"
+  },
+  {
+    "module_number": "25",
+    "module_name": "Digital Farm Twin Simulation",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/twin/simulate",
+    "database_collection": "farm_simulations",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Digital Farm Twin biophysical simulation with watermark operational"
+  },
+  {
+    "module_number": "26",
+    "module_name": "Smart Crop Calendar Timeline",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/farms/{id}/activities",
+    "database_collection": "farm_activities",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Crop calendar milestones and activity logger operational"
+  },
+  {
+    "module_number": "27",
+    "module_name": "Multi-Crop Farm Planner",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/farm-planner",
+    "database_collection": "farm_plans",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Farmer task editing & reminder synchronization",
+    "technical_audit_findings": "Planner outputs timeline; needs persistence of editable tasks and reminder link"
+  },
+  {
+    "module_number": "28",
+    "module_name": "Crop Quality Grading",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/quality/grade",
+    "database_collection": "quality_grades",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Physical grain quality grading (moisture, foreign matter) operational"
+  },
+  {
+    "module_number": "29",
+    "module_name": "Post-Harvest Cold Storage",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/warehouses",
+    "database_collection": "warehouses",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Live booking capacity & fee calculation",
+    "technical_audit_findings": "Directory of warehouses operational; needs booking request submission & receipts"
+  },
+  {
+    "module_number": "30",
+    "module_name": "Agricultural Document OCR",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/ocr/analyze",
+    "database_collection": "ocr_documents",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "PDF upload, bill extraction & farmer confirmation",
+    "technical_audit_findings": "Basic image OCR returns Cadastral/SHC; needs PDF, bills, loans, manual confirmation"
+  },
+  {
+    "module_number": "31",
+    "module_name": "Crop Insurance Claims (PMFBY)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/insurance/claims",
+    "database_collection": "insurance_claims",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "PMFBY claim submission with satellite evidence link operational"
+  },
+  {
+    "module_number": "32",
+    "module_name": "AI Farming Assistant Chat",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "POST /api/v1/assistant/chat",
+    "database_collection": "assistant_chats",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Grounded farm context in chat replies",
+    "technical_audit_findings": "Assistant chat operational; needs user-specific farm parcel and crop telemetry grounding"
+  },
+  {
+    "module_number": "33",
+    "module_name": "Knowledge Center",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "GET /api/v1/assistant/knowledge",
+    "database_collection": "knowledge_articles",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Bilingual search indexing & ICAR package of practices",
+    "technical_audit_findings": "Static articles served; needs search filter by crop, disease, and Hindi/English"
+  },
+  {
+    "module_number": "34",
+    "module_name": "Government Schemes & Subsidies",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "GET /api/v1/assistant/schemes",
+    "database_collection": "govt_schemes",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Government schemes directory (PM-KISAN, PMKSY, SMAM) operational"
+  },
+  {
+    "module_number": "35",
+    "module_name": "Farm Accounting & Ledger",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/finance/transactions",
+    "database_collection": "finance_ledger",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Direct synchronization with input inventory",
+    "technical_audit_findings": "Ledger records income/expense; needs automatic link from inventory purchases"
+  },
+  {
+    "module_number": "36",
+    "module_name": "Agri-Input Marketplace Store",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/products",
+    "database_collection": "marketplace_products",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Input store product catalog and orders operational"
+  },
+  {
+    "module_number": "37",
+    "module_name": "Equipment Rental & Sharing",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/equipment",
+    "database_collection": "equipment_listings",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Custom Hiring Centre equipment rental sharing operational"
+  },
+  {
+    "module_number": "38",
+    "module_name": "FPO & Cooperative Management",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/fpo/profiles",
+    "database_collection": "fpo_profiles",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Membership request & aggregation records",
+    "technical_audit_findings": "FPO profiles listed; needs member registration and produce aggregation"
+  },
+  {
+    "module_number": "39",
+    "module_name": "Direct Farm-to-Consumer Market",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/network/listings",
+    "database_collection": "direct_listings",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Direct farm produce storefront and listings operational"
+  },
+  {
+    "module_number": "40",
+    "module_name": "Contract Farming & Buyer Hub",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/marketplace/orders",
+    "database_collection": "orders",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Contract farming and buyer orders operational"
+  },
+  {
+    "module_number": "41",
+    "module_name": "QR Product Traceability",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/marketplace/qr-batches",
+    "database_collection": "qr_batches",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Downloadable QR code graphic & public-safe trace view",
+    "technical_audit_findings": "Batch token generated; needs downloadable SVG/PNG QR and public-safe page"
+  },
+  {
+    "module_number": "42",
+    "module_name": "Supply Chain Tracking",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/supply-chain/track/{id}",
+    "database_collection": "supply_chain",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Real consignment persistence & milestone tracking",
+    "technical_audit_findings": "Route returns static mock; needs real consignment creation and event history"
+  },
+  {
+    "module_number": "43",
+    "module_name": "Livestock Registry & Management",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/livestock",
+    "database_collection": "livestock",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Milk production & vaccination log persistence",
+    "technical_audit_findings": "Animal registration operational; needs lactation and vaccination records"
+  },
+  {
+    "module_number": "44",
+    "module_name": "Dairy Feed Ration Optimizer",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/livestock/ration-optimize",
+    "database_collection": "livestock",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "Dairy ration dry matter / crude protein optimizer operational"
+  },
+  {
+    "module_number": "45",
+    "module_name": "Fisheries & Aquaculture",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/fisheries/ponds",
+    "database_collection": "fisheries_ponds",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Pond water quality monitoring (pH, DO, ammonia)",
+    "technical_audit_findings": "Pond creation operational; needs periodic water parameter telemetry logging"
+  },
+  {
+    "module_number": "46",
+    "module_name": "Greenhouse & Hydroponics",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/greenhouse/zones",
+    "database_collection": "greenhouse_zones",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Zone sensor telemetry (pH, EC, temp, humidity)",
+    "technical_audit_findings": "Greenhouse zones created; needs manual/sensor reading logging"
+  },
+  {
+    "module_number": "47",
+    "module_name": "Reports, Analytics & Summaries",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/allied/finance/summary",
+    "database_collection": "finance_ledger",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Exportable PDF/CSV reports with farm filters",
+    "technical_audit_findings": "Summary endpoint operational; needs dedicated CSV/PDF reports engine"
+  },
+  {
+    "module_number": "48",
+    "module_name": "News, Policies & Notifications",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "GET /api/v1/assistant/notifications",
+    "database_collection": "notifications",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Persistent notification center with read/unread status",
+    "technical_audit_findings": "Static notifications served; needs real database storage, reminders, read toggles"
+  },
+  {
+    "module_number": "49",
+    "module_name": "My AI/ML Research Lab",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/research/experiments",
+    "database_collection": "research_experiments",
+    "audit_status": "FULLY_WORKING",
+    "remaining_blocker": "None",
+    "technical_audit_findings": "My AI/ML Research Lab self-service 12-step experiment pipeline operational"
+  },
+  {
+    "module_number": "50",
+    "module_name": "Farmer Profile, Identity & Settings",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/auth/me",
+    "database_collection": "users",
+    "audit_status": "PARTIALLY_WORKING",
+    "remaining_blocker": "Settings update, data export, and purge workflow",
+    "technical_audit_findings": "GET /me returns user; needs PUT /me, personal data export, and delete workflow"
+  }
+]

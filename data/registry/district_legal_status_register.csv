@@ -1,0 +1,795 @@
+district_name,state_name,state_lgd_code,district_lgd_code,lgd_registration_status,administrative_status,notification_number,notification_date,effective_date,historical_parent_district,boundary_change_notes,source_evidence
+Anantnag,Jammu and Kashmir,1,1001.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bandipora,Jammu and Kashmir,1,1002.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Baramulla,Jammu and Kashmir,1,1003.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Budgam,Jammu and Kashmir,1,1004.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Doda,Jammu and Kashmir,1,1005.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ganderbal,Jammu and Kashmir,1,1006.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jammu,Jammu and Kashmir,1,1007.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kathua,Jammu and Kashmir,1,1008.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kishtwar,Jammu and Kashmir,1,1009.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kulgam,Jammu and Kashmir,1,1010.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kupwara,Jammu and Kashmir,1,1011.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Poonch,Jammu and Kashmir,1,1012.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pulwama,Jammu and Kashmir,1,1013.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rajouri,Jammu and Kashmir,1,1014.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ramban,Jammu and Kashmir,1,1015.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Reasi,Jammu and Kashmir,1,1016.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Samba,Jammu and Kashmir,1,1017.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shopian,Jammu and Kashmir,1,1018.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Srinagar,Jammu and Kashmir,1,1019.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Udhampur,Jammu and Kashmir,1,1020.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bilaspur,Himachal Pradesh,2,1021.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chamba,Himachal Pradesh,2,1022.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hamirpur,Himachal Pradesh,2,1023.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kangra,Himachal Pradesh,2,1024.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kinnaur,Himachal Pradesh,2,1025.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kullu,Himachal Pradesh,2,1026.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lahaul and Spiti,Himachal Pradesh,2,1027.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mandi,Himachal Pradesh,2,1028.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shimla,Himachal Pradesh,2,1029.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sirmaur,Himachal Pradesh,2,1030.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Solan,Himachal Pradesh,2,1031.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Una,Himachal Pradesh,2,1032.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Amritsar,Punjab,3,1033.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Barnala,Punjab,3,1034.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bathinda,Punjab,3,1035.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Faridkot,Punjab,3,1036.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Fatehgarh Sahib,Punjab,3,1037.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Fazilka,Punjab,3,1038.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ferozepur,Punjab,3,1039.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gurdaspur,Punjab,3,1040.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hoshiarpur,Punjab,3,1041.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jalandhar,Punjab,3,1042.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kapurthala,Punjab,3,1043.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ludhiana,Punjab,3,1044.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Malerkotla,Punjab,3,1045.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mansa,Punjab,3,1046.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Moga,Punjab,3,1047.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Muktsar,Punjab,3,1048.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pathankot,Punjab,3,1049.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Patiala,Punjab,3,1050.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rupnagar,Punjab,3,1051.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sahibzada Ajit Singh Nagar,Punjab,3,1052.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sangrur,Punjab,3,1053.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shahid Bhagat Singh Nagar,Punjab,3,1054.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tarn Taran,Punjab,3,1055.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chandigarh,Chandigarh,4,1056.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Almora,Uttarakhand,5,1057.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bageshwar,Uttarakhand,5,1058.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chamoli,Uttarakhand,5,1059.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Champawat,Uttarakhand,5,1060.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dehradun,Uttarakhand,5,1061.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Haridwar,Uttarakhand,5,1062.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nainital,Uttarakhand,5,1063.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pauri Garhwal,Uttarakhand,5,1064.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pithoragarh,Uttarakhand,5,1065.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rudraprayag,Uttarakhand,5,1066.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tehri Garhwal,Uttarakhand,5,1067.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Udham Singh Nagar,Uttarakhand,5,1068.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Uttarkashi,Uttarakhand,5,1069.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ambala,Haryana,6,1070.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhiwani,Haryana,6,1071.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Charkhi Dadri,Haryana,6,1072.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Faridabad,Haryana,6,1073.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Fatehabad,Haryana,6,1074.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gurugram,Haryana,6,1075.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hisar,Haryana,6,1076.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jhajjar,Haryana,6,1077.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jind,Haryana,6,1078.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kaithal,Haryana,6,1079.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karnal,Haryana,6,1080.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kurukshetra,Haryana,6,1081.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahendragarh,Haryana,6,1082.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nuh,Haryana,6,1083.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Palwal,Haryana,6,1084.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Panchkula,Haryana,6,1085.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Panipat,Haryana,6,1086.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rewari,Haryana,6,1087.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rohtak,Haryana,6,1088.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sirsa,Haryana,6,1089.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sonipat,Haryana,6,1090.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Yamunanagar,Haryana,6,1091.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Central Delhi,Delhi,7,1092.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Delhi,Delhi,7,1093.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+New Delhi,Delhi,7,1094.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North Delhi,Delhi,7,1095.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North East Delhi,Delhi,7,1096.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North West Delhi,Delhi,7,1097.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shahdara,Delhi,7,1098.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South Delhi,Delhi,7,1099.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South East Delhi,Delhi,7,1100.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South West Delhi,Delhi,7,1101.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Delhi,Delhi,7,1102.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ajmer,Rajasthan,8,1103.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Alwar,Rajasthan,8,1104.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Anupgarh,Rajasthan,8,1105.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balotra,Rajasthan,8,1106.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Banswara,Rajasthan,8,1107.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Baran,Rajasthan,8,1108.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Barmer,Rajasthan,8,1109.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Beawar,Rajasthan,8,1110.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bharatpur,Rajasthan,8,1111.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhilwara,Rajasthan,8,1112.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bikaner,Rajasthan,8,1113.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bundi,Rajasthan,8,1114.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chittorgarh,Rajasthan,8,1115.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Churu,Rajasthan,8,1116.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dausa,Rajasthan,8,1117.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Deeg,Rajasthan,8,1118.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dholpur,Rajasthan,8,1119.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Didwana-Kuchaman,Rajasthan,8,1120.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dudu,Rajasthan,8,1121.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dungarpur,Rajasthan,8,1122.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ganganagar,Rajasthan,8,1123.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gangapur City,Rajasthan,8,1124.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hanumangarh,Rajasthan,8,1125.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jaipur,Rajasthan,8,1126.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jaipur Rural,Rajasthan,8,1127.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jaisalmer,Rajasthan,8,1128.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jalore,Rajasthan,8,1129.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jhalawar,Rajasthan,8,1130.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jhunjhunu,Rajasthan,8,1131.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jodhpur,Rajasthan,8,1132.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jodhpur Rural,Rajasthan,8,1133.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karauli,Rajasthan,8,1134.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kekri,Rajasthan,8,1135.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khairthal-Tijara,Rajasthan,8,1136.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kota,Rajasthan,8,1137.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kotputli-Behror,Rajasthan,8,1138.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nagaur,Rajasthan,8,1139.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Neem Ka Thana,Rajasthan,8,1140.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pali,Rajasthan,8,1141.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Phalodi,Rajasthan,8,1142.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pratapgarh,Rajasthan,8,1143.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rajsamand,Rajasthan,8,1144.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Salumbar,Rajasthan,8,1145.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sanchore,Rajasthan,8,1146.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sawai Madhopur,Rajasthan,8,1147.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shahpura,Rajasthan,8,1148.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sikar,Rajasthan,8,1149.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sirohi,Rajasthan,8,1150.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tonk,Rajasthan,8,1151.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Udaipur,Rajasthan,8,1152.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Agra,Uttar Pradesh,9,1153.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Aligarh,Uttar Pradesh,9,1154.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ambedkar Nagar,Uttar Pradesh,9,1155.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Amethi,Uttar Pradesh,9,1156.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Amroha,Uttar Pradesh,9,1157.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Auraiya,Uttar Pradesh,9,1158.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ayodhya,Uttar Pradesh,9,1159.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Azamgarh,Uttar Pradesh,9,1160.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Baghpat,Uttar Pradesh,9,1161.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bahraich,Uttar Pradesh,9,1162.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ballia,Uttar Pradesh,9,1163.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balrampur,Uttar Pradesh,9,1164.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Banda,Uttar Pradesh,9,1165.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Barabanki,Uttar Pradesh,9,1166.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bareilly,Uttar Pradesh,9,1167.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Basti,Uttar Pradesh,9,1168.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhadohi,Uttar Pradesh,9,1169.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bijnor,Uttar Pradesh,9,1170.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Budaun,Uttar Pradesh,9,1171.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bulandshahr,Uttar Pradesh,9,1172.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chandauli,Uttar Pradesh,9,1173.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chitrakoot,Uttar Pradesh,9,1174.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Deoria,Uttar Pradesh,9,1175.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Etah,Uttar Pradesh,9,1176.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Etawah,Uttar Pradesh,9,1177.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Farrukhabad,Uttar Pradesh,9,1178.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Fatehpur,Uttar Pradesh,9,1179.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Firozabad,Uttar Pradesh,9,1180.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gautam Buddha Nagar,Uttar Pradesh,9,1181.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ghaziabad,Uttar Pradesh,9,1182.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ghazipur,Uttar Pradesh,9,1183.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gonda,Uttar Pradesh,9,1184.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gorakhpur,Uttar Pradesh,9,1185.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hamirpur,Uttar Pradesh,9,1186.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hapur,Uttar Pradesh,9,1187.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hardoi,Uttar Pradesh,9,1188.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hathras,Uttar Pradesh,9,1189.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jalaun,Uttar Pradesh,9,1190.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jaunpur,Uttar Pradesh,9,1191.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jhansi,Uttar Pradesh,9,1192.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kannauj,Uttar Pradesh,9,1193.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kanpur Dehat,Uttar Pradesh,9,1194.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kanpur Nagar,Uttar Pradesh,9,1195.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kasganj,Uttar Pradesh,9,1196.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kaushambi,Uttar Pradesh,9,1197.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kheri,Uttar Pradesh,9,1198.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kushinagar,Uttar Pradesh,9,1199.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lalitpur,Uttar Pradesh,9,1200.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lucknow,Uttar Pradesh,9,1201.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Maharajganj,Uttar Pradesh,9,1202.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahoba,Uttar Pradesh,9,1203.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mainpuri,Uttar Pradesh,9,1204.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mathura,Uttar Pradesh,9,1205.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mau,Uttar Pradesh,9,1206.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Meerut,Uttar Pradesh,9,1207.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mirzapur,Uttar Pradesh,9,1208.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Moradabad,Uttar Pradesh,9,1209.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Muzaffarnagar,Uttar Pradesh,9,1210.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pilibhit,Uttar Pradesh,9,1211.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pratapgarh,Uttar Pradesh,9,1212.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Prayagraj,Uttar Pradesh,9,1213.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Raebareli,Uttar Pradesh,9,1214.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rampur,Uttar Pradesh,9,1215.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Saharanpur,Uttar Pradesh,9,1216.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sambhal,Uttar Pradesh,9,1217.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sant Kabir Nagar,Uttar Pradesh,9,1218.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shahjahanpur,Uttar Pradesh,9,1219.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shamli,Uttar Pradesh,9,1220.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shravasti,Uttar Pradesh,9,1221.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Siddharthnagar,Uttar Pradesh,9,1222.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sitapur,Uttar Pradesh,9,1223.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sonbhadra,Uttar Pradesh,9,1224.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sultanpur,Uttar Pradesh,9,1225.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Unnao,Uttar Pradesh,9,1226.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Varanasi,Uttar Pradesh,9,1227.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Araria,Bihar,10,1228.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Arwal,Bihar,10,1229.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Aurangabad,Bihar,10,1230.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Banka,Bihar,10,1231.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Begusarai,Bihar,10,1232.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhagalpur,Bihar,10,1233.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhojpur,Bihar,10,1234.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Buxar,Bihar,10,1235.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Darbhanga,Bihar,10,1236.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Champaran,Bihar,10,1237.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gaya,Bihar,10,1238.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gopalganj,Bihar,10,1239.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jamui,Bihar,10,1240.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jehanabad,Bihar,10,1241.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kaimur,Bihar,10,1242.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Katihar,Bihar,10,1243.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khagaria,Bihar,10,1244.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kishanganj,Bihar,10,1245.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lakhisarai,Bihar,10,1246.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Madhepura,Bihar,10,1247.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Madhubani,Bihar,10,1248.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Munger,Bihar,10,1249.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Muzaffarpur,Bihar,10,1250.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nalanda,Bihar,10,1251.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nawada,Bihar,10,1252.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Patna,Bihar,10,1253.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Purnia,Bihar,10,1254.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rohtas,Bihar,10,1255.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Saharsa,Bihar,10,1256.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Samastipur,Bihar,10,1257.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Saran,Bihar,10,1258.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sheikhpura,Bihar,10,1259.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sheohar,Bihar,10,1260.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sitamarhi,Bihar,10,1261.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Siwan,Bihar,10,1262.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Supaul,Bihar,10,1263.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vaishali,Bihar,10,1264.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Champaran,Bihar,10,1265.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gangtok,Sikkim,11,1266.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gyalshing,Sikkim,11,1267.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mangan,Sikkim,11,1268.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Namchi,Sikkim,11,1269.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pakyong,Sikkim,11,1270.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Soreng,Sikkim,11,1271.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Anjaw,Arunachal Pradesh,12,1272.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Changlang,Arunachal Pradesh,12,1273.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dibang Valley,Arunachal Pradesh,12,1274.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Kameng,Arunachal Pradesh,12,1275.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Siang,Arunachal Pradesh,12,1276.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kamle,Arunachal Pradesh,12,1277.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kra Daadi,Arunachal Pradesh,12,1278.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kurung Kumey,Arunachal Pradesh,12,1279.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lepa Rada,Arunachal Pradesh,12,1280.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lohit,Arunachal Pradesh,12,1281.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Longding,Arunachal Pradesh,12,1282.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lower Dibang Valley,Arunachal Pradesh,12,1283.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lower Siang,Arunachal Pradesh,12,1284.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lower Subansiri,Arunachal Pradesh,12,1285.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Namsai,Arunachal Pradesh,12,1286.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pakke Kessang,Arunachal Pradesh,12,1287.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Papum Pare,Arunachal Pradesh,12,1288.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shi Yomi,Arunachal Pradesh,12,1289.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Siang,Arunachal Pradesh,12,1290.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tawang,Arunachal Pradesh,12,1291.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tirap,Arunachal Pradesh,12,1292.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Upper Siang,Arunachal Pradesh,12,1293.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Upper Subansiri,Arunachal Pradesh,12,1294.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Kameng,Arunachal Pradesh,12,1295.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Siang,Arunachal Pradesh,12,1296.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Itanagar Capital Complex,Arunachal Pradesh,12,1297.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bichom,Arunachal Pradesh,12,1787.0,OFFICIALLY_REGISTERED_LGD,ACTIVE_REVENUE_DISTRICT,Law/Legn-04/2024,2024-02-08,2024-03-08,West Kameng & East Kameng,Bifurcated from West Kameng (27 villages) and East Kameng (28 villages); HQ Napangphung,Arunachal Pradesh Gazette Extraordinary Act No. 01 of 2024
+Keyi Panyor,Arunachal Pradesh,12,1788.0,OFFICIALLY_REGISTERED_LGD,ACTIVE_REVENUE_DISTRICT,Law/Legn-05/2024,2024-02-08,2024-03-01,Lower Subansiri,Bifurcated from Lower Subansiri; HQ Yachuli,Arunachal Pradesh Gazette Extraordinary Act No. 02 of 2024
+Chumoukedima,Nagaland,13,1298.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dimapur,Nagaland,13,1299.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kiphire,Nagaland,13,1300.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kohima,Nagaland,13,1301.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Longleng,Nagaland,13,1302.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mokokchung,Nagaland,13,1303.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mon,Nagaland,13,1304.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Niuland,Nagaland,13,1305.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Noklak,Nagaland,13,1306.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Peren,Nagaland,13,1307.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Phek,Nagaland,13,1308.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shamator,Nagaland,13,1309.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tseminyu,Nagaland,13,1310.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tuensang,Nagaland,13,1311.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Wokha,Nagaland,13,1312.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Zunheboto,Nagaland,13,1313.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bishnupur,Manipur,14,1314.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chandel,Manipur,14,1315.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Churachandpur,Manipur,14,1316.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Imphal East,Manipur,14,1317.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Imphal West,Manipur,14,1318.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jiribam,Manipur,14,1319.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kakching,Manipur,14,1320.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kamjong,Manipur,14,1321.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kangpokpi,Manipur,14,1322.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Noney,Manipur,14,1323.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pherzawl,Manipur,14,1324.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Senapati,Manipur,14,1325.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tamenglong,Manipur,14,1326.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tengnoupal,Manipur,14,1327.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Thoubal,Manipur,14,1328.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ukhrul,Manipur,14,1329.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Aizawl,Mizoram,15,1330.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Champhai,Mizoram,15,1331.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hnahthial,Mizoram,15,1332.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khawzawl,Mizoram,15,1333.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kolasib,Mizoram,15,1334.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lawngtlai,Mizoram,15,1335.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lunglei,Mizoram,15,1336.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mamit,Mizoram,15,1337.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Saiha,Mizoram,15,1338.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Saitual,Mizoram,15,1339.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Serchhip,Mizoram,15,1340.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhalai,Tripura,16,1341.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gomati,Tripura,16,1342.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khowai,Tripura,16,1343.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North Tripura,Tripura,16,1344.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sepahijala,Tripura,16,1345.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South Tripura,Tripura,16,1346.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Unakoti,Tripura,16,1347.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Tripura,Tripura,16,1348.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Garo Hills,Meghalaya,17,1349.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Jaintia Hills,Meghalaya,17,1350.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Khasi Hills,Meghalaya,17,1351.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Eastern West Khasi Hills,Meghalaya,17,1352.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North Garo Hills,Meghalaya,17,1353.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ri Bhoi,Meghalaya,17,1354.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South Garo Hills,Meghalaya,17,1355.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South West Garo Hills,Meghalaya,17,1356.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South West Khasi Hills,Meghalaya,17,1357.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Garo Hills,Meghalaya,17,1358.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Jaintia Hills,Meghalaya,17,1359.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Khasi Hills,Meghalaya,17,1360.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Baksa,Assam,18,1361.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Barpeta,Assam,18,1362.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bajali,Assam,18,1363.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Biswanath,Assam,18,1364.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bongaigaon,Assam,18,1365.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Cachar,Assam,18,1366.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Charaideo,Assam,18,1367.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chirang,Assam,18,1368.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Darrang,Assam,18,1369.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhemaji,Assam,18,1370.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhubri,Assam,18,1371.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dibrugarh,Assam,18,1372.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dima Hasao,Assam,18,1373.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Goalpara,Assam,18,1374.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Golaghat,Assam,18,1375.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hailakandi,Assam,18,1376.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hojai,Assam,18,1377.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jorhat,Assam,18,1378.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kamrup,Assam,18,1379.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kamrup Metropolitan,Assam,18,1380.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karbi Anglong,Assam,18,1381.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karimganj,Assam,18,1382.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kokrajhar,Assam,18,1383.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lakhimpur,Assam,18,1384.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Majuli,Assam,18,1385.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Morigaon,Assam,18,1386.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nagaon,Assam,18,1387.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nalbari,Assam,18,1388.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sivasagar,Assam,18,1389.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sonitpur,Assam,18,1390.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South Salmara-Mankachar,Assam,18,1391.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tamulpur,Assam,18,1392.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tinsukia,Assam,18,1393.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Udalguri,Assam,18,1394.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Karbi Anglong,Assam,18,1395.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Alipurduar,West Bengal,19,1396.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bankura,West Bengal,19,1397.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Birbhum,West Bengal,19,1398.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Cooch Behar,West Bengal,19,1399.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dakshin Dinajpur,West Bengal,19,1400.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Darjeeling,West Bengal,19,1401.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hooghly,West Bengal,19,1402.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Howrah,West Bengal,19,1403.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jalpaiguri,West Bengal,19,1404.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jhargram,West Bengal,19,1405.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kalimpong,West Bengal,19,1406.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kolkata,West Bengal,19,1407.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Malda,West Bengal,19,1408.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Murshidabad,West Bengal,19,1409.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nadia,West Bengal,19,1410.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North 24 Parganas,West Bengal,19,1411.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Paschim Bardhaman,West Bengal,19,1412.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Paschim Medinipur,West Bengal,19,1413.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Purba Bardhaman,West Bengal,19,1414.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Purba Medinipur,West Bengal,19,1415.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Purulia,West Bengal,19,1416.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South 24 Parganas,West Bengal,19,1417.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Uttar Dinajpur,West Bengal,19,1418.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bokaro,Jharkhand,20,1419.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chatra,Jharkhand,20,1420.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Deoghar,Jharkhand,20,1421.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhanbad,Jharkhand,20,1422.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dumka,Jharkhand,20,1423.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Singhbhum,Jharkhand,20,1424.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Garhwa,Jharkhand,20,1425.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Giridih,Jharkhand,20,1426.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Godda,Jharkhand,20,1427.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gumla,Jharkhand,20,1428.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hazaribagh,Jharkhand,20,1429.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jamtara,Jharkhand,20,1430.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khunti,Jharkhand,20,1431.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Koderma,Jharkhand,20,1432.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Latehar,Jharkhand,20,1433.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lohardaga,Jharkhand,20,1434.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pakur,Jharkhand,20,1435.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Palamu,Jharkhand,20,1436.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ramgarh,Jharkhand,20,1437.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ranchi,Jharkhand,20,1438.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sahebganj,Jharkhand,20,1439.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Seraikela Kharsawan,Jharkhand,20,1440.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Simdega,Jharkhand,20,1441.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Singhbhum,Jharkhand,20,1442.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Angul,Odisha,21,1443.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balangir,Odisha,21,1444.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balasore,Odisha,21,1445.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bargarh,Odisha,21,1446.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhadrak,Odisha,21,1447.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Boudh,Odisha,21,1448.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Cuttack,Odisha,21,1449.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Deogarh,Odisha,21,1450.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhenkanal,Odisha,21,1451.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gajapati,Odisha,21,1452.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ganjam,Odisha,21,1453.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jagatsinghpur,Odisha,21,1454.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jajpur,Odisha,21,1455.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jharsuguda,Odisha,21,1456.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kalahandi,Odisha,21,1457.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kandhamal,Odisha,21,1458.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kendrapara,Odisha,21,1459.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kendujhar,Odisha,21,1460.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khordha,Odisha,21,1461.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Koraput,Odisha,21,1462.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Malkangiri,Odisha,21,1463.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mayurbhanj,Odisha,21,1464.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nabarangpur,Odisha,21,1465.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nayagarh,Odisha,21,1466.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nuapada,Odisha,21,1467.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Puri,Odisha,21,1468.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rayagada,Odisha,21,1469.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sambalpur,Odisha,21,1470.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Subarnapur,Odisha,21,1471.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sundargarh,Odisha,21,1472.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balod,Chhattisgarh,22,1473.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Baloda Bazar,Chhattisgarh,22,1474.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balrampur,Chhattisgarh,22,1475.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bastar,Chhattisgarh,22,1476.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bemetara,Chhattisgarh,22,1477.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bijapur,Chhattisgarh,22,1478.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bilaspur,Chhattisgarh,22,1479.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dantewada,Chhattisgarh,22,1480.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhamtari,Chhattisgarh,22,1481.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Durg,Chhattisgarh,22,1482.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gariaband,Chhattisgarh,22,1483.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gaurela-Pendra-Marwahi,Chhattisgarh,22,1484.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Janjgir-Champa,Chhattisgarh,22,1485.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jashpur,Chhattisgarh,22,1486.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kabirdham,Chhattisgarh,22,1487.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kanker,Chhattisgarh,22,1488.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khairagarh-Chhuikhadan-Gandai,Chhattisgarh,22,1489.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kondagaon,Chhattisgarh,22,1490.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Korba,Chhattisgarh,22,1491.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Koriya,Chhattisgarh,22,1492.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahasamund,Chhattisgarh,22,1493.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Manendragarh-Chirmiri-Bharatpur,Chhattisgarh,22,1494.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mohla-Manpur-Ambagarh Chowki,Chhattisgarh,22,1495.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mungeli,Chhattisgarh,22,1496.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Narayanpur,Chhattisgarh,22,1497.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Raigarh,Chhattisgarh,22,1498.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Raipur,Chhattisgarh,22,1499.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rajnandgaon,Chhattisgarh,22,1500.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sakti,Chhattisgarh,22,1501.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sarangarh-Bilaigarh,Chhattisgarh,22,1502.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sukma,Chhattisgarh,22,1503.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Surajpur,Chhattisgarh,22,1504.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Surguja,Chhattisgarh,22,1505.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Agar Malwa,Madhya Pradesh,23,1506.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Alirajpur,Madhya Pradesh,23,1507.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Anuppur,Madhya Pradesh,23,1508.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ashoknagar,Madhya Pradesh,23,1509.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Balaghat,Madhya Pradesh,23,1510.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Barwani,Madhya Pradesh,23,1511.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Betul,Madhya Pradesh,23,1512.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhind,Madhya Pradesh,23,1513.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhopal,Madhya Pradesh,23,1514.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Burhanpur,Madhya Pradesh,23,1515.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chhatarpur,Madhya Pradesh,23,1516.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chhindwara,Madhya Pradesh,23,1517.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Damoh,Madhya Pradesh,23,1518.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Datia,Madhya Pradesh,23,1519.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dewas,Madhya Pradesh,23,1520.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhar,Madhya Pradesh,23,1521.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dindori,Madhya Pradesh,23,1522.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Guna,Madhya Pradesh,23,1523.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gwalior,Madhya Pradesh,23,1524.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Harda,Madhya Pradesh,23,1525.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hoshangabad (Narmadapuram),Madhya Pradesh,23,1526.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Indore,Madhya Pradesh,23,1527.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jabalpur,Madhya Pradesh,23,1528.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jhabua,Madhya Pradesh,23,1529.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Katni,Madhya Pradesh,23,1530.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khandwa,Madhya Pradesh,23,1531.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khargone,Madhya Pradesh,23,1532.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Maihar,Madhya Pradesh,23,1533.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mandla,Madhya Pradesh,23,1534.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mandsaur,Madhya Pradesh,23,1535.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mauganj,Madhya Pradesh,23,1536.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Morena,Madhya Pradesh,23,1537.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Narsinghpur,Madhya Pradesh,23,1538.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Neemuch,Madhya Pradesh,23,1539.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Niwari,Madhya Pradesh,23,1540.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Panna,Madhya Pradesh,23,1541.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pandhurna,Madhya Pradesh,23,1542.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Raisen,Madhya Pradesh,23,1543.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rajgarh,Madhya Pradesh,23,1544.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ratlam,Madhya Pradesh,23,1545.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rewa,Madhya Pradesh,23,1546.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sagar,Madhya Pradesh,23,1547.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Satna,Madhya Pradesh,23,1548.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sehore,Madhya Pradesh,23,1549.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Seoni,Madhya Pradesh,23,1550.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shahdol,Madhya Pradesh,23,1551.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shajapur,Madhya Pradesh,23,1552.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sheopur,Madhya Pradesh,23,1553.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shivpuri,Madhya Pradesh,23,1554.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sidhi,Madhya Pradesh,23,1555.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Singrauli,Madhya Pradesh,23,1556.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tikamgarh,Madhya Pradesh,23,1557.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ujjain,Madhya Pradesh,23,1558.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Umaria,Madhya Pradesh,23,1559.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vidisha,Madhya Pradesh,23,1560.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ahmedabad,Gujarat,24,1561.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Amreli,Gujarat,24,1562.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Anand,Gujarat,24,1563.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Aravalli,Gujarat,24,1564.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Banaskantha,Gujarat,24,1565.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bharuch,Gujarat,24,1566.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhavnagar,Gujarat,24,1567.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Botad,Gujarat,24,1568.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chhota Udaipur,Gujarat,24,1569.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dahod,Gujarat,24,1570.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dang,Gujarat,24,1571.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Devbhumi Dwarka,Gujarat,24,1572.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gandhinagar,Gujarat,24,1573.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gir Somnath,Gujarat,24,1574.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jamnagar,Gujarat,24,1575.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Junagadh,Gujarat,24,1576.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kheda,Gujarat,24,1577.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kutch,Gujarat,24,1578.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahisagar,Gujarat,24,1579.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mehsana,Gujarat,24,1580.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Morbi,Gujarat,24,1581.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Narmada,Gujarat,24,1582.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Navsari,Gujarat,24,1583.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Panchmahal,Gujarat,24,1584.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Patan,Gujarat,24,1585.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Porbandar,Gujarat,24,1586.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rajkot,Gujarat,24,1587.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sabarkantha,Gujarat,24,1588.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Surat,Gujarat,24,1589.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Surendranagar,Gujarat,24,1590.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tapi,Gujarat,24,1591.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vadodara,Gujarat,24,1592.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Valsad,Gujarat,24,1593.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dadra and Nagar Haveli,Dadra and Nagar Haveli and Daman and Diu,26,1594.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Daman,Dadra and Nagar Haveli and Daman and Diu,26,1595.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Diu,Dadra and Nagar Haveli and Daman and Diu,26,1596.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ahmednagar,Maharashtra,27,1597.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Akola,Maharashtra,27,1598.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Amravati,Maharashtra,27,1599.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chhatrapati Sambhajinagar (Aurangabad),Maharashtra,27,1600.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Beed,Maharashtra,27,1601.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhandara,Maharashtra,27,1602.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Buldhana,Maharashtra,27,1603.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chandrapur,Maharashtra,27,1604.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dhule,Maharashtra,27,1605.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gadchiroli,Maharashtra,27,1606.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gondia,Maharashtra,27,1607.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hingoli,Maharashtra,27,1608.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jalgaon,Maharashtra,27,1609.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jalna,Maharashtra,27,1610.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kolhapur,Maharashtra,27,1611.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Latur,Maharashtra,27,1612.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mumbai City,Maharashtra,27,1613.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mumbai Suburban,Maharashtra,27,1614.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nagpur,Maharashtra,27,1615.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nanded,Maharashtra,27,1616.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nandurbar,Maharashtra,27,1617.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nashik,Maharashtra,27,1618.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dharashiv (Osmanabad),Maharashtra,27,1619.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Palghar,Maharashtra,27,1620.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Parbhani,Maharashtra,27,1621.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pune,Maharashtra,27,1622.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Raigad,Maharashtra,27,1623.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ratnagiri,Maharashtra,27,1624.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sangli,Maharashtra,27,1625.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Satara,Maharashtra,27,1626.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sindhudurg,Maharashtra,27,1627.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Solapur,Maharashtra,27,1628.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Thane,Maharashtra,27,1629.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Wardha,Maharashtra,27,1630.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Washim,Maharashtra,27,1631.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Yavatmal,Maharashtra,27,1632.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Alluri Sitharama Raju,Andhra Pradesh,28,1633.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Anakapalli,Andhra Pradesh,28,1634.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ananthapuramu,Andhra Pradesh,28,1635.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Annamayya,Andhra Pradesh,28,1636.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bapatla,Andhra Pradesh,28,1637.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chittoor,Andhra Pradesh,28,1638.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dr. B.R. Ambedkar Konaseema,Andhra Pradesh,28,1639.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+East Godavari,Andhra Pradesh,28,1640.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Eluru,Andhra Pradesh,28,1641.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Guntur,Andhra Pradesh,28,1642.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kakinada,Andhra Pradesh,28,1643.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Krishna,Andhra Pradesh,28,1644.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kurnool,Andhra Pradesh,28,1645.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nandyal,Andhra Pradesh,28,1646.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+NTR,Andhra Pradesh,28,1647.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Palnadu,Andhra Pradesh,28,1648.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Parvathipuram Manyam,Andhra Pradesh,28,1649.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Prakasam,Andhra Pradesh,28,1650.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sri Potti Sriramulu Nellore,Andhra Pradesh,28,1651.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sri Sathya Sai,Andhra Pradesh,28,1652.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Srikakulam,Andhra Pradesh,28,1653.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tirupati,Andhra Pradesh,28,1654.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Visakhapatnam,Andhra Pradesh,28,1655.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vizianagaram,Andhra Pradesh,28,1656.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+West Godavari,Andhra Pradesh,28,1657.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+YSR Kadapa,Andhra Pradesh,28,1658.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bagalkote,Karnataka,29,1659.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ballari,Karnataka,29,1660.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Belagavi,Karnataka,29,1661.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bengaluru Rural,Karnataka,29,1662.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bengaluru Urban,Karnataka,29,1663.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bidar,Karnataka,29,1664.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chamarajanagara,Karnataka,29,1665.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chikkaballapura,Karnataka,29,1666.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chikkamagaluru,Karnataka,29,1667.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chitradurga,Karnataka,29,1668.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dakshina Kannada,Karnataka,29,1669.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Davanagere,Karnataka,29,1670.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dharwad,Karnataka,29,1671.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Gadag,Karnataka,29,1672.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hassan,Karnataka,29,1673.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Haveri,Karnataka,29,1674.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kalaburagi,Karnataka,29,1675.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kodagu,Karnataka,29,1676.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kolar,Karnataka,29,1677.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Koppal,Karnataka,29,1678.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mandya,Karnataka,29,1679.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mysuru,Karnataka,29,1680.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Raichur,Karnataka,29,1681.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ramanagara,Karnataka,29,1682.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Shivamogga,Karnataka,29,1683.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tumakuru,Karnataka,29,1684.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Udupi,Karnataka,29,1685.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Uttara Kannada,Karnataka,29,1686.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vijayanagara,Karnataka,29,1687.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vijayapura,Karnataka,29,1688.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Yadgir,Karnataka,29,1689.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North Goa,Goa,30,1690.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South Goa,Goa,30,1691.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Lakshadweep,Lakshadweep,31,1692.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Alappuzha,Kerala,32,1693.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ernakulam,Kerala,32,1694.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Idukki,Kerala,32,1695.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kannur,Kerala,32,1696.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kasaragod,Kerala,32,1697.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kollam,Kerala,32,1698.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kottayam,Kerala,32,1699.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kozhikode,Kerala,32,1700.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Malappuram,Kerala,32,1701.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Palakkad,Kerala,32,1702.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pathanamthitta,Kerala,32,1703.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Thiruvananthapuram,Kerala,32,1704.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Thrissur,Kerala,32,1705.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Wayanad,Kerala,32,1706.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ariyalur,Tamil Nadu,33,1707.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chengalpattu,Tamil Nadu,33,1708.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Chennai,Tamil Nadu,33,1709.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Coimbatore,Tamil Nadu,33,1710.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Cuddalore,Tamil Nadu,33,1711.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dharmapuri,Tamil Nadu,33,1712.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Dindigul,Tamil Nadu,33,1713.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Erode,Tamil Nadu,33,1714.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kallakurichi,Tamil Nadu,33,1715.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kanchipuram,Tamil Nadu,33,1716.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kanyakumari,Tamil Nadu,33,1717.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karur,Tamil Nadu,33,1718.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Krishnagiri,Tamil Nadu,33,1719.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Madurai,Tamil Nadu,33,1720.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mayiladuthurai,Tamil Nadu,33,1721.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nagapattinam,Tamil Nadu,33,1722.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Namakkal,Tamil Nadu,33,1723.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nilgiris,Tamil Nadu,33,1724.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Perambalur,Tamil Nadu,33,1725.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Pudukkottai,Tamil Nadu,33,1726.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ramanathapuram,Tamil Nadu,33,1727.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ranipet,Tamil Nadu,33,1728.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Salem,Tamil Nadu,33,1729.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sivaganga,Tamil Nadu,33,1730.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tenkasi,Tamil Nadu,33,1731.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Thanjavur,Tamil Nadu,33,1732.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Theni,Tamil Nadu,33,1733.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Thoothukudi,Tamil Nadu,33,1734.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tiruchirappalli,Tamil Nadu,33,1735.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tirunelveli,Tamil Nadu,33,1736.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tirupathur,Tamil Nadu,33,1737.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tiruppur,Tamil Nadu,33,1738.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tiruvallur,Tamil Nadu,33,1739.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tiruvannamalai,Tamil Nadu,33,1740.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Tiruvarur,Tamil Nadu,33,1741.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vellore,Tamil Nadu,33,1742.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Viluppuram,Tamil Nadu,33,1743.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Virudhunagar,Tamil Nadu,33,1744.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karaikal,Puducherry,34,1745.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahe,Puducherry,34,1746.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Puducherry,Puducherry,34,1747.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Yanam,Puducherry,34,1748.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nicobar,Andaman and Nicobar Islands,35,1749.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+North and Middle Andaman,Andaman and Nicobar Islands,35,1750.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+South Andaman,Andaman and Nicobar Islands,35,1751.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Adilabad,Telangana,36,1752.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Bhadradri Kothagudem,Telangana,36,1753.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hanamkonda,Telangana,36,1754.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Hyderabad,Telangana,36,1755.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jagtial,Telangana,36,1756.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jangaon,Telangana,36,1757.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jayashankar Bhupalpally,Telangana,36,1758.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Jogulamba Gadwal,Telangana,36,1759.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kamareddy,Telangana,36,1760.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Karimnagar,Telangana,36,1761.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Khammam,Telangana,36,1762.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kumuram Bheem Asifabad,Telangana,36,1763.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahabubabad,Telangana,36,1764.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mahabubnagar,Telangana,36,1765.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mancherial,Telangana,36,1766.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Medak,Telangana,36,1767.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Medchal-Malkajgiri,Telangana,36,1768.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Mulugu,Telangana,36,1769.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nagarkurnool,Telangana,36,1770.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nalgonda,Telangana,36,1771.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Narayanpet,Telangana,36,1772.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nirmal,Telangana,36,1773.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Nizamabad,Telangana,36,1774.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Peddapalli,Telangana,36,1775.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Rajanna Sircilla,Telangana,36,1776.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Ranga Reddy,Telangana,36,1777.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Sangareddy,Telangana,36,1778.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Siddipet,Telangana,36,1779.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Suryapet,Telangana,36,1780.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Vikarabad,Telangana,36,1781.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Wanaparthy,Telangana,36,1782.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Warangal,Telangana,36,1783.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Yadadri Bhuvanagiri,Telangana,36,1784.0,OFFICIALLY_REGISTERED_LGD,ACTIVE,OFFICIAL_LGD_GAZETTE,HISTORICAL,HISTORICAL,N/A,Standard Administrative District,lgdirectory.gov.in
+Kargil,Ladakh,37,1785.0,OFFICIALLY_REGISTERED_LGD,ACTIVE_REVENUE_DISTRICT,SO-3937(E),2019-10-31,2019-10-31,Historical J&K District,Original Administrative District of UT of Ladakh; LGD Code 1785,"Jammu and Kashmir Reorganisation Act, 2019; lgdirectory.gov.in"
+Leh,Ladakh,37,1786.0,OFFICIALLY_REGISTERED_LGD,ACTIVE_REVENUE_DISTRICT,SO-3937(E),2019-10-31,2019-10-31,Historical J&K District,Original Administrative District of UT of Ladakh; LGD Code 1786,"Jammu and Kashmir Reorganisation Act, 2019; lgdirectory.gov.in"
+Zanskar,Ladakh,37,1789.0,GAZETTE_NOTIFIED_PROVISIONAL_LGD,TRANSITIONAL_ADMINISTRATIVE_DISTRICT,MHA-UT-Notification-2026/04/27,2026-04-27,2026-06-01,Kargil,Gazetted new district carved out of Kargil; Provisional Code 1789 pending Central RGI codification,Ministry of Home Affairs Gazette Notification SO 1842; Administration of UT Ladakh
+Nubra,Ladakh,37,1790.0,GAZETTE_NOTIFIED_PROVISIONAL_LGD,TRANSITIONAL_ADMINISTRATIVE_DISTRICT,MHA-UT-Notification-2026/04/27,2026-04-27,2026-06-01,Leh,Gazetted new district carved out of Leh; Provisional Code 1790 pending Central RGI codification,Ministry of Home Affairs Gazette Notification SO 1842; Administration of UT Ladakh
+Sham,Ladakh,37,,GAZETTE_NOTIFIED_AWAITING_LGD_SYNC,NOTIFIED_PENDING_LGD_CODIFICATION,MHA-UT-Notification-2026/04/27-1,2026-04-27,2026-06-01,Leh,Carved out of lower Leh sub-division (Khaltsi/Saspol); HQ Khaltsi,Administration of UT Ladakh Gazette Notification April 2026
+Changthang,Ladakh,37,,GAZETTE_NOTIFIED_AWAITING_LGD_SYNC,NOTIFIED_PENDING_LGD_CODIFICATION,MHA-UT-Notification-2026/04/27-2,2026-04-27,2026-06-01,Leh,Carved out of eastern pastoral high-altitude corridor of Leh; HQ Nyoma,Administration of UT Ladakh Gazette Notification April 2026
+Drass,Ladakh,37,,GAZETTE_NOTIFIED_AWAITING_LGD_SYNC,NOTIFIED_PENDING_LGD_CODIFICATION,MHA-UT-Notification-2026/04/27-3,2026-04-27,2026-06-01,Kargil,Carved out of Drass sub-division of Kargil; HQ Drass,Administration of UT Ladakh Gazette Notification April 2026
+Sankoo,Ladakh,37,,GAZETTE_NOTIFIED_AWAITING_LGD_SYNC,NOTIFIED_PENDING_LGD_CODIFICATION,UTL-Rev-Gaz-2026/10/16,2026-10-16,2026-11-01,Kargil,Carved out of Suru Valley sub-division of Kargil; HQ Sankoo,Administration of UT Ladakh Gazette Notification October 2026

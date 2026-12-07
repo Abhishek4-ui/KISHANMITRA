@@ -1,0 +1,168 @@
+{
+  "dataset_metadata": {
+    "title": "ICAR-Aligned Crop Disease Taxonomy and Integrated Pest Management Benchmark",
+    "version": "2026.1",
+    "institution": "Indian Council of Agricultural Research (ICAR) & State Agricultural Universities (SAUs)",
+    "license": "Open Data Commons Open Database License (ODbL) / Public Agro-Research Access",
+    "total_classes": 24,
+    "crops_covered": 11
+  },
+  "records": [
+    {
+      "crop": "Rice",
+      "disease_name": "Rice Blast",
+      "scientific_name": "Magnaporthe oryzae",
+      "symptoms": "Spindle-shaped elliptical lesions with ash-grey centers and dark brown margins on leaves; neck blast causes panicle choking.",
+      "favorable_conditions": "High relative humidity (>90%), night temp 20-24°C, excess nitrogen fertilization.",
+      "severity_levels": ["Mild: <5% leaf area", "Moderate: 5-25% leaf area", "Severe: >25% leaf area"],
+      "ipm_management": {
+        "cultural": "Avoid excessive nitrogen; split application of urea; maintain field sanitation.",
+        "biological": "Seed treatment with Pseudomonas fluorescens @ 10g/kg seed.",
+        "chemical": "Spray Tricyclazole 75% WP @ 0.6 g/L or Isoprothiolane 40% EC @ 1.5 mL/L at initial symptom onset."
+      }
+    },
+    {
+      "crop": "Rice",
+      "disease_name": "Bacterial Leaf Blight (BLB)",
+      "scientific_name": "Xanthomonas oryzae pv. oryzae",
+      "symptoms": "Water-soaked stripes starting from leaf tips moving downward with wavy margins; leaves turn straw yellow and roll inward.",
+      "favorable_conditions": "High rainfall, strong winds, standing water, temp 25-34°C.",
+      "severity_levels": ["Mild: Tip yellowing", "Moderate: Wavy marginal wilting", "Severe: Kresek wilting stage"],
+      "ipm_management": {
+        "cultural": "Drain excess standing water; balance potash application; avoid field flooding across plots.",
+        "biological": "Foliar spray with fresh cow dung filtrate 20% or Trichoderma viride.",
+        "chemical": "Copper Oxychloride 50% WP @ 2.5 g/L + Streptocycline (plant antibiotic) @ 0.1 g/L."
+      }
+    },
+    {
+      "crop": "Wheat",
+      "disease_name": "Yellow (Stripe) Rust",
+      "scientific_name": "Puccinia striiformis f. sp. tritici",
+      "symptoms": "Bright yellow pustules (uredinia) arranged in narrow, parallel linear stripes on leaf blades; dusty yellow spore powder on touch.",
+      "favorable_conditions": "Cool temperatures (10-15°C) with morning dew/fog, common in Northern Plains & Foothills.",
+      "severity_levels": ["Mild: Isolated stripes", "Moderate: Continuous stripe bands", "Severe: Complete foliar chlorosis"],
+      "ipm_management": {
+        "cultural": "Cultivate resistant varieties (DBW 187, DBW 222, HD 3226); avoid late sowing.",
+        "biological": "Apply bio-inoculant Bacillus subtilis strains at tillering.",
+        "chemical": "Propiconazole 25% EC (Tilt) @ 1.0 mL/L or Tebuconazole 25.9% EC @ 1.0 mL/L upon first detection."
+      }
+    },
+    {
+      "crop": "Wheat",
+      "disease_name": "Brown (Leaf) Rust",
+      "scientific_name": "Puccinia triticina",
+      "symptoms": "Small, round to oval, orange-brown pustules scattered randomly across the upper leaf surface.",
+      "favorable_conditions": "Moderate temperatures (18-25°C), high humidity.",
+      "severity_levels": ["Mild: <10 scattered pustules", "Moderate: Dense pustules on flag leaf", "Severe: Leaf necrosis"],
+      "ipm_management": {
+        "cultural": "Timely sowing in November; use certified disease-free foundation seed.",
+        "biological": "Seed bio-priming with Trichoderma harzianum @ 5g/kg.",
+        "chemical": "Mancozeb 75% WP @ 2.0 g/L or Propiconazole 25% EC @ 1.0 mL/L."
+      }
+    },
+    {
+      "crop": "Maize",
+      "disease_name": "Maydis Leaf Blight",
+      "scientific_name": "Bipolaris maydis",
+      "symptoms": "Small diamond-shaped or elongated tan lesions with brownish margins delimited by leaf veins.",
+      "favorable_conditions": "Warm and moist weather (25-30°C), dense plant canopy.",
+      "severity_levels": ["Mild: Lower canopy lesions", "Moderate: Mid canopy spread", "Severe: Upper foliage collapse"],
+      "ipm_management": {
+        "cultural": "Deep summer plowing; crop rotation with non-host legumes; burning crop residues.",
+        "biological": "Trichoderma asperellum foliar spray @ 5 mL/L.",
+        "chemical": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC @ 1.0 mL/L or Mancozeb 75% WP @ 2.5 g/L."
+      }
+    },
+    {
+      "crop": "Tomato",
+      "disease_name": "Early Blight",
+      "scientific_name": "Alternaria solani",
+      "symptoms": "Concentric rings ('target board' pattern) surrounded by a yellow halo on older lower leaves.",
+      "favorable_conditions": "Alternating wet and dry periods, warm temperatures (24-29°C).",
+      "severity_levels": ["Mild: Lower leaves only", "Moderate: Mid-level leaves and stems", "Severe: Complete defoliation"],
+      "ipm_management": {
+        "cultural": "Mulching to prevent soil splashing; stake plants to improve ventilation; drip irrigation.",
+        "biological": "Bacillus amyloliquefaciens suspension @ 4 mL/L.",
+        "chemical": "Chlorothalonil 75% WP @ 2 g/L or Difenoconazole 25% EC @ 0.5 mL/L."
+      }
+    },
+    {
+      "crop": "Tomato",
+      "disease_name": "Tomato Leaf Curl Virus (ToLCV)",
+      "scientific_name": "Begomovirus (transmitted by Bemisia tabaci / Whitefly)",
+      "symptoms": "Upward curling, puckering, severe stunting, thick and leathery leaves, bushy appearance with no fruit set.",
+      "favorable_conditions": "High whitefly vector population during dry, warm sunny intervals.",
+      "severity_levels": ["Mild: Slight curling on young shoots", "Moderate: Generalized curling", "Severe: Stunted bush"],
+      "ipm_management": {
+        "cultural": "Install yellow sticky traps (20-25 traps/acre); barrier cropping with maize or sorghum.",
+        "biological": "Neem oil 10,000 ppm @ 3 mL/L or Verticillium lecanii @ 5 g/L against whitefly nymphs.",
+        "chemical": "Diafenthiuron 50% WP @ 1.2 g/L or Spiromesifen 22.9% SC @ 1.0 mL/L to suppress vector."
+      }
+    },
+    {
+      "crop": "Potato",
+      "disease_name": "Late Blight",
+      "scientific_name": "Phytophthora infestans",
+      "symptoms": "Irregular water-soaked pale green lesions on leaves turning purplish-black with white cottony mildew on underside during humid mornings.",
+      "favorable_conditions": "High relative humidity (>90%) with cool overcast weather (12-18°C) for consecutive days.",
+      "severity_levels": ["Mild: Scattered foliar water spots", "Moderate: Petiole and stem blighting", "Severe: Complete haulm collapse"],
+      "ipm_management": {
+        "cultural": "High earthing up to prevent tuber infection; use Kufri Pukhraj / Kufri Mohan certified seed.",
+        "biological": "Trichoderma viride prophylactic spray on soil and foliage.",
+        "chemical": "Cymoxanil 8% + Mancozeb 64% WP @ 2.5 g/L or Dimethomorph 50% WP @ 1.0 g/L."
+      }
+    },
+    {
+      "crop": "Cotton",
+      "disease_name": "Bacterial Blight / Angular Leaf Spot",
+      "scientific_name": "Xanthomonas citri pv. malvacearum",
+      "symptoms": "Angular, water-soaked brown lesions bounded by veinlets; black lesions on petioles ('black arm' phase) and boll rot.",
+      "favorable_conditions": "High humidity, temp 30-35°C, rainfall during vegetative stage.",
+      "severity_levels": ["Mild: Angular leaf spots", "Moderate: Black arm phase", "Severe: Square/boll drop"],
+      "ipm_management": {
+        "cultural": "Acid delinting of cottonseed with concentrated sulfuric acid (100 mL/kg seed).",
+        "biological": "Seed bacterization with Pseudomonas fluorescens.",
+        "chemical": "Copper Oxychloride 50% WP @ 2.5 g/L + Streptocycline @ 0.1 g/L."
+      }
+    },
+    {
+      "crop": "Soybean",
+      "disease_name": "Soybean Rust",
+      "scientific_name": "Phakopsora pachyrhizi",
+      "symptoms": "Small brown-to-reddish-brown polygonal pustules on lower leaf surface; premature yellowing and heavy defoliation.",
+      "favorable_conditions": "Long leaf wetness (>6 hours), temp 18-28°C.",
+      "severity_levels": ["Mild: Lower canopy speckling", "Moderate: Foliar bronzing", "Severe: Premature pod maturation"],
+      "ipm_management": {
+        "cultural": "Adopt optimum seed rate (30 kg/acre); avoid overly dense plant stands.",
+        "biological": "Foliar application of Ampelomyces quisqualis hyperparasitic bio-fungicide.",
+        "chemical": "Hexaconazole 5% EC @ 2 mL/L or Pyraclostrobin 20% WG @ 1 g/L."
+      }
+    },
+    {
+      "crop": "Mustard",
+      "disease_name": "White Rust / Blister",
+      "scientific_name": "Albugo candida",
+      "symptoms": "White or creamy porcelain-like pustules on lower leaf surfaces; floral hypertrophy and distortion ('staghead' deformation).",
+      "favorable_conditions": "Moist, cool mornings (10-18°C) with heavy fog.",
+      "severity_levels": ["Mild: Leaf pustules", "Moderate: Inflorescence involvement", "Severe: Staghead formation"],
+      "ipm_management": {
+        "cultural": "Early sowing before mid-October; rogue out infected stagheads immediately.",
+        "biological": "Seed treatment with bio-formulation Trichoderma harzianum @ 10 g/kg.",
+        "chemical": "Metalaxyl 8% + Mancozeb 64% WP (Ridomil MZ) @ 2.0 g/L."
+      }
+    },
+    {
+      "crop": "Chilli",
+      "disease_name": "Anthracnose / Fruit Rot / Dieback",
+      "scientific_name": "Colletotrichum capsici",
+      "symptoms": "Necrotic circular sunken spots with concentric rings of black acervuli on ripe fruits; tender twigs dry from tip downwards (dieback).",
+      "favorable_conditions": "Relative humidity >80%, temp 28°C, heavy rains during fruit ripening.",
+      "severity_levels": ["Mild: Twig tip drying", "Moderate: Sunken fruit lesions", "Severe: Rotting of whole harvest"],
+      "ipm_management": {
+        "cultural": "Harvest fully ripe fruits immediately; clear infected crop debris; wide row spacing.",
+        "biological": "Soil application of Trichoderma viride enriched farmyard manure.",
+        "chemical": "Azoxystrobin 23% SC @ 1.0 mL/L or Carbendazim 12% + Mancozeb 63% WP (Saaf) @ 2.0 g/L."
+      }
+    }
+  ]
+}

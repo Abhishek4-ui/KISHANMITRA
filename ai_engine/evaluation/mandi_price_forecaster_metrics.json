@@ -1,0 +1,10 @@
+{
+  "model_name": "MandiPriceForecaster_RandomForest",
+  "rmse": 7359.8,
+  "mae": 1022.01,
+  "r2_score": 0.1607,
+  "unit": "INR / Quintal",
+  "train_samples": 960,
+  "test_samples": 228,
+  "artifact_file": "ai_engine/models_data/mandi_price_forecaster.joblib"
+}

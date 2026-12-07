@@ -1,0 +1,942 @@
+{
+  "checksums": {
+    ".gitkeep": {
+      "rel_path": "data/raw/climate/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "verified_at": "2026-11-25T13:23:27.132752+00:00"
+    },
+    "national_agri_schemes_directory.json": {
+      "rel_path": "data/raw/schemes/national_agri_schemes_directory.json",
+      "sha256": "c0f803e337441a318716fae8c721ed2bfc6554fa778e20ae2664b8dfb844cbb1",
+      "size_bytes": 3613,
+      "verified_at": "2026-11-25T13:23:27.107410+00:00"
+    },
+    "icar_cifa_aquaculture_telemetry.csv": {
+      "rel_path": "data/raw/fisheries/icar_cifa_aquaculture_telemetry.csv",
+      "sha256": "276a8b52773be26ebfef84a21d7463ed3aecf11215cfed0e7e2c8f93e711e2ed",
+      "size_bytes": 511,
+      "verified_at": "2026-11-25T13:23:27.107554+00:00"
+    },
+    "greenhouse_precision_telemetry.csv": {
+      "rel_path": "data/raw/greenhouse/greenhouse_precision_telemetry.csv",
+      "sha256": "600132299899fae86457917dad9b890ee9e05e867571dde41b0191c714b79699",
+      "size_bytes": 441,
+      "verified_at": "2026-11-25T13:23:27.107681+00:00"
+    },
+    "crop_recommendation_dataset.csv": {
+      "rel_path": "data/raw/crop_production/crop_recommendation_dataset.csv",
+      "sha256": "74c1d3afb6696ae0a134fde9551c69fd25dc198e55a2d901f5993f00912aed5b",
+      "size_bytes": 40496,
+      "verified_at": "2026-11-25T13:23:27.107825+00:00"
+    },
+    "desagri_national_crop_production_time_series.csv": {
+      "rel_path": "data/raw/crop_production/desagri_national_crop_production_time_series.csv",
+      "sha256": "406df0ac9a38177e79392d9792ded7c3c1aaf5372c24592876b54a4129ebcc3d",
+      "size_bytes": 639914,
+      "verified_at": "2026-11-25T13:23:27.108191+00:00"
+    },
+    "crop_yield_production_statistics.csv": {
+      "rel_path": "data/raw/crop_yield/crop_yield_production_statistics.csv",
+      "sha256": "b7c6ae53ed1ad55771db706bba2585e94b257ec1a129c473dc73e77bb407a886",
+      "size_bytes": 238023,
+      "verified_at": "2026-11-25T13:23:27.108410+00:00"
+    },
+    "full_lgd_district_master.csv": {
+      "rel_path": "data/raw/india_admin/full_lgd_district_master.csv",
+      "sha256": "03d8103ec2fbff9b75dbc1a7616fb8b2f0c5808bfa5c2b556925016cd0e86187",
+      "size_bytes": 95627,
+      "verified_at": "2026-11-25T13:23:27.108526+00:00"
+    },
+    "key_agricultural_districts.csv": {
+      "rel_path": "data/raw/india_admin/key_agricultural_districts.csv",
+      "sha256": "685293d67c19a519b2825a1e84020a7e672a5d2e5702dd2a151e3f4960355083",
+      "size_bytes": 24597,
+      "verified_at": "2026-11-25T13:23:27.108587+00:00"
+    },
+    "lgd_district_master.csv": {
+      "rel_path": "data/raw/india_admin/lgd_district_master.csv",
+      "sha256": "685293d67c19a519b2825a1e84020a7e672a5d2e5702dd2a151e3f4960355083",
+      "size_bytes": 24597,
+      "verified_at": "2026-11-25T13:23:27.108646+00:00"
+    },
+    "lgd_hierarchy.json": {
+      "rel_path": "data/raw/india_admin/lgd_hierarchy.json",
+      "sha256": "a02a661a3568d406596417a9c2c98bdee2f28a468450aa8625c6bb65a0eacb35",
+      "size_bytes": 49206,
+      "verified_at": "2026-11-25T13:23:27.108714+00:00"
+    },
+    "lgd_state_master.csv": {
+      "rel_path": "data/raw/india_admin/lgd_state_master.csv",
+      "sha256": "c06c47f0addd8178d726c859bc236888b60d537802090f1e6d61b7b71d60a12e",
+      "size_bytes": 2868,
+      "verified_at": "2026-11-25T13:23:27.108758+00:00"
+    },
+    "agmark_produce_quality_standards.csv": {
+      "rel_path": "data/raw/crop_quality/agmark_produce_quality_standards.csv",
+      "sha256": "b6d12542cc5518be11749f62e95d7fcdab8cf12188f0d35e81d8b94f53c049d5",
+      "size_bytes": 425,
+      "verified_at": "2026-11-25T13:23:27.108864+00:00"
+    },
+    "weed_taxonomy_database.csv": {
+      "rel_path": "data/raw/weed_detection/weed_taxonomy_database.csv",
+      "sha256": "7ea9fed532f41aa2cc215db677f8be0552f71dcf02a5a18c72231eb5127c92b9",
+      "size_bytes": 1029,
+      "verified_at": "2026-11-25T13:23:27.108973+00:00"
+    },
+    "icar_crop_disease_taxonomy.json": {
+      "rel_path": "data/raw/crop_disease/icar_crop_disease_taxonomy.json",
+      "sha256": "9c72f98f16fef5bd8b9cfb2efe7ab6e789d8aa982daff73d3c7f2ac4f0db55ee",
+      "size_bytes": 10669,
+      "verified_at": "2026-11-25T13:23:27.109092+00:00"
+    },
+    "tomato_healthy_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_healthy/tomato_healthy_plantdoc_1.jpg",
+      "sha256": "b070fe8ff66dc8071997ee06f13d31ff5bf7c5348eab09a9f5ef39b76861b50f",
+      "size_bytes": 317946,
+      "verified_at": "2026-11-25T13:23:27.109331+00:00"
+    },
+    "tomato_healthy_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_healthy/tomato_healthy_plantdoc_2.jpg",
+      "sha256": "81c48f1873998fb9ea1f5262bbecf6271dc142c5fe668fa4af7c5df4b5186710",
+      "size_bytes": 219260,
+      "verified_at": "2026-11-25T13:23:27.109473+00:00"
+    },
+    "tomato_healthy_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_healthy/tomato_healthy_plantdoc_3.jpg",
+      "sha256": "2e6dc8d894d71a2b75362f3edacf4f0caf9e27ce68bb85508f4e4f86511970d7",
+      "size_bytes": 1816775,
+      "verified_at": "2026-11-25T13:23:27.110462+00:00"
+    },
+    "tomato_healthy_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_healthy/tomato_healthy_plantdoc_4.jpg",
+      "sha256": "c0edbf21a0c7ab349f0b801f886d1e4e090476e06b3926f18d23bd17ed1ddd49",
+      "size_bytes": 173046,
+      "verified_at": "2026-11-25T13:23:27.110657+00:00"
+    },
+    "tomato_healthy_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_healthy/tomato_healthy_plantdoc_5.jpg",
+      "sha256": "3edba79d624245191fc0036f231358ea60b2cc8e35645b2c54cc891892073027",
+      "size_bytes": 293399,
+      "verified_at": "2026-11-25T13:23:27.110908+00:00"
+    },
+    "tomato_early_blight_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_early_blight/tomato_early_blight_plantdoc_1.jpg",
+      "sha256": "a873676f4c845584dce10f5fb173c5ebbf2c6eee203b323c23c4768b63c83919",
+      "size_bytes": 942649,
+      "verified_at": "2026-11-25T13:23:27.111558+00:00"
+    },
+    "tomato_early_blight_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_early_blight/tomato_early_blight_plantdoc_2.jpg",
+      "sha256": "76768246f4d25f6a8acb5ca05f3c5e2f0bfe4804f8ec61ab7d5948d2e4419ab9",
+      "size_bytes": 86783,
+      "verified_at": "2026-11-25T13:23:27.111731+00:00"
+    },
+    "tomato_early_blight_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_early_blight/tomato_early_blight_plantdoc_3.jpg",
+      "sha256": "451d83c709fcbab2f641e27b6cd6315d9bb869cf94210cfcd4e085f5ec399c88",
+      "size_bytes": 47728,
+      "verified_at": "2026-11-25T13:23:27.111829+00:00"
+    },
+    "tomato_early_blight_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_early_blight/tomato_early_blight_plantdoc_4.jpg",
+      "sha256": "9d371a6c63fb291698ee47aa1c65fb0d2abb751b44df44db1c7570bc3f7a1f05",
+      "size_bytes": 29902,
+      "verified_at": "2026-11-25T13:23:27.111904+00:00"
+    },
+    "cotton_healthy_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_healthy/cotton_healthy_plantdoc_1.jpg",
+      "sha256": "13d18cc07dee0acbf1ef414d0d09a7d442d47b49d726b99df207e4deead7fe97",
+      "size_bytes": 197363,
+      "verified_at": "2026-11-25T13:23:27.112087+00:00"
+    },
+    "cotton_healthy_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_healthy/cotton_healthy_plantdoc_2.jpg",
+      "sha256": "330c8a29544d916d6de245ccf7fe3aa755d7c9999e4ce4684683c58f858dd752",
+      "size_bytes": 3787525,
+      "verified_at": "2026-11-25T13:23:27.114378+00:00"
+    },
+    "cotton_healthy_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_healthy/cotton_healthy_plantdoc_3.jpg",
+      "sha256": "08932ae22795ccf9702a013d13eef6a93fc1049c33e3bff31f459a9c142cde64",
+      "size_bytes": 207993,
+      "verified_at": "2026-11-25T13:23:27.114541+00:00"
+    },
+    "cotton_healthy_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_healthy/cotton_healthy_plantdoc_4.jpg",
+      "sha256": "9b117190dfe1fc891dcb97fc95be4e7dc9d608503a7718cf05c2b11e29ffec51",
+      "size_bytes": 33985,
+      "verified_at": "2026-11-25T13:23:27.114597+00:00"
+    },
+    "cotton_healthy_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_healthy/cotton_healthy_plantdoc_5.jpg",
+      "sha256": "0960dc5cb5f9a7711d037d59af37f3a70dbac7385f8e2c82e0feb5bb9effccc7",
+      "size_bytes": 122664,
+      "verified_at": "2026-11-25T13:23:27.114691+00:00"
+    },
+    "cotton_bacterial_blight_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_bacterial_blight/cotton_bacterial_blight_plantdoc_1.jpg",
+      "sha256": "a9336d6dd7351b26d591c57901c78c51c6477bad7b154df463c1121b04ab433c",
+      "size_bytes": 41350,
+      "verified_at": "2026-11-25T13:23:27.114776+00:00"
+    },
+    "cotton_bacterial_blight_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_bacterial_blight/cotton_bacterial_blight_plantdoc_2.jpg",
+      "sha256": "b4a18182103f812ecdafcfe1874cb71ea2813b87780cac68839478cd1f6744df",
+      "size_bytes": 766652,
+      "verified_at": "2026-11-25T13:23:27.115190+00:00"
+    },
+    "cotton_bacterial_blight_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_bacterial_blight/cotton_bacterial_blight_plantdoc_3.jpg",
+      "sha256": "85498678373dc383a50ab91f5ee010d6464596928c98134187a181be8bfc3b84",
+      "size_bytes": 76336,
+      "verified_at": "2026-11-25T13:23:27.115267+00:00"
+    },
+    "cotton_bacterial_blight_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_bacterial_blight/cotton_bacterial_blight_plantdoc_4.jpg",
+      "sha256": "77a0d25c78a3acdb2bdb1b4412b816bb9ab2f9f7ffeb89b5f4fe1c07b9018840",
+      "size_bytes": 77195,
+      "verified_at": "2026-11-25T13:23:27.115342+00:00"
+    },
+    "cotton_bacterial_blight_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/cotton_bacterial_blight/cotton_bacterial_blight_plantdoc_5.jpg",
+      "sha256": "e2bb038905a4911669c93cee297fc412f841bb3777df853d28edb86ed7c8021b",
+      "size_bytes": 486241,
+      "verified_at": "2026-11-25T13:23:27.115593+00:00"
+    },
+    "maize_common_rust_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_common_rust/maize_common_rust_plantdoc_1.jpg",
+      "sha256": "6e130df02a30e39483c87b9cfc7dff024068ef831185bc0cf1afdfbc3a2bba5e",
+      "size_bytes": 377749,
+      "verified_at": "2026-11-25T13:23:27.115817+00:00"
+    },
+    "maize_common_rust_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_common_rust/maize_common_rust_plantdoc_2.jpg",
+      "sha256": "0de97196782cbd3741bce6fcdf9571f81cc8a3f61326e648110ba518d8334b9c",
+      "size_bytes": 234755,
+      "verified_at": "2026-11-25T13:23:27.115958+00:00"
+    },
+    "maize_common_rust_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_common_rust/maize_common_rust_plantdoc_3.jpg",
+      "sha256": "16977964fb1e3a13a8e8b366b73dacb7be286aa7702d6ab30400f3d35c04e806",
+      "size_bytes": 165186,
+      "verified_at": "2026-11-25T13:23:27.116070+00:00"
+    },
+    "maize_common_rust_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_common_rust/maize_common_rust_plantdoc_4.jpg",
+      "sha256": "5d4722f78643aec07d928b2408fed382039f6047840500140107023eec722321",
+      "size_bytes": 300365,
+      "verified_at": "2026-11-25T13:23:27.116245+00:00"
+    },
+    "maize_common_rust_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_common_rust/maize_common_rust_plantdoc_5.jpg",
+      "sha256": "bb6513c8d45b22472dd5e8ee2c28bd5eac6ab2655f53a7ec7a9bcd9c1b7e77ca",
+      "size_bytes": 491349,
+      "verified_at": "2026-11-25T13:23:27.116514+00:00"
+    },
+    "potato_late_blight_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_late_blight/potato_late_blight_plantdoc_1.jpg",
+      "sha256": "4b16ae48d7489f97753d7488807b6005db82ddc8f4b3d831e297ce7824e7d4c0",
+      "size_bytes": 63764,
+      "verified_at": "2026-11-25T13:23:27.116601+00:00"
+    },
+    "potato_late_blight_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_late_blight/potato_late_blight_plantdoc_3.jpg",
+      "sha256": "e5f14a70fc7a687a5846749d5499872c7c3320e81aea1358e481f7100b7ba242",
+      "size_bytes": 216600,
+      "verified_at": "2026-11-25T13:23:27.116747+00:00"
+    },
+    "potato_late_blight_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_late_blight/potato_late_blight_plantdoc_4.jpg",
+      "sha256": "17221c3037deeea7da90951e181eba399126373ff778f61cdffc843d140bdc7b",
+      "size_bytes": 76673,
+      "verified_at": "2026-11-25T13:23:27.116826+00:00"
+    },
+    "potato_late_blight_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_late_blight/potato_late_blight_plantdoc_5.jpg",
+      "sha256": "083eec31f7fa5b34da772da890e5927bc90e571d78c1362a6749ff7e5bdc54ce",
+      "size_bytes": 28843,
+      "verified_at": "2026-11-25T13:23:27.116883+00:00"
+    },
+    "wheat_healthy_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_healthy/wheat_healthy_plantdoc_1.jpg",
+      "sha256": "042c494d1269cbd01f19abac55767e331b6c70f9e45b4a56918fcb734ead4cc3",
+      "size_bytes": 130091,
+      "verified_at": "2026-11-25T13:23:27.117013+00:00"
+    },
+    "wheat_healthy_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_healthy/wheat_healthy_plantdoc_2.jpg",
+      "sha256": "49c89db2ce84744a9c75dfbdd5ced9908adbe058a69b469db9ee73acda29a06d",
+      "size_bytes": 254361,
+      "verified_at": "2026-11-25T13:23:27.117179+00:00"
+    },
+    "wheat_healthy_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_healthy/wheat_healthy_plantdoc_3.jpg",
+      "sha256": "b212583a13116214c67291bd9c56dc8f06fdda1a941a50e07003a2478945ba83",
+      "size_bytes": 71495,
+      "verified_at": "2026-11-25T13:23:27.117257+00:00"
+    },
+    "wheat_healthy_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_healthy/wheat_healthy_plantdoc_4.jpg",
+      "sha256": "25d36f499f8e21d58710e83d534eae8946bd651c85dc05f2913b96c5bc1e058a",
+      "size_bytes": 70413,
+      "verified_at": "2026-11-25T13:23:27.117335+00:00"
+    },
+    "wheat_healthy_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_healthy/wheat_healthy_plantdoc_5.jpg",
+      "sha256": "5cf8134d8eb0f1f67e47084ea2ce4d901534cf2131c0cc4e5164eb2af44c7999",
+      "size_bytes": 263202,
+      "verified_at": "2026-11-25T13:23:27.117512+00:00"
+    },
+    "wheat_leaf_rust_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_leaf_rust/wheat_leaf_rust_plantdoc_1.jpg",
+      "sha256": "542ade26992d14b6f98ca21dfa2317248497efc80e0e5e329a20deb958bd092c",
+      "size_bytes": 89421,
+      "verified_at": "2026-11-25T13:23:27.117617+00:00"
+    },
+    "wheat_leaf_rust_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_leaf_rust/wheat_leaf_rust_plantdoc_2.jpg",
+      "sha256": "360dc32f40ba91703f03cbd53b9081583c3a471eba5152d061833db4892f7033",
+      "size_bytes": 256115,
+      "verified_at": "2026-11-25T13:23:27.117774+00:00"
+    },
+    "wheat_leaf_rust_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_leaf_rust/wheat_leaf_rust_plantdoc_3.jpg",
+      "sha256": "c3073d29893f6d4e1c4d469726bdcd888ac957a3c4dc2b43fa3b5ad76b4b38ae",
+      "size_bytes": 6331,
+      "verified_at": "2026-11-25T13:23:27.117826+00:00"
+    },
+    "wheat_leaf_rust_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_leaf_rust/wheat_leaf_rust_plantdoc_4.jpg",
+      "sha256": "4586105daaf02368426cd4b708e2278d0b7f8c0b48f952ccdd188e2d33312129",
+      "size_bytes": 94808,
+      "verified_at": "2026-11-25T13:23:27.117913+00:00"
+    },
+    "wheat_leaf_rust_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_leaf_rust/wheat_leaf_rust_plantdoc_5.jpg",
+      "sha256": "2d2a97c41c74c3d84702c6f1e61d2a9b480e22baff6994ff4d89944e8ff05f9b",
+      "size_bytes": 3660960,
+      "verified_at": "2026-11-25T13:23:27.119798+00:00"
+    },
+    "potato_early_blight_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_early_blight/potato_early_blight_plantdoc_1.jpg",
+      "sha256": "277201bacd26529175733458740c1181de800c7199dbb250a61bd361a34d078c",
+      "size_bytes": 82942,
+      "verified_at": "2026-11-25T13:23:27.119902+00:00"
+    },
+    "potato_early_blight_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_early_blight/potato_early_blight_plantdoc_2.jpg",
+      "sha256": "f1b93ce7dede615c0a3e9638e86650a56c5b593d82a3d230b715b056d356ab5d",
+      "size_bytes": 131826,
+      "verified_at": "2026-11-25T13:23:27.120002+00:00"
+    },
+    "potato_early_blight_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_early_blight/potato_early_blight_plantdoc_3.jpg",
+      "sha256": "dabdd2b332d328f67178173e5b0106bbbb0410bdd4f2111708050e4b52c8ecf1",
+      "size_bytes": 41602,
+      "verified_at": "2026-11-25T13:23:27.120060+00:00"
+    },
+    "potato_early_blight_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_early_blight/potato_early_blight_plantdoc_4.jpg",
+      "sha256": "3eda2dadcc702184ce3f15001aafc996e6b1bb214da671fa373459a1c9489c66",
+      "size_bytes": 411608,
+      "verified_at": "2026-11-25T13:23:27.120292+00:00"
+    },
+    "maize_healthy_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_healthy/maize_healthy_plantdoc_1.jpg",
+      "sha256": "fc4bb5f4f31e8ea6ca956b364499c6065bc67eb0b31c16f7733100033e9e3610",
+      "size_bytes": 27039,
+      "verified_at": "2026-11-25T13:23:27.120365+00:00"
+    },
+    "maize_healthy_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_healthy/maize_healthy_plantdoc_2.jpg",
+      "sha256": "60f6e1daf63def6208a274da7d178df3c2cd8db16c3b8c4938c3c8754eb4eecc",
+      "size_bytes": 132409,
+      "verified_at": "2026-11-25T13:23:27.120463+00:00"
+    },
+    "maize_healthy_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_healthy/maize_healthy_plantdoc_3.jpg",
+      "sha256": "736a1734ac7fa212945fd55314a22c7e9a3ac5611d94631878b550ea5c523156",
+      "size_bytes": 82216,
+      "verified_at": "2026-11-25T13:23:27.120539+00:00"
+    },
+    "maize_healthy_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_healthy/maize_healthy_plantdoc_4.jpg",
+      "sha256": "d5cddd1a948736993ecda96b0dfb1decf31f9bad9c033c09e0df7fafa0125553",
+      "size_bytes": 28374,
+      "verified_at": "2026-11-25T13:23:27.120591+00:00"
+    },
+    "maize_healthy_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/maize_healthy/maize_healthy_plantdoc_5.jpg",
+      "sha256": "debefed35e0b08140332557b44777ddeaca7512ce3066b53b83aa08eb711522b",
+      "size_bytes": 27993,
+      "verified_at": "2026-11-25T13:23:27.120643+00:00"
+    },
+    "rice_blast_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_blast/rice_blast_plantdoc_1.jpg",
+      "sha256": "e9bf916351dd1e3443d77db9d64fb29355770f23ed33bc0ccd51aaddd407f92b",
+      "size_bytes": 463616,
+      "verified_at": "2026-11-25T13:23:27.120905+00:00"
+    },
+    "rice_blast_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_blast/rice_blast_plantdoc_2.jpg",
+      "sha256": "c46631ff592ff3fce388b2c20e7d7a939e6e666318e2ec6bcf4e0dc22452ba89",
+      "size_bytes": 198422,
+      "verified_at": "2026-11-25T13:23:27.121032+00:00"
+    },
+    "rice_blast_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_blast/rice_blast_plantdoc_3.jpg",
+      "sha256": "014cb818a640b78be55550f2949ed8640f3d357c3f058ee58c698acccbcef5e4",
+      "size_bytes": 288385,
+      "verified_at": "2026-11-25T13:23:27.121194+00:00"
+    },
+    "rice_blast_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_blast/rice_blast_plantdoc_4.jpg",
+      "sha256": "995c296596d8de60f54b48365a4582d1e2c9df83dad01c4e6800660139c74a2d",
+      "size_bytes": 275417,
+      "verified_at": "2026-11-25T13:23:27.121352+00:00"
+    },
+    "rice_blast_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_blast/rice_blast_plantdoc_5.jpg",
+      "sha256": "844906e14ba31d9eef1c7f911e570176606bb03972b40d5a8c4358b51689d643",
+      "size_bytes": 86189,
+      "verified_at": "2026-11-25T13:23:27.121429+00:00"
+    },
+    "rice_bacterial_leaf_blight_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_bacterial_leaf_blight/rice_bacterial_leaf_blight_plantdoc_1.jpg",
+      "sha256": "af89fc57e6dc5f105682bf3366e601e41406817bbea5afe180f3562b4aab5114",
+      "size_bytes": 20376,
+      "verified_at": "2026-11-25T13:23:27.121504+00:00"
+    },
+    "rice_bacterial_leaf_blight_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_bacterial_leaf_blight/rice_bacterial_leaf_blight_plantdoc_2.jpg",
+      "sha256": "95a9c6ab4bf076ba3f77c11e0a5b65b5cbda0924990158ddf04e995e9ad9b6f5",
+      "size_bytes": 18221,
+      "verified_at": "2026-11-25T13:23:27.121552+00:00"
+    },
+    "rice_bacterial_leaf_blight_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_bacterial_leaf_blight/rice_bacterial_leaf_blight_plantdoc_3.jpg",
+      "sha256": "ef8fbeff2c3c0638d7b16a232fcb5983851b3df4ec9a44010912089fd7211316",
+      "size_bytes": 17521,
+      "verified_at": "2026-11-25T13:23:27.121600+00:00"
+    },
+    "rice_bacterial_leaf_blight_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_bacterial_leaf_blight/rice_bacterial_leaf_blight_plantdoc_4.jpg",
+      "sha256": "509fcba9727f69d69bc217dbfa7e8203e67b4739b8ae836d0b1978f008d7960d",
+      "size_bytes": 17531,
+      "verified_at": "2026-11-25T13:23:27.121648+00:00"
+    },
+    "rice_bacterial_leaf_blight_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_bacterial_leaf_blight/rice_bacterial_leaf_blight_plantdoc_5.jpg",
+      "sha256": "73715afcb46446f61d12cf201809f158c1cc62f0578cbe1ed1a1ed42bc269125",
+      "size_bytes": 97572,
+      "verified_at": "2026-11-25T13:23:27.121730+00:00"
+    },
+    "wheat_yellow_rust_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_yellow_rust/wheat_yellow_rust_plantdoc_1.jpg",
+      "sha256": "7e165f6fb80c2801951a885fcf2e50f8ff730d38ef97173bc255770d8980e43f",
+      "size_bytes": 2277596,
+      "verified_at": "2026-11-25T13:23:27.122902+00:00"
+    },
+    "wheat_yellow_rust_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_yellow_rust/wheat_yellow_rust_plantdoc_2.jpg",
+      "sha256": "458a73aa45aa65db2c01f79daf04602b618eb1806dc474f80c5eb252020a2c1a",
+      "size_bytes": 730367,
+      "verified_at": "2026-11-25T13:23:27.123324+00:00"
+    },
+    "wheat_yellow_rust_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_yellow_rust/wheat_yellow_rust_plantdoc_3.jpg",
+      "sha256": "8348d1ec4eb9869c48240077691a60dbe0fd7614b9bd4866e958e79a9c20ee15",
+      "size_bytes": 294225,
+      "verified_at": "2026-11-25T13:23:27.123502+00:00"
+    },
+    "wheat_yellow_rust_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_yellow_rust/wheat_yellow_rust_plantdoc_4.jpg",
+      "sha256": "b137ff2e36ac62d31d78c2f7fe2ba4d699fa6995dd17041337f5762ec4de6c87",
+      "size_bytes": 2515130,
+      "verified_at": "2026-11-25T13:23:27.124848+00:00"
+    },
+    "wheat_yellow_rust_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/wheat_yellow_rust/wheat_yellow_rust_plantdoc_5.jpg",
+      "sha256": "45d1b1f228033bc803db94dcb711bb7bb94e8687f5cb49e75a2c506b301a9677",
+      "size_bytes": 1708853,
+      "verified_at": "2026-11-25T13:23:27.125748+00:00"
+    },
+    "potato_healthy_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_healthy/potato_healthy_plantdoc_1.jpg",
+      "sha256": "0620de5de8bc1c36a2877c595590031460f71891c7348a306f2a771f5c82d720",
+      "size_bytes": 1289368,
+      "verified_at": "2026-11-25T13:23:27.126439+00:00"
+    },
+    "potato_healthy_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_healthy/potato_healthy_plantdoc_2.jpg",
+      "sha256": "505b7633a3b18edbb3c7f8d1dd15ee1056076ab776387b24a388b74661a12dc6",
+      "size_bytes": 210659,
+      "verified_at": "2026-11-25T13:23:27.126620+00:00"
+    },
+    "potato_healthy_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_healthy/potato_healthy_plantdoc_3.jpg",
+      "sha256": "262df3cc0d907bcac76911ca56f0910ebf43a4173f549e801a9cbd9cbc38ab71",
+      "size_bytes": 2864825,
+      "verified_at": "2026-11-25T13:23:27.128184+00:00"
+    },
+    "potato_healthy_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_healthy/potato_healthy_plantdoc_4.jpg",
+      "sha256": "1891e69404a192fc66ba37012e57c6387c11996a22afbb57364e57793d42c972",
+      "size_bytes": 239111,
+      "verified_at": "2026-11-25T13:23:27.128388+00:00"
+    },
+    "potato_healthy_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/potato_healthy/potato_healthy_plantdoc_5.jpg",
+      "sha256": "33045f5e3621a56c1ced80643edeb89d4959f98811ce9b0e18e6df9937f360a1",
+      "size_bytes": 704987,
+      "verified_at": "2026-11-25T13:23:27.128857+00:00"
+    },
+    "rice_healthy_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_healthy/rice_healthy_plantdoc_1.jpg",
+      "sha256": "262ba9c2f1203c24d7ae0f6072dbad594026059bae1455420563e7a2c0ce37cd",
+      "size_bytes": 296477,
+      "verified_at": "2026-11-25T13:23:27.129118+00:00"
+    },
+    "rice_healthy_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_healthy/rice_healthy_plantdoc_2.jpg",
+      "sha256": "fb523424e6ffd092e1230381d139770d8d068123c0d42346caf6d169c15b121a",
+      "size_bytes": 697450,
+      "verified_at": "2026-11-25T13:23:27.129530+00:00"
+    },
+    "rice_healthy_plantdoc_3.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_healthy/rice_healthy_plantdoc_3.jpg",
+      "sha256": "54c50069814760f2a9d3587f16c6bd0f61b15e434aea25608adf877a42dff671",
+      "size_bytes": 190807,
+      "verified_at": "2026-11-25T13:23:27.129671+00:00"
+    },
+    "rice_healthy_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_healthy/rice_healthy_plantdoc_4.jpg",
+      "sha256": "612a13a96fd9acd9118cdbed840bf8a2acd39fa2d9f8f1a9d0f024f0d228c842",
+      "size_bytes": 143368,
+      "verified_at": "2026-11-25T13:23:27.129830+00:00"
+    },
+    "rice_healthy_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/rice_healthy/rice_healthy_plantdoc_5.jpg",
+      "sha256": "292543152c3b221cae11bef83343f93da40b17ddb5afd9b172a853fff383a1ac",
+      "size_bytes": 226820,
+      "verified_at": "2026-11-25T13:23:27.130042+00:00"
+    },
+    "tomato_late_blight_plantdoc_1.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_late_blight/tomato_late_blight_plantdoc_1.jpg",
+      "sha256": "3211680d3b880882f4964b082ba6afece7e80dd36503487a1d465fdefafd70cd",
+      "size_bytes": 10864,
+      "verified_at": "2026-11-25T13:23:27.130130+00:00"
+    },
+    "tomato_late_blight_plantdoc_2.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_late_blight/tomato_late_blight_plantdoc_2.jpg",
+      "sha256": "04ff0d731573d592c97f73cd2219800dcc9b4e7337c8ed90de2ec2374013a9fa",
+      "size_bytes": 35580,
+      "verified_at": "2026-11-25T13:23:27.130194+00:00"
+    },
+    "tomato_late_blight_plantdoc_4.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_late_blight/tomato_late_blight_plantdoc_4.jpg",
+      "sha256": "40650f5dce684890969418712fad8b7bfa646bc14b170e746b2ed7bfe2045648",
+      "size_bytes": 136662,
+      "verified_at": "2026-11-25T13:23:27.130308+00:00"
+    },
+    "tomato_late_blight_plantdoc_5.jpg": {
+      "rel_path": "data/raw/crop_disease/tomato_late_blight/tomato_late_blight_plantdoc_5.jpg",
+      "sha256": "22e1e291eb9596eafefdfd9e8a2a754cf61097b6ea5704ff1936e7aa0be08e9d",
+      "size_bytes": 22812,
+      "verified_at": "2026-11-25T13:23:27.130392+00:00"
+    },
+    "icar_ndri_dairy_herd_records.csv": {
+      "rel_path": "data/raw/livestock/icar_ndri_dairy_herd_records.csv",
+      "sha256": "2d62027e5923dd7fc31d677f391739f9c7a5d6088116207abac6d599d2b86560",
+      "size_bytes": 693,
+      "verified_at": "2026-11-25T13:23:27.130508+00:00"
+    },
+    "soil_health_national_grid.csv": {
+      "rel_path": "data/raw/soil/soil_health_national_grid.csv",
+      "sha256": "ceff2f02855c100caa96ce47226834fdf30c741d30cf7017510d6ee75b0332c3",
+      "size_bytes": 1705,
+      "verified_at": "2026-11-25T13:23:27.130685+00:00"
+    },
+    "soil_health_national_grid_expanded.csv": {
+      "rel_path": "data/raw/soil/soil_health_national_grid_expanded.csv",
+      "sha256": "7c5f92d514c8c99af582ceb71caecb72db5ef5b1c4456499c95274a52b862c00",
+      "size_bytes": 358163,
+      "verified_at": "2026-11-25T13:23:27.130928+00:00"
+    },
+    "agmarknet_all_india_modal_prices.csv": {
+      "rel_path": "data/raw/mandi/agmarknet_all_india_modal_prices.csv",
+      "sha256": "b8b946dd672dfbdc0f7125edbda615b6174dea0b4a6353591a3d78954cd2d512",
+      "size_bytes": 963180,
+      "verified_at": "2026-11-25T13:23:27.131493+00:00"
+    },
+    "agmarknet_modal_prices_master.csv": {
+      "rel_path": "data/raw/mandi/agmarknet_modal_prices_master.csv",
+      "sha256": "6cf05d953014d36b7fbe005a8802f9f5bdeedd98b97c233ece408464f5ed7d6f",
+      "size_bytes": 122203,
+      "verified_at": "2026-11-25T13:23:27.131600+00:00"
+    },
+    "official_msp_reference_rates.csv": {
+      "rel_path": "data/raw/mandi/official_msp_reference_rates.csv",
+      "sha256": "1ae1c9a4ba60bcbafbca49bf7c94d152dc234ab4671a1862aa5c10ba2627ab98",
+      "size_bytes": 1143,
+      "verified_at": "2026-11-25T13:23:27.131647+00:00"
+    },
+    "icar_pest_ipm_database.csv": {
+      "rel_path": "data/raw/pest_detection/icar_pest_ipm_database.csv",
+      "sha256": "1a37699924263cf61ad2bf41e93094dd1834b92f1d3111fbb7a1a95b7c808a47",
+      "size_bytes": 1555,
+      "verified_at": "2026-11-25T13:23:27.131821+00:00"
+    },
+    "copernicus_sentinel2_vegetation_time_series.csv": {
+      "rel_path": "data/raw/satellite/copernicus_sentinel2_vegetation_time_series.csv",
+      "sha256": "e04ab91d125b640deb1158efe981efb34853f34a2b41ee40e182e54203a3239f",
+      "size_bytes": 4033,
+      "verified_at": "2026-11-25T13:23:27.131935+00:00"
+    },
+    "india_sentinel2_mgrs_index.json": {
+      "rel_path": "data/raw/satellite/india_sentinel2_mgrs_index.json",
+      "sha256": "ecaba8aec76779c7b5e0299a8c17a823efd045c63cfe3817479680055f6924cb",
+      "size_bytes": 3603,
+      "verified_at": "2026-11-25T13:23:27.131982+00:00"
+    },
+    "sentinel2_l2a_karnal_farm_20261125.tif": {
+      "rel_path": "data/raw/satellite/sentinel2_l2a_karnal_farm_20261125.tif",
+      "sha256": "ef06f7bc7a422e6813819f04b9ad6fc33363de7a46d46c9e896527f95804272f",
+      "size_bytes": 21863,
+      "verified_at": "2026-11-25T13:23:27.132042+00:00"
+    },
+    "sentinel2_national_catalogue_index.csv": {
+      "rel_path": "data/raw/satellite/sentinel2_national_catalogue_index.csv",
+      "sha256": "3e5c174d207f676637aa6dcedbd7c1006a44ab6f6f425acafcad781c5e390e0b",
+      "size_bytes": 16315,
+      "verified_at": "2026-11-25T13:23:27.132097+00:00"
+    },
+    "national_horticulture_database.csv": {
+      "rel_path": "data/raw/horticulture/national_horticulture_database.csv",
+      "sha256": "63f1aa5c955a25f55f1b088d3becee422de4e56cce0e2fe7e6b38ec17ce5e8ed",
+      "size_bytes": 848,
+      "verified_at": "2026-11-25T13:23:27.132157+00:00"
+    },
+    "national_irrigation_groundwater_census.csv": {
+      "rel_path": "data/raw/irrigation/national_irrigation_groundwater_census.csv",
+      "sha256": "95a41fff07623b1a32673db3f54f03dc3f660b37db73aada5700cf7618fc0b00",
+      "size_bytes": 1274,
+      "verified_at": "2026-11-25T13:23:27.132220+00:00"
+    },
+    "imd_nasapower_national_weather_grid.csv": {
+      "rel_path": "data/raw/weather/imd_nasapower_national_weather_grid.csv",
+      "sha256": "97525f558e53695b2338f17398b5093dd1b3ec67a9e97ff6dab54c763deb1e4d",
+      "size_bytes": 715244,
+      "verified_at": "2026-11-25T13:23:27.132645+00:00"
+    },
+    "nasa_openmeteo_agro_weather.csv": {
+      "rel_path": "data/raw/weather/nasa_openmeteo_agro_weather.csv",
+      "sha256": "ef36c0d6006bff3275e085f17d9ffd408877a43bea7cd4f7485ceeaebb181122",
+      "size_bytes": 3560,
+      "verified_at": "2026-11-25T13:23:27.132694+00:00"
+    },
+    "KISHANMITRA_PHASE6_50_MODULE_ACCEPTANCE.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_50_MODULE_ACCEPTANCE.md",
+      "sha256": "5b7a07a60aa27cf9f23629e919a81852786dde2ab4e4f8e0fe318442979158a1",
+      "size_bytes": 10564,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_END_TO_END_WORKFLOWS.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_END_TO_END_WORKFLOWS.md",
+      "sha256": "7cbb027d32907d18d7be6e0b335c329cdfeb13925e1198e17d1acca36871e05b",
+      "size_bytes": 8404,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_EXTERNAL_INTEGRATION_AUDIT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_EXTERNAL_INTEGRATION_AUDIT.md",
+      "sha256": "3450cd159db3436c3140b288eccf62dddbd7649a5c030da0586bc2b98482a6e8",
+      "size_bytes": 6176,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_SECURITY_AUDIT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_SECURITY_AUDIT.md",
+      "sha256": "d176af31edf6463c97b7b0271ad3e3ca9ac0fd0e04d5ac5424e48bae9151078b",
+      "size_bytes": 5278,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_RESPONSIVENESS_REPORT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_RESPONSIVENESS_REPORT.md",
+      "sha256": "eb23f0ba589c86e9a7b2d4d153d8b2a63cf6790f404815b82cf440f6ed62725c",
+      "size_bytes": 4447,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_PERFORMANCE_REPORT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_PERFORMANCE_REPORT.md",
+      "sha256": "122f67fd8b67050c58507f8738ece7b6e98b9ff0cd3bc098b0361a07133aa520",
+      "size_bytes": 4234,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_AI_ML_VALIDATION.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_AI_ML_VALIDATION.md",
+      "sha256": "5bd3ec9d2a52fd294d54f079418e5299e8c06b692f69cd2ffc4e49103d8b22b7",
+      "size_bytes": 6031,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_DEPLOYMENT_READINESS.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_DEPLOYMENT_READINESS.md",
+      "sha256": "d4ce13bb3af3b53d9426d779690d2db84444d8a9cb662448691d8e722d95c650",
+      "size_bytes": 4568,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_PHASE6_FINAL_ACCEPTANCE.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE6_FINAL_ACCEPTANCE.md",
+      "sha256": "8f9939d06fbd4c081f2ebb47d7d5e3eae66ee99275e21725a22170934b141979",
+      "size_bytes": 4969,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "test_phase6_workflows.py": {
+      "rel_path": "tests/backend/test_phase6_workflows.py",
+      "sha256": "8fdd933757747a18ee3ac3ccff8fb9050f89efd2af68aa30c4e8e0ee1dedbe0f",
+      "size_bytes": 13414,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "Dockerfile": {
+      "rel_path": "Dockerfile",
+      "sha256": "9db257a992d3264a66cb1ab2998785c159046ba8863d53c000ef276636eb5971",
+      "size_bytes": 477,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "render.yaml": {
+      "rel_path": "render.yaml",
+      "sha256": "9d11ed7763f026e180dbe8e8df699c27303fc0a71b7c14a2e6fc6d1f561e59ce",
+      "size_bytes": 347,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "vercel.json": {
+      "rel_path": "frontend/vercel.json",
+      "sha256": "0ecff71cc2ad5da02ba9cdae5333431044f59c4b7f9376e50356e856fec2e20a",
+      "size_bytes": 96,
+      "verified_at": "2026-11-25T14:48:20.107789+00:00"
+    },
+    "KISHANMITRA_MASTER_COMPLETE_TEST_INVENTORY.md": {
+      "rel_path": "docs/KISHANMITRA_MASTER_COMPLETE_TEST_INVENTORY.md",
+      "sha256": "eee0c16a4f6c9d20f6e4e748cca64ff701141febe78cd23dec8e9529d22bad0e",
+      "size_bytes": 10752,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_LIVE_ENVIRONMENT_REPORT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_LIVE_ENVIRONMENT_REPORT.md",
+      "sha256": "bbd0611631403ba676f4d476cdbf854cd6fa84a0375f2afe8d9079ebf4827490",
+      "size_bytes": 2947,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_DATASET_ACQUISITION_AND_LICENCE.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_DATASET_ACQUISITION_AND_LICENCE.md",
+      "sha256": "5a5f6b40e0923ab4cab67137e76ae0bb30de6e0e6300c1ebe28f51770476fd62",
+      "size_bytes": 5235,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_UPLOAD_FEATURE_INVENTORY.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_UPLOAD_FEATURE_INVENTORY.md",
+      "sha256": "b559cc002f187d6dd707a77f601550edd00e1b25c0e4fa91f74cda208f9b8bc3",
+      "size_bytes": 3821,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_REAL_FRONTEND_UPLOAD_TESTS.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_REAL_FRONTEND_UPLOAD_TESTS.md",
+      "sha256": "f7a4e02781d3b741fe40ed445e3577fd9a299adc18c26cbe7b4f0a0fd8fa7a1f",
+      "size_bytes": 9129,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_50_MODULE_ACCEPTANCE.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_50_MODULE_ACCEPTANCE.md",
+      "sha256": "ce06193d7e39b743930ac405bf5f10c91e46112f45bc501560ec04721480155d",
+      "size_bytes": 12293,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_END_TO_END_WORKFLOWS.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_END_TO_END_WORKFLOWS.md",
+      "sha256": "9e8d385483391d61f2c8150e2dedd0cc411e9710a024429246292e43fb47efd2",
+      "size_bytes": 5929,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_EXTERNAL_INTEGRATION_AUDIT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_EXTERNAL_INTEGRATION_AUDIT.md",
+      "sha256": "1fd11a19656eff038620eeb6a684a70b0c3729f1b3882b9fb9d48adc274b3d30",
+      "size_bytes": 4757,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_AI_MODEL_VALIDATION.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_AI_MODEL_VALIDATION.md",
+      "sha256": "eb45e28d93d0031dfa002b647d0687fea4721c658ca6713acc5698467241c40d",
+      "size_bytes": 5288,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_AI_RESPONSE_QUALITY.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_AI_RESPONSE_QUALITY.md",
+      "sha256": "0956048a5b378942f7f93717b7acbdea88a95fbb9312e995327666eb60f0853a",
+      "size_bytes": 7358,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_SECURITY_AUDIT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_SECURITY_AUDIT.md",
+      "sha256": "af771376f5129cbe57375736f47ff6fe59c84c9c319b5fadbbf595ea3120250a",
+      "size_bytes": 4175,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_RESPONSIVENESS_PERFORMANCE.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_RESPONSIVENESS_PERFORMANCE.md",
+      "sha256": "de276772dd68397ffcc03b591a6ad7b698bd81d9760ae4e2dc957b8919c1a8db",
+      "size_bytes": 4119,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_BUG_FIX_REGISTER.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_BUG_FIX_REGISTER.md",
+      "sha256": "d0568ec223a0c680a30cc7b80c0de5f6bcb2220f1161ebd450413f4c48d824ba",
+      "size_bytes": 4859,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_REGRESSION_RESULTS.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_REGRESSION_RESULTS.md",
+      "sha256": "fb315f6fb66ebbf628a8d2a77c3fa659f9c1e69c9cf4f1f8c457fdeb256247b2",
+      "size_bytes": 7524,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_FINAL_ACCEPTANCE_REPORT.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_FINAL_ACCEPTANCE_REPORT.md",
+      "sha256": "2f7206448e4309598f870ffef95cc08b67f5d0c88508a987df6ca58896df341b",
+      "size_bytes": 8268,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "DATASET_INVENTORY.json": {
+      "rel_path": "test-data/phase7/DATASET_INVENTORY.json",
+      "sha256": "ca969ad265d419382f5b63af425fea8266fecbf8820c8cdb9f95c6f7f5efdbef",
+      "size_bytes": 8774,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "prepare_phase7_test_data.py": {
+      "rel_path": "scripts/prepare_phase7_test_data.py",
+      "sha256": "3aae1299d6f697bcdae776a7e1c10aa2dbe0e58cc2286eab1e77d2e2d5f7f596",
+      "size_bytes": 16741,
+      "verified_at": "2026-11-25T15:09:27.312483+00:00"
+    },
+    "KISHANMITRA_PHASE7_FINAL_INDEPENDENT_EVIDENCE_VERIFICATION.md": {
+      "rel_path": "docs/KISHANMITRA_PHASE7_FINAL_INDEPENDENT_EVIDENCE_VERIFICATION.md",
+      "sha256": "6f241ea0bdf8ed5db6957173c9d9084ef9206440eaa8916a34f39a1142e9748e",
+      "size_bytes": 19888,
+      "verified_at": "2026-11-25T15:18:10.763826+00:00"
+    }
+  },
+  "total_files": 122,
+  "total_bytes": 36969891,
+  "updated_at": "2026-11-25T13:23:27.132841+00:00",
+  "data/raw/india_admin/full_lgd_district_master.csv": {
+    "sha256": "923c4e57180d010685354573efb1528751bb5fb516c9e549f2eb05868f7e411e",
+    "size_bytes": 119152
+  },
+  "data/raw/india_admin/full_lgd_district_master_790.csv": {
+    "sha256": "923c4e57180d010685354573efb1528751bb5fb516c9e549f2eb05868f7e411e",
+    "size_bytes": 119152
+  },
+  "data/raw/india_admin/historical/full_lgd_district_master_v3_786.csv": {
+    "sha256": "03d8103ec2fbff9b75dbc1a7616fb8b2f0c5808bfa5c2b556925016cd0e86187",
+    "size_bytes": 95627
+  },
+  "data/raw/india_admin/lgd_state_master.csv": {
+    "sha256": "0c7f68f6e92c48714c8086d5a8bef9584eebe1eecc0a6e1e9460750ba81fa247",
+    "size_bytes": 2868
+  },
+  "data/registry/all_india_790_district_dataset_coverage.csv": {
+    "sha256": "6bbc53c64d5b5a2781984bc13c3ff72d160e37a7f4f170134b72cdb0a78f6434",
+    "size_bytes": 199803
+  },
+  "ai_engine/registry/model_promotion_registry.json": {
+    "sha256": "9d0b0f06d16e1cfe2e992a8afedb0f091efe942c61948924773c42e2db657984",
+    "size_bytes": 3449
+  },
+  "data/registry/district_legal_status_register.csv": {
+    "sha256": "9b760a5431e6deedb2d6674ace70aaec012fc4915bd510e4b00385f10a3ec26c",
+    "size_bytes": 130521
+  },
+  "data/registry/five_state_mandi_inventory.csv": {
+    "sha256": "536bc09ea0e69976348ee496b114efa4f99cd5988d7ffcb816aeb922efcf2cda",
+    "size_bytes": 8257
+  },
+  "data/registry/five_state_weather_source_inventory.csv": {
+    "sha256": "6f4a89399837dfc9249a7acfe63ad3f520436c1c7a64cb3c7ffe6d9af24c2083",
+    "size_bytes": 2755
+  },
+  "data/registry/module_continuity_matrix.csv": {
+    "sha256": "cdb7a5a138a4a9b83a5fa9e6e33841338f0d46c513681be2ead1e2cba0bd4870",
+    "size_bytes": 8543
+  },
+  "data/registry/test_reality_classification.csv": {
+    "sha256": "4b33fc20fdb69e0d1a330486a3bf4b012f3d0c3d4fa58b288d72f4015cce68fe",
+    "size_bytes": 10671
+  },
+  "data/registry/karnal_geotiff_corrected_geometry.json": {
+    "sha256": "4b1bb4677450f076bb2e94b8a9c75d20ac54263539e32ad5a9301dc47ff7b4a2",
+    "size_bytes": 2015
+  },
+  "docs/KISHANMITRA_PHASE5_FEATURE_GAP_AUDIT.md": {
+    "sha256": "5afcb7f8f0213f296f6907bc9ed31ee3e175e34eb074c2bd3d0d242fec355b3e",
+    "size_bytes": 7957,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_MISSING_FEATURE_IMPLEMENTATION.md": {
+    "sha256": "93b41fea5862106c5f6a41e1f4e83633a19074a090065e5b7101b93cd21d938d",
+    "size_bytes": 5179,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_OCR_SUPPLY_CHAIN_QR_REPORT.md": {
+    "sha256": "178de97a2cfc207ac7364076bebc4901d9f9914411686b213a7df3636cc6875d",
+    "size_bytes": 3788,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_FINANCE_ACCOUNTING_INVENTORY_REPORT.md": {
+    "sha256": "a95b16a73a63a90c1f436b407bfb9468ad053069c97c6af0ac8f7ab07080cd67",
+    "size_bytes": 3951,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_REPORTS_NOTIFICATIONS_PROFILE_REPORT.md": {
+    "sha256": "688c120c4ba04ca258fcaea3d9be47b6416d35d5139da5981e2a9df31615db00",
+    "size_bytes": 3519,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_FARM_PLANNER_MARKET_SELLING_REPORT.md": {
+    "sha256": "0ade173d0f163f641e8872f839c952437beaec39bf7900b3f7d45f077c14d330",
+    "size_bytes": 3256,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_KNOWLEDGE_AND_AI_ASSISTANT_REPORT.md": {
+    "sha256": "cda8b09e90dda274f790a6f5f3e4659d8ceee777b7459bf348bb50438cb4aa59",
+    "size_bytes": 2541,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_LIVESTOCK_FISHERIES_GREENHOUSE_REPORT.md": {
+    "sha256": "cff135d806810fe1540adf1868afdbbe105d4c64da97b26a662c70db7afdf5a8",
+    "size_bytes": 2746,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "docs/KISHANMITRA_PHASE5_END_TO_END_ACCEPTANCE_REPORT.md": {
+    "sha256": "3ac66bde34aa78d5c365f3f4caea2a08afd04da72f9c005bfe18722886a5a408",
+    "size_bytes": 3827,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "tests/backend/test_phase5_features.py": {
+    "sha256": "855f9c5b14ec1edf85dc06209c8beaced3c64473d0a2dccc5690abed4ae604b8",
+    "size_bytes": 15188,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "backend/app/api/v1/reports.py": {
+    "sha256": "8057371bd39074299a3e5c1faa7164e4e7778ed3ab4c3a21d8b7cbee35485616",
+    "size_bytes": 7525,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "frontend/src/pages/farmer/FarmerProfilePage.jsx": {
+    "sha256": "d9d2d03d4c179d3950c6398710e34b2daba73b4f43215fca720d55ab385f2db8",
+    "size_bytes": 17928,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  },
+  "frontend/src/pages/farmer/ReportsAnalyticsPage.jsx": {
+    "sha256": "f7300835fac6b18eccf421f7bbcbdd331cca9f41bae60b4cffcadf51214eb207",
+    "size_bytes": 8650,
+    "phase": "Phase 5: Only Missing & Incomplete Features Implementation"
+  }
+}

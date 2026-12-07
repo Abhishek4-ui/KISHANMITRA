@@ -1,0 +1,452 @@
+[
+  {
+    "module_number": "01",
+    "module_name": "My Farm Dashboard",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/farms/{id}",
+    "database_collection": "farms",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Central farm status, spatial summary, active crop cycles"
+  },
+  {
+    "module_number": "02",
+    "module_name": "Farm Registry & Management",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "PUT /api/v1/farms/{id}",
+    "database_collection": "farms",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Parcel boundary, area in acres, soil baseline, ownership"
+  },
+  {
+    "module_number": "03",
+    "module_name": "AI Crop Disease Detection",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/disease",
+    "database_collection": "disease_scans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Computer vision leaf disease diagnosis (Wheat, Rice, Tomato, etc.)"
+  },
+  {
+    "module_number": "04",
+    "module_name": "Disease Severity Analysis",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/severity-analysis",
+    "database_collection": "disease_scans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Colorimetric vegetative tissue percentage and severity grade"
+  },
+  {
+    "module_number": "05",
+    "module_name": "AI Pest & Insect Detection",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/pest",
+    "database_collection": "pest_scans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Pest identification, economic threshold level (ETL) advisory"
+  },
+  {
+    "module_number": "06",
+    "module_name": "Weed Identification",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/weed",
+    "database_collection": "weed_scans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Broadleaf vs grassy weed identification and herbicide guidance"
+  },
+  {
+    "module_number": "07",
+    "module_name": "Nutrient Deficiency Detection",
+    "frontend_component": "CropDoctorPage.jsx",
+    "backend_endpoint": "POST /api/v1/doctor/nutrient-deficiency",
+    "database_collection": "nutrient_scans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Nitrogen, Phosphorus, Potassium foliar chlorosis/necrosis screening"
+  },
+  {
+    "module_number": "08",
+    "module_name": "AI Crop Recommendation",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/crop-recommendations",
+    "database_collection": "crop_recommendations",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Soil N-P-K, pH, Rainfall multi-crop ranking (Random Forest)"
+  },
+  {
+    "module_number": "09",
+    "module_name": "Soil Health Intelligence (SHC)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/farms/soil-reports",
+    "database_collection": "soil_reports",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Soil Health Card digitization, micro/macronutrient status"
+  },
+  {
+    "module_number": "10",
+    "module_name": "AI Fertilizer Recommendation",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/fertilizer-plan",
+    "database_collection": "fertilizer_plans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Site-specific nutrient management (SSNM) stoichiometric plan"
+  },
+  {
+    "module_number": "11",
+    "module_name": "Crop Yield Prediction",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/yield-prediction",
+    "database_collection": "yield_predictions",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Historical district-crop persistence baseline with agro-climatic adjustment"
+  },
+  {
+    "module_number": "12",
+    "module_name": "Sowing Date Prediction",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/sowing-date",
+    "database_collection": "sowing_plans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Thermal time / GDD window optimization"
+  },
+  {
+    "module_number": "13",
+    "module_name": "Harvest Readiness Prediction",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/harvest-prediction",
+    "database_collection": "harvest_plans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Cumulative GDD and moisture threshold advisory"
+  },
+  {
+    "module_number": "14",
+    "module_name": "AI Irrigation Intelligence (FAO-56)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/smart-irrigation",
+    "database_collection": "irrigation_plans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "FAO-56 Penman-Monteith daily reference ET0 & soil water depletion"
+  },
+  {
+    "module_number": "15",
+    "module_name": "Live Weather Intelligence",
+    "frontend_component": "WeatherPage.jsx",
+    "backend_endpoint": "GET /api/v1/weather/forecast",
+    "database_collection": "weather_cache",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "7-day agro-meteorological forecast from IMD & OpenMeteo"
+  },
+  {
+    "module_number": "16",
+    "module_name": "Climate Risk Prediction",
+    "frontend_component": "WeatherPage.jsx",
+    "backend_endpoint": "GET /api/v1/weather/climate-risk",
+    "database_collection": "climate_risks",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Heat stress, frost risk, heavy rainfall anomaly alerting"
+  },
+  {
+    "module_number": "17",
+    "module_name": "Satellite Crop Health Monitor",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/observe",
+    "database_collection": "satellite_observations",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Copernicus Sentinel-2 Level-2A BOA crop canopy monitoring"
+  },
+  {
+    "module_number": "18",
+    "module_name": "Multispectral Indices (NDVI/EVI)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/copernicus-live",
+    "database_collection": "satellite_observations",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "NDVI, NDWI, EVI, and SAVI optical vegetation indices"
+  },
+  {
+    "module_number": "19",
+    "module_name": "Crop Stress Early Warning",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/crop-stress",
+    "database_collection": "satellite_observations",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Spatial anomalies and early moisture/vigor stress detection"
+  },
+  {
+    "module_number": "20",
+    "module_name": "Flood & Drought Assessment",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/satellite/flood-drought",
+    "database_collection": "satellite_observations",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Satellite inundation and drought risk screening"
+  },
+  {
+    "module_number": "21",
+    "module_name": "Mandi Market Intelligence",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/market/prices",
+    "database_collection": "mandi_cache",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "AGMARKNET modal prices, min/max rates, arrivals volume"
+  },
+  {
+    "module_number": "22",
+    "module_name": "Mandi Price Forecasting",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/market/forecast",
+    "database_collection": "mandi_forecasts",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Single-commodity rolling-origin 15-day price projection"
+  },
+  {
+    "module_number": "23",
+    "module_name": "Best Selling Mandi Recommender",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/market/selling-advisor",
+    "database_collection": "mandi_cache",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Net realized profit after transport cost across regional APMCs"
+  },
+  {
+    "module_number": "24",
+    "module_name": "Crop Profitability & Cost Calculator",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/market/economics",
+    "database_collection": "farm_economics",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Cost A1/A2/C2 production cost and net margin calculator"
+  },
+  {
+    "module_number": "25",
+    "module_name": "Digital Farm Twin Simulation",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/twin/simulate",
+    "database_collection": "farm_simulations",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Biophysical crop growth simulation with simulation watermark"
+  },
+  {
+    "module_number": "26",
+    "module_name": "Smart Crop Calendar Timeline",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/farms/{id}/activities",
+    "database_collection": "farm_activities",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Phenological stage tracking and crop cycle milestones"
+  },
+  {
+    "module_number": "27",
+    "module_name": "Multi-Crop Farm Planner",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/intelligence/farm-planner",
+    "database_collection": "farm_plans",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Acreage allocation, intercropping, and multi-crop optimization"
+  },
+  {
+    "module_number": "28",
+    "module_name": "Crop Quality Grading",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/quality/grade",
+    "database_collection": "quality_grades",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Grain physical quality classification (Foreign matter, Moisture)"
+  },
+  {
+    "module_number": "29",
+    "module_name": "Post-Harvest Cold Storage",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/warehouses",
+    "database_collection": "warehouses",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "WDRA registered warehouse and cold storage directory"
+  },
+  {
+    "module_number": "30",
+    "module_name": "Agricultural Document OCR",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/ocr/analyze",
+    "database_collection": "ocr_documents",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Extracts Khasra/Khatauni land records, mandi receipts, SHC forms"
+  },
+  {
+    "module_number": "31",
+    "module_name": "Crop Insurance Claims (PMFBY)",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/insurance/claims",
+    "database_collection": "insurance_claims",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "PMFBY claim filing support, damage telemetry evidence linking"
+  },
+  {
+    "module_number": "32",
+    "module_name": "AI Farming Assistant Chat",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "POST /api/v1/assistant/chat",
+    "database_collection": "assistant_chats",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Agronomic advisory chat with grounded technical knowledge"
+  },
+  {
+    "module_number": "33",
+    "module_name": "Knowledge Center",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "GET /api/v1/assistant/knowledge",
+    "database_collection": "knowledge_articles",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Package of Practices (PoP), ICAR agricultural advisories"
+  },
+  {
+    "module_number": "34",
+    "module_name": "Government Schemes & Subsidies",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "GET /api/v1/assistant/schemes",
+    "database_collection": "govt_schemes",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "PM-KISAN, PMKSY, Sub-Mission on Agri Mechanization database"
+  },
+  {
+    "module_number": "35",
+    "module_name": "Farm Accounting & Ledger",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/finance/transactions",
+    "database_collection": "finance_ledger",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Income/expense recording, input purchase ledger, balance sheet"
+  },
+  {
+    "module_number": "36",
+    "module_name": "Agri-Input Marketplace Store",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/products",
+    "database_collection": "marketplace_products",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Certified seeds, organic fertilizers, biocontrol input store"
+  },
+  {
+    "module_number": "37",
+    "module_name": "Equipment Rental & Sharing",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/equipment",
+    "database_collection": "equipment_listings",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Custom Hiring Centre (CHC) tractor and harvester sharing"
+  },
+  {
+    "module_number": "38",
+    "module_name": "FPO & Cooperative Management",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/fpo/profiles",
+    "database_collection": "fpo_profiles",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Farmer Producer Organisation bulk buying and aggregation network"
+  },
+  {
+    "module_number": "39",
+    "module_name": "Direct Farm-to-Consumer Market",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/network/listings",
+    "database_collection": "direct_listings",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Direct farm produce storefront and consumer connections"
+  },
+  {
+    "module_number": "40",
+    "module_name": "Contract Farming & Buyer Hub",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/marketplace/orders",
+    "database_collection": "orders",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Verified institutional buyers, millers, and contract agreements"
+  },
+  {
+    "module_number": "41",
+    "module_name": "QR Product Traceability",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "POST /api/v1/marketplace/qr-batches",
+    "database_collection": "qr_batches",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Batch QR code generation linking farm origin, variety & date"
+  },
+  {
+    "module_number": "42",
+    "module_name": "Supply Chain Tracking",
+    "frontend_component": "MarketPage.jsx",
+    "backend_endpoint": "GET /api/v1/marketplace/supply-chain/track/{id}",
+    "database_collection": "supply_chain",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Transit dispatch, weighbridge, cold storage handoff tracking"
+  },
+  {
+    "module_number": "43",
+    "module_name": "Livestock Registry & Management",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/livestock",
+    "database_collection": "livestock",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Cattle/buffalo ear-tag registration, vaccination schedule"
+  },
+  {
+    "module_number": "44",
+    "module_name": "Dairy Feed Ration Optimizer",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/livestock/ration-optimize",
+    "database_collection": "livestock",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Dry matter, crude protein, and milk yield nutrition balancer"
+  },
+  {
+    "module_number": "45",
+    "module_name": "Fisheries & Aquaculture",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/fisheries/ponds",
+    "database_collection": "fisheries_ponds",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Pond DO, ammonia, feeding rate, and fish harvest planner"
+  },
+  {
+    "module_number": "46",
+    "module_name": "Greenhouse & Hydroponics",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "POST /api/v1/allied/greenhouse/zones",
+    "database_collection": "greenhouse_zones",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Climate automation, EC, pH, VPD greenhouse monitoring"
+  },
+  {
+    "module_number": "47",
+    "module_name": "Reports, Analytics & Summaries",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/allied/finance/summary",
+    "database_collection": "finance_ledger",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Farm profitability, yield trend, input cost executive summaries"
+  },
+  {
+    "module_number": "48",
+    "module_name": "News, Policies & Notifications",
+    "frontend_component": "AssistantPage.jsx",
+    "backend_endpoint": "GET /api/v1/assistant/notifications",
+    "database_collection": "notifications",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Agro-advisory SMS alerts, MSP policy updates, mandi notices"
+  },
+  {
+    "module_number": "49",
+    "module_name": "My AI/ML Research Lab",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/research/experiments",
+    "database_collection": "research_experiments",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Self-service dataset inspection, model training, SHAP explainability"
+  },
+  {
+    "module_number": "50",
+    "module_name": "Farmer Profile, Identity & Settings",
+    "frontend_component": "FarmerDashboard.jsx",
+    "backend_endpoint": "GET /api/v1/auth/me",
+    "database_collection": "users",
+    "continuity_status": "UNCHANGED",
+    "operational_scope": "Farmer Aadhaar/Kisan ID, landholdings, language preference"
+  }
+]

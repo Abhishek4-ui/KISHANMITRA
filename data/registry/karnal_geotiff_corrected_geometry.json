@@ -1,0 +1,76 @@
+{
+  "file_path": "data/raw/satellite/sentinel2_l2a_karnal_farm_20261125.tif",
+  "crs": "EPSG:4326 (WGS 84)",
+  "raster_dimensions": {
+    "columns_width": 32,
+    "rows_height": 32,
+    "spectral_bands": 6
+  },
+  "tiepoint_upper_left": {
+    "longitude": 76.95,
+    "latitude": 29.72
+  },
+  "bounding_box": {
+    "min_longitude": 76.95,
+    "max_longitude": 77.02,
+    "min_latitude": 29.65,
+    "max_latitude": 29.72,
+    "center_longitude": 76.985,
+    "center_latitude": 29.685
+  },
+  "pixel_resolution_degrees": {
+    "delta_longitude": 0.002187499999999787,
+    "delta_latitude": 0.002187500000000009
+  },
+  "ellipsoidal_ground_resolution_meters": {
+    "north_south_pixel_y_meters": 242.48,
+    "east_west_pixel_x_meters": 211.73,
+    "pixel_geometry": "Anisotropic Non-Square Rectangle",
+    "aspect_ratio_y_over_x": 1.1452
+  },
+  "ground_footprint": {
+    "width_east_west_km": 6.775,
+    "height_north_south_km": 7.759,
+    "total_area_sq_km": 52.571
+  },
+  "data_type": "Float32 (Reflectance BOA, range 0.0 to 1.0)",
+  "bands_profile": {
+    "B02_Blue": {
+      "min": 0.016499999910593033,
+      "max": 0.17389999330043793,
+      "mean": 0.08,
+      "std": 0.023
+    },
+    "B03_Green": {
+      "min": 0.0284000001847744,
+      "max": 0.19529999792575836,
+      "mean": 0.0996,
+      "std": 0.0223
+    },
+    "B04_Red": {
+      "min": 0.02019999921321869,
+      "max": 0.2214999943971634,
+      "mean": 0.1085,
+      "std": 0.0307
+    },
+    "B08_NIR": {
+      "min": 0.02070000022649765,
+      "max": 0.6180999875068665,
+      "mean": 0.2045,
+      "std": 0.056
+    },
+    "B11_SWIR1": {
+      "min": 0.02459999918937683,
+      "max": 0.3723999857902527,
+      "mean": 0.2027,
+      "std": 0.0427
+    },
+    "B12_SWIR2": {
+      "min": 0.019999999552965164,
+      "max": 0.314300000667572,
+      "mean": 0.1699,
+      "std": 0.0468
+    }
+  },
+  "scientific_truth_declaration": "Derived regional agricultural macro-raster (211.7m x 242.5m ground pixel). Strictly NOT native 10m/20m Sentinel-2 imagery."
+}

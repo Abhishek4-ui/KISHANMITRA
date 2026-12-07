@@ -1,0 +1,37 @@
+state_lgd_code,state_name,entity_type,zone,capital,latitude,longitude,total_districts,lgd_status
+1,Jammu and Kashmir,Union Territory,North,Srinagar,34.0837,74.7973,20,OFFICIALLY VERIFIED
+2,Himachal Pradesh,State,North,Shimla,31.1048,77.1734,12,OFFICIALLY VERIFIED
+3,Punjab,State,North,Chandigarh,31.1471,75.3412,23,OFFICIALLY VERIFIED
+4,Chandigarh,Union Territory,North,Chandigarh,30.7333,76.7794,1,OFFICIALLY VERIFIED
+5,Uttarakhand,State,North,Dehradun,30.3165,78.0322,13,OFFICIALLY VERIFIED
+6,Haryana,State,North,Chandigarh,29.0588,76.0856,22,OFFICIALLY VERIFIED
+7,Delhi,Union Territory,North,New Delhi,28.6139,77.209,11,OFFICIALLY VERIFIED
+8,Rajasthan,State,North,Jaipur,26.9124,75.7873,50,OFFICIALLY VERIFIED
+9,Uttar Pradesh,State,North,Lucknow,26.8467,80.9462,75,OFFICIALLY VERIFIED
+10,Bihar,State,East,Patna,25.5941,85.1376,38,OFFICIALLY VERIFIED
+11,Sikkim,State,North East,Gangtok,27.3389,88.6065,6,OFFICIALLY VERIFIED
+12,Arunachal Pradesh,State,North East,Itanagar,27.0844,93.6053,28,OFFICIALLY VERIFIED
+13,Nagaland,State,North East,Kohima,25.6751,94.1086,16,OFFICIALLY VERIFIED
+14,Manipur,State,North East,Imphal,24.817,93.9368,16,OFFICIALLY VERIFIED
+15,Mizoram,State,North East,Aizawl,23.7271,92.7176,11,OFFICIALLY VERIFIED
+16,Tripura,State,North East,Agartala,23.8315,91.2868,8,OFFICIALLY VERIFIED
+17,Meghalaya,State,North East,Shillong,25.5788,91.8933,12,OFFICIALLY VERIFIED
+18,Assam,State,North East,Dispur,26.1433,91.7898,35,OFFICIALLY VERIFIED
+19,West Bengal,State,East,Kolkata,22.5726,88.3639,23,OFFICIALLY VERIFIED
+20,Jharkhand,State,East,Ranchi,23.3441,85.3096,24,OFFICIALLY VERIFIED
+21,Odisha,State,East,Bhubaneswar,20.2961,85.8245,30,OFFICIALLY VERIFIED
+22,Chhattisgarh,State,Central,Raipur,21.2514,81.6296,33,OFFICIALLY VERIFIED
+23,Madhya Pradesh,State,Central,Bhopal,23.2599,77.4126,55,OFFICIALLY VERIFIED
+24,Gujarat,State,West,Gandhinagar,23.2156,72.6369,33,OFFICIALLY VERIFIED
+26,Dadra and Nagar Haveli and Daman and Diu,Union Territory,West,Daman,20.3974,72.8328,3,OFFICIALLY VERIFIED
+27,Maharashtra,State,West,Mumbai,19.076,72.8777,36,OFFICIALLY VERIFIED
+28,Andhra Pradesh,State,South,Amaravati,16.5062,80.648,26,OFFICIALLY VERIFIED
+29,Karnataka,State,South,Bengaluru,12.9716,77.5946,31,OFFICIALLY VERIFIED
+30,Goa,State,West,Panaji,15.4909,73.8278,2,OFFICIALLY VERIFIED
+31,Lakshadweep,Union Territory,Island,Kavaratti,10.5669,72.642,1,OFFICIALLY VERIFIED
+32,Kerala,State,South,Thiruvananthapuram,8.5241,76.9366,14,OFFICIALLY VERIFIED
+33,Tamil Nadu,State,South,Chennai,13.0827,80.2707,38,OFFICIALLY VERIFIED
+34,Puducherry,Union Territory,South,Puducherry,11.9416,79.8083,4,OFFICIALLY VERIFIED
+35,Andaman and Nicobar Islands,Union Territory,Island,Port Blair,11.6234,92.7265,3,OFFICIALLY VERIFIED
+36,Telangana,State,South,Hyderabad,17.385,78.4867,33,OFFICIALLY VERIFIED
+37,Ladakh,Union Territory,North,Leh,34.1526,77.5771,4,OFFICIALLY VERIFIED

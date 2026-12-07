@@ -1,0 +1,76 @@
+{
+  "licences": [
+    {
+      "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "Indian Crop Foliar Disease & Health Vision Benchmark"
+      ]
+    },
+    {
+      "licence": "Government Open Data License - India (GODL) / CC BY 4.0",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "ICAR National Agricultural Pest & Insect Benchmark Database"
+      ]
+    },
+    {
+      "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "Indian Agro-Ecosystem Weed Taxonomy & Phenology Dataset",
+        "Precision Protected Cultivation & Hydroponic Telemetry Benchmark"
+      ]
+    },
+    {
+      "licence": "Open Government Data License - India (GODL) & CC BY 4.0 (ISRIC)",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "Government of India Soil Health Card National Grid & ISRIC SoilGrids India"
+      ]
+    },
+    {
+      "licence": "Open Government Data License - India (GODL)",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "ICAR Agro-Ecological Crop Suitability & NPK Optimization Dataset",
+        "DESAgri / UPAg Historical District-Wise Crop Production Statistics of India",
+        "AGMARKNET Directorate of Marketing & Inspection Daily APMC Market Arrivals",
+        "ICAR-NDRI National Dairy Animal Productivity & Herd Health Dataset",
+        "ICAR-CIFA / NFDB Inland Aquaculture Water Quality & Growth Metrics",
+        "Agmark Quality Standards & Physical Defect Grading Benchmark"
+      ]
+    },
+    {
+      "licence": "Public Domain (NASA US Govt Open Data) & CC BY 4.0 (Open-Meteo)",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "NASA POWER & Open-Meteo Historical Agro-Climatology Time Series"
+      ]
+    },
+    {
+      "licence": "Copernicus Open Access Free, Full and Open Data Policy (EU Regulation 1159/2013)",
+      "status": "APPROVED FOR COMMERCIAL USE",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "Copernicus Sentinel-2 Level-2A Bottom-Of-Atmosphere Multispectral Telemetry"
+      ]
+    },
+    {
+      "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 IGO (CC BY-NC-SA 3.0 IGO) with Open Data Waiver",
+      "status": "APPROVED FOR RESEARCH & COMMERCIAL REPORTING",
+      "commercial_permission": true,
+      "datasets_associated": [
+        "FAOSTAT United Nations Food & Agriculture Organization Master Indicators"
+      ]
+    }
+  ],
+  "updated_at": "2026-11-25T12:42:16.323425+00:00",
+  "total_licences": 8
+}

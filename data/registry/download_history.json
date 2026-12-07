@@ -1,0 +1,103 @@
+{
+  "history": [
+    {
+      "dataset_id": "ds_crop_disease_plantdoc_plantvillage",
+      "dataset_name": "Indian Crop Foliar Disease & Health Vision Benchmark",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "9c72f98f16fef5bd8b9cfb2efe7ab6e789d8aa982daff73d3c7f2ac4f0db55ee"
+    },
+    {
+      "dataset_id": "ds_pest_insect_icar_ipm",
+      "dataset_name": "ICAR National Agricultural Pest & Insect Benchmark Database",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "1a37699924263cf61ad2bf41e93094dd1834b92f1d3111fbb7a1a95b7c808a47"
+    },
+    {
+      "dataset_id": "ds_weed_detection_open_agri",
+      "dataset_name": "Indian Agro-Ecosystem Weed Taxonomy & Phenology Dataset",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "7ea9fed532f41aa2cc215db677f8be0552f71dcf02a5a18c72231eb5127c92b9"
+    },
+    {
+      "dataset_id": "ds_soil_health_national_grid",
+      "dataset_name": "Government of India Soil Health Card National Grid & ISRIC SoilGrids India",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "ceff2f02855c100caa96ce47226834fdf30c741d30cf7017510d6ee75b0332c3"
+    },
+    {
+      "dataset_id": "ds_crop_recommendation_icar",
+      "dataset_name": "ICAR Agro-Ecological Crop Suitability & NPK Optimization Dataset",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "74c1d3afb6696ae0a134fde9551c69fd25dc198e55a2d901f5993f00912aed5b"
+    },
+    {
+      "dataset_id": "ds_crop_yield_production_india",
+      "dataset_name": "DESAgri / UPAg Historical District-Wise Crop Production Statistics of India",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "b7c6ae53ed1ad55771db706bba2585e94b257ec1a129c473dc73e77bb407a886"
+    },
+    {
+      "dataset_id": "ds_mandi_agmarknet_modal_prices",
+      "dataset_name": "AGMARKNET Directorate of Marketing & Inspection Daily APMC Market Arrivals",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "6cf05d953014d36b7fbe005a8802f9f5bdeedd98b97c233ece408464f5ed7d6f"
+    },
+    {
+      "dataset_id": "ds_weather_climate_nasa_openmeteo",
+      "dataset_name": "NASA POWER & Open-Meteo Historical Agro-Climatology Time Series",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "ef36c0d6006bff3275e085f17d9ffd408877a43bea7cd4f7485ceeaebb181122"
+    },
+    {
+      "dataset_id": "ds_satellite_copernicus_sentinel2",
+      "dataset_name": "Copernicus Sentinel-2 Level-2A Bottom-Of-Atmosphere Multispectral Telemetry",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "e04ab91d125b640deb1158efe981efb34853f34a2b41ee40e182e54203a3239f"
+    },
+    {
+      "dataset_id": "ds_faostat_global_benchmarks",
+      "dataset_name": "FAOSTAT United Nations Food & Agriculture Organization Master Indicators",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "74c1d3afb6696ae0a134fde9551c69fd25dc198e55a2d901f5993f00912aed5b"
+    },
+    {
+      "dataset_id": "ds_livestock_dairy_ndri",
+      "dataset_name": "ICAR-NDRI National Dairy Animal Productivity & Herd Health Dataset",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "2d62027e5923dd7fc31d677f391739f9c7a5d6088116207abac6d599d2b86560"
+    },
+    {
+      "dataset_id": "ds_fisheries_aquaculture_cifa",
+      "dataset_name": "ICAR-CIFA / NFDB Inland Aquaculture Water Quality & Growth Metrics",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "276a8b52773be26ebfef84a21d7463ed3aecf11215cfed0e7e2c8f93e711e2ed"
+    },
+    {
+      "dataset_id": "ds_greenhouse_protected_agri",
+      "dataset_name": "Precision Protected Cultivation & Hydroponic Telemetry Benchmark",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "600132299899fae86457917dad9b890ee9e05e867571dde41b0191c714b79699"
+    },
+    {
+      "dataset_id": "ds_crop_quality_grading",
+      "dataset_name": "Agmark Quality Standards & Physical Defect Grading Benchmark",
+      "download_timestamp": "2026-11-25T12:42:16.323425+00:00",
+      "status": "DOWNLOADED AND VALIDATED",
+      "sha256": "b6d12542cc5518be11749f62e95d7fcdab8cf12188f0d35e81d8b94f53c049d5"
+    }
+  ],
+  "updated_at": "2026-11-25T12:42:16.323425+00:00"
+}

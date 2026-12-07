@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "authority": "Local Government Directory (LGD), Ministry of Panchayati Raj, Govt of India",
+    "audit_version": "V3-INDEPENDENT-VERIFICATION",
+    "audited_at": "2026-11-25T13:23:20.316373+00:00",
+    "project_classification": "MULTI-STATE PILOT / ADVANCED FUNCTIONAL PROTOTYPE"
+  },
+  "administrative_master": {
+    "total_states_uts": 36,
+    "states": 28,
+    "union_territories": 8,
+    "total_active_districts": 786,
+    "missing_codes": 0,
+    "duplicate_codes": 0,
+    "orphan_records": 0,
+    "status": "VERIFIED COMPLETE"
+  },
+  "domains": {
+    "full_lgd_directory": {
+      "status": "VERIFIED COMPLETE",
+      "coverage_pct": 100.0,
+      "units": "786 / 786 Districts"
+    },
+    "priority_agricultural_hubs": {
+      "status": "VERIFIED COMPLETE",
+      "coverage_pct": 20.7,
+      "units": "163 / 786 Districts"
+    },
+    "pipeline_expansion_districts": {
+      "status": "VERIFIED PARTIAL",
+      "coverage_pct": 79.3,
+      "units": "623 / 786 Districts"
+    },
+    "crop_production_desagri": {
+      "status": "VERIFIED PARTIAL",
+      "states_covered": 36,
+      "districts_covered": 163,
+      "records": 5056
+    },
+    "mandi_prices_agmarknet": {
+      "status": "VERIFIED PARTIAL",
+      "states_covered": 36,
+      "districts_covered": 163,
+      "records": 5868
+    },
+    "official_msp_rates": {
+      "status": "VERIFIED COMPLETE",
+      "commodities_covered": 17,
+      "authority": "CACP, MoA&FW"
+    },
+    "soil_health_national_grid": {
+      "status": "VERIFIED PARTIAL",
+      "states_covered": 36,
+      "points_covered": 1630,
+      "icar_zones": 15
+    },
+    "weather_grid_imd_nasapower": {
+      "status": "VERIFIED PARTIAL",
+      "states_covered": 36,
+      "districts_covered": 163,
+      "records": 4890
+    },
+    "satellite_mgrs_catalogue": {
+      "status": "VERIFIED PARTIAL",
+      "scenes": 70,
+      "mgrs_tiles": 14,
+      "utm_zones": "42N-46N"
+    },
+    "physical_satellite_raster": {
+      "status": "VERIFIED PARTIAL",
+      "files": 1,
+      "aoi": "Karnal Precision Farm (52.5 km2)"
+    },
+    "foliar_disease_vision": {
+      "status": "VERIFIED PARTIAL",
+      "images": 76,
+      "classes": 16,
+      "licence": "RESEARCH BENCHMARK ONLY"
+    },
+    "horticulture_database": {
+      "status": "VERIFIED PARTIAL",
+      "belts": 13,
+      "source": "NHB 2024-25"
+    },
+    "irrigation_census": {
+      "status": "VERIFIED PARTIAL",
+      "states": 14,
+      "representation": "85%+ Irrigated Area"
+    }
+  }
+}

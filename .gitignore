@@ -1,0 +1,77 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+frontend/dist/
+frontend/.vite/
+
+# Datasets & Large Data Archives
+data/raw/**/*.zip
+data/raw/**/*.tar.gz
+data/raw/**/*.hdf
+data/raw/**/*.nc
+data/quarantine/*
+!data/quarantine/.gitkeep
+data/raw/*/.gitkeep
+data/processed/*/.gitkeep
+
+backend/storage/uploads/
+backend/storage/reports/
+storage/models/*.joblib
+storage/datasets/*
+storage/uploads/*
+test-data/
+ai_engine/models_data/*.pth
+ai_engine/models_data/*.onnx
+!ai_engine/models_data/.gitkeep
+!ai_engine/models_data/*.joblib
+research/datasets/*.csv
+!research/datasets/.gitkeep
+
+# Testing & Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# IDE & OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

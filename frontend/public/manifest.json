@@ -1,0 +1,17 @@
+{
+  "name": "KishanMitra AI Agriculture Platform",
+  "short_name": "KishanMitra",
+  "description": "Smart Farming. Intelligent Decisions. Better Harvests.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAF7",
+  "theme_color": "#1B4D3E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ]
+}

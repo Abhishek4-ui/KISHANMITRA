@@ -1,0 +1,80 @@
+[
+  {
+    "station_source_id": "IMD-GRID-025-PB",
+    "institution_provider": "India Meteorological Department (IMD) Pune National Climate Centre",
+    "source_type": "0.25\u00b0 x 0.25\u00b0 Daily Gridded Rainfall & Temperature Observational Assimilation",
+    "target_state": "Punjab",
+    "reference_station_hub": "PAU Ludhiana Agro-Met Observatory (30.9010\u00b0 N, 75.8573\u00b0 E)",
+    "observation_type": "Daily Tmax, Tmin, Tavg, Rainfall, Relative Humidity",
+    "historical_availability": "2000-2026 (Daily time-series)",
+    "latest_observation_date": "2026-11-25",
+    "integration_status": "INTEGRATED_IN_IMD_NASAPOWER_GRID",
+    "is_proprietary_aws_hardware": false,
+    "notes": "Public research & official meteorological assimilation grid, not KishanMitra hardware."
+  },
+  {
+    "station_source_id": "IMD-GRID-025-HR",
+    "institution_provider": "India Meteorological Department (IMD) Pune / CCS HAU Hisar",
+    "source_type": "0.25\u00b0 x 0.25\u00b0 Daily Gridded Observational Assimilation",
+    "target_state": "Haryana",
+    "reference_station_hub": "HAU Agro-meteorological Observatory Hisar / CSSRI Karnal (29.6857\u00b0 N, 76.9905\u00b0 E)",
+    "observation_type": "Daily Tmax, Tmin, Precipitation, Solar Radiation, ET0 FAO-56",
+    "historical_availability": "2000-2026 (Daily time-series)",
+    "latest_observation_date": "2026-11-25",
+    "integration_status": "INTEGRATED_IN_IMD_NASAPOWER_GRID",
+    "is_proprietary_aws_hardware": false,
+    "notes": "State agro-met network integrated into KishanMitra ET0 calculation."
+  },
+  {
+    "station_source_id": "IMD-GRID-025-UP",
+    "institution_provider": "India Meteorological Department (IMD) / NASA POWER Assimilation",
+    "source_type": "0.25\u00b0 x 0.25\u00b0 Daily Gridded Observational Grid",
+    "target_state": "Uttar Pradesh",
+    "reference_station_hub": "BHU Varanasi / CSAUAT Kanpur Agro-Met Station (25.3176\u00b0 N, 82.9739\u00b0 E)",
+    "observation_type": "Daily Tmax, Tmin, Rainfall, Surface Wind Speed",
+    "historical_availability": "2000-2026 (Daily time-series)",
+    "latest_observation_date": "2026-11-25",
+    "integration_status": "INTEGRATED_IN_IMD_NASAPOWER_GRID",
+    "is_proprietary_aws_hardware": false,
+    "notes": "Covers Western, Central, and Eastern UP agricultural corridors."
+  },
+  {
+    "station_source_id": "IMD-GRID-025-MH",
+    "institution_provider": "IMD Pune Climate Applications Group / MPKV Rahuri",
+    "source_type": "0.25\u00b0 x 0.25\u00b0 Daily Gridded Observational Grid",
+    "target_state": "Maharashtra",
+    "reference_station_hub": "IMD Pune Meteorological Complex / College of Agriculture Pune (18.5204\u00b0 N, 73.8567\u00b0 E)",
+    "observation_type": "Daily Tmax, Tmin, Rainfall, Humidity, FAO-56 ET0",
+    "historical_availability": "2000-2026 (Daily time-series)",
+    "latest_observation_date": "2026-11-25",
+    "integration_status": "INTEGRATED_IN_IMD_NASAPOWER_GRID",
+    "is_proprietary_aws_hardware": false,
+    "notes": "Ground-truth benchmark for drought and soil moisture risk monitoring."
+  },
+  {
+    "station_source_id": "IMD-GRID-025-MP",
+    "institution_provider": "IMD Bhopal Meteorological Centre / RVSKVV Gwalior",
+    "source_type": "0.25\u00b0 x 0.25\u00b0 Daily Gridded Observational Grid",
+    "target_state": "Madhya Pradesh",
+    "reference_station_hub": "College of Agriculture Indore Agro-Met Centre (22.7196\u00b0 N, 75.8577\u00b0 E)",
+    "observation_type": "Daily Tmax, Tmin, Rainfall, Soil Moisture Indices",
+    "historical_availability": "2000-2026 (Daily time-series)",
+    "latest_observation_date": "2026-11-25",
+    "integration_status": "INTEGRATED_IN_IMD_NASAPOWER_GRID",
+    "is_proprietary_aws_hardware": false,
+    "notes": "Soybean and wheat belt agro-climatology grid."
+  },
+  {
+    "station_source_id": "NASA-POWER-KARNAL-BENCHMARK",
+    "institution_provider": "NASA Langley Research Center POWER Project / Open-Meteo",
+    "source_type": "Satellite Reanalysis & CERES Surface Radiation + MERRA-2 Assimilation",
+    "target_state": "Haryana",
+    "reference_station_hub": "Karnal Experimental Pilot Site (29.69\u00b0 N, 76.98\u00b0 E)",
+    "observation_type": "Daily T2M, RH2M, Precipitation, Wind Speed, FAO-56 ET0",
+    "historical_availability": "Continuous 2026 Operational Time-Series",
+    "latest_observation_date": "2026-11-25",
+    "integration_status": "PHYSICALLY_STORED_IN_NASA_OPENMETEO_CSV",
+    "is_proprietary_aws_hardware": false,
+    "notes": "51-day continuous benchmark dataset powering smart irrigation testing."
+  }
+]

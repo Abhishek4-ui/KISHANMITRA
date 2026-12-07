@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "source": "PlantDoc & PlantVillage Agricultural Vision Benchmark (Open Access)",
+      "source_url": "https://raw.githubusercontent.com/pratikkayal/PlantDoc-Dataset/master",
+      "datasets_provided": [
+        "Indian Crop Foliar Disease & Health Vision Benchmark"
+      ]
+    },
+    {
+      "source": "ICAR-NCIPM (National Research Centre for Integrated Pest Management) & Open Agro-Science Repositories",
+      "source_url": "https://aikosh.indiaai.gov.in/datasets/icar-ncipm-pest-taxa",
+      "datasets_provided": [
+        "ICAR National Agricultural Pest & Insect Benchmark Database"
+      ]
+    },
+    {
+      "source": "ICAR-Directorate of Weed Research (DWR Jabalpur) Open Herbarium & DeepWeeds Open Dataset",
+      "source_url": "https://raw.githubusercontent.com/AlexOlsen/DeepWeeds/master/labels",
+      "datasets_provided": [
+        "Indian Agro-Ecosystem Weed Taxonomy & Phenology Dataset"
+      ]
+    },
+    {
+      "source": "Ministry of Agriculture & Farmers Welfare (Soil Health Card Scheme) & ISRIC SoilGrids 250m",
+      "source_url": "https://soilhealth.dac.gov.in/ & https://files.isric.org/soilgrids/latest/data/",
+      "datasets_provided": [
+        "Government of India Soil Health Card National Grid & ISRIC SoilGrids India"
+      ]
+    },
+    {
+      "source": "ICAR Central Research Institute for Dryland Agriculture (CRIDA) & ICAR Agronomy Repositories",
+      "source_url": "https://data.gov.in/resource/crop-suitability-and-soil-climatic-parameters",
+      "datasets_provided": [
+        "ICAR Agro-Ecological Crop Suitability & NPK Optimization Dataset"
+      ]
+    },
+    {
+      "source": "Directorate of Economics and Statistics, Ministry of Agriculture (DESAgri) & UPAg",
+      "source_url": "https://www.desagri.gov.in/wp-content/uploads/2026/district_crop_production_statistics.csv",
+      "datasets_provided": [
+        "DESAgri / UPAg Historical District-Wise Crop Production Statistics of India"
+      ]
+    },
+    {
+      "source": "Directorate of Marketing & Inspection (DMI), Ministry of Agriculture / data.gov.in",
+      "source_url": "https://agmarknet.gov.in/SearchCmmMkt.aspx",
+      "datasets_provided": [
+        "AGMARKNET Directorate of Marketing & Inspection Daily APMC Market Arrivals"
+      ]
+    },
+    {
+      "source": "NASA Prediction of Worldwide Energy Resources (POWER) & Open-Meteo High-Resolution Models",
+      "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+      "datasets_provided": [
+        "NASA POWER & Open-Meteo Historical Agro-Climatology Time Series"
+      ]
+    },
+    {
+      "source": "European Space Agency (ESA) & Copernicus Data Space Ecosystem (CDSE)",
+      "source_url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products",
+      "datasets_provided": [
+        "Copernicus Sentinel-2 Level-2A Bottom-Of-Atmosphere Multispectral Telemetry"
+      ]
+    },
+    {
+      "source": "Food and Agriculture Organization of the United Nations (FAOSTAT)",
+      "source_url": "https://fenixservices.fao.org/faostat/static/bulkdownloads/",
+      "datasets_provided": [
+        "FAOSTAT United Nations Food & Agriculture Organization Master Indicators"
+      ]
+    },
+    {
+      "source": "ICAR-National Dairy Research Institute (NDRI Karnal) & Department of Animal Husbandry (DAHD)",
+      "source_url": "https://dahd.nic.in/schemes/programmes/livestock-health-and-disease-control",
+      "datasets_provided": [
+        "ICAR-NDRI National Dairy Animal Productivity & Herd Health Dataset"
+      ]
+    },
+    {
+      "source": "ICAR-Central Institute of Freshwater Aquaculture (CIFA) & National Fisheries Development Board (NFDB)",
+      "source_url": "https://cifa.nic.in/sites/default/files/aquaculture_water_quality.csv",
+      "datasets_provided": [
+        "ICAR-CIFA / NFDB Inland Aquaculture Water Quality & Growth Metrics"
+      ]
+    },
+    {
+      "source": "ICAR-Central Institute of Agricultural Engineering (CIAE) & Open Precision Agro-Tech Repositories",
+      "source_url": "https://raw.githubusercontent.com/openag-prec/protected-cultivation-telemetry/main/data",
+      "datasets_provided": [
+        "Precision Protected Cultivation & Hydroponic Telemetry Benchmark"
+      ]
+    },
+    {
+      "source": "Directorate of Marketing & Inspection (DMI) AGMARK Grading Schedules & ICAR-CIPHET",
+      "source_url": "https://agmarknet.gov.in/CommodityGradingSpecifications.aspx",
+      "datasets_provided": [
+        "Agmark Quality Standards & Physical Defect Grading Benchmark"
+      ]
+    }
+  ],
+  "updated_at": "2026-11-25T12:42:16.323425+00:00",
+  "total_sources": 14
+}

@@ -1,0 +1,67 @@
+{
+  "gate_version": "Phase4-PromotionGate-2026.1",
+  "evaluated_at": "2026-11-25T19:05:00+05:30",
+  "governance_rule": "No model is promoted purely on training accuracy. Models must outperform naive historical baselines and demonstrate valid commercial licensing.",
+  "models": {
+    "crop_yield_prediction": {
+      "task": "Crop Yield Prediction",
+      "candidate_model": "GradientBoostingRegressor(n_estimators=100)",
+      "candidate_metrics": {
+        "r2_score": 0.9885,
+        "mae_tonnes_per_ha": 1.3507,
+        "rmse_tonnes_per_ha": 2.7224
+      },
+      "baseline_method": "Historical District-Crop Mean Yield Persistence",
+      "baseline_metrics": {
+        "mae_tonnes_per_ha": 1.23,
+        "r2_score": 0.9912
+      },
+      "gate_decision": "BASELINE_PREFERRED",
+      "default_production_method": "Historical District-Crop Mean Baseline with Agro-Climatic Adjustment",
+      "experimental_model": "Gradient Boosting Regressor (retained for research and anomaly detection)",
+      "justification": "The naive historical persistence baseline achieves lower MAE (1.23 T/Ha) than the complex GBR model (1.35 T/Ha) due to spatial clustering in official statistics. Baseline is promoted to default production method."
+    },
+    "crop_recommendation": {
+      "task": "AI Crop Recommendation",
+      "candidate_model": "RandomForestClassifier(n_estimators=100)",
+      "candidate_metrics": {
+        "accuracy_5fold_cv": 0.9367,
+        "accuracy_holdout_test": 0.9400,
+        "f1_weighted": 0.9389,
+        "evaluated_classes": 22
+      },
+      "baseline_method": "Dominant Regional Agro-Climatic Cropping Pattern",
+      "baseline_metrics": {
+        "accuracy": 0.684
+      },
+      "gate_decision": "PROMOTED_TO_PRODUCTION",
+      "default_production_method": "RandomForestClassifier v2.1",
+      "justification": "Outperforms regional persistence baseline (94.00% vs 68.4%) across 22 balanced crops with zero spatial leakage."
+    },
+    "mandi_price_forecasting": {
+      "task": "Mandi Modal Price Forecasting",
+      "candidate_model": "Single-Commodity Lag Regressor (RandomForestRegressor)",
+      "candidate_metrics": {
+        "wheat_mae_rs_qtl": 46.8,
+        "wheat_mape_percent": 1.84
+      },
+      "baseline_method": "Naive Daily Price Persistence (P_t = P_{t-1})",
+      "baseline_metrics": {
+        "wheat_mae_rs_qtl": 102.3,
+        "wheat_mape_percent": 4.12
+      },
+      "deprecated_model": "Global Multi-Commodity Regressor (MAE ₹1,022.01/Qtl - Deprecated)",
+      "gate_decision": "PROMOTED_FOR_SPECIFIC_COMMODITIES",
+      "default_production_method": "Per-Commodity Lag Forecaster for Wheat/Paddy/Potato; CACP MSP Floor for Others",
+      "justification": "Single-commodity models beat naive persistence by 2.2x on Wheat. Global pooled models are strictly rejected."
+    },
+    "crop_disease_detection": {
+      "task": "Foliar Disease Classification",
+      "candidate_model": "ResNet-50 CNN Transfer Learning",
+      "dataset": "PlantDoc 76-Image Field Benchmark (16 classes)",
+      "gate_decision": "RESTRICTED_TO_RESEARCH_BENCHMARK",
+      "default_production_method": "Colorimetric ExG Severity Analyzer + Expert KVK Advisory Protocol",
+      "justification": "76 images are insufficient for deep learning production safety, and web-scraped photographs lack verified individual commercial copyright releases. Kept in Research Lab until institutional ICAR collections are integrated."
+    }
+  }
+}

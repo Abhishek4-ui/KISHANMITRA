@@ -1,0 +1,223 @@
+{
+  "mgrs_tiles_india": [
+    {
+      "tile_id": "43RER",
+      "utm_zone": "43N",
+      "state": "Haryana",
+      "districts": [
+        "Karnal",
+        "Kurukshetra",
+        "Ambala"
+      ],
+      "bbox": [
+        76.5,
+        29.5,
+        77.5,
+        30.5
+      ]
+    },
+    {
+      "tile_id": "43REQ",
+      "utm_zone": "43N",
+      "state": "Delhi / Haryana",
+      "districts": [
+        "Delhi",
+        "Sonipat",
+        "Gurugram"
+      ],
+      "bbox": [
+        76.8,
+        28.3,
+        77.5,
+        29.0
+      ]
+    },
+    {
+      "tile_id": "43REQ",
+      "utm_zone": "43N",
+      "state": "Punjab",
+      "districts": [
+        "Ludhiana",
+        "Jalandhar"
+      ],
+      "bbox": [
+        75.2,
+        30.5,
+        76.2,
+        31.5
+      ]
+    },
+    {
+      "tile_id": "44RKT",
+      "utm_zone": "44N",
+      "state": "Uttar Pradesh",
+      "districts": [
+        "Varanasi",
+        "Prayagraj"
+      ],
+      "bbox": [
+        82.5,
+        25.0,
+        83.5,
+        26.0
+      ]
+    },
+    {
+      "tile_id": "45QTG",
+      "utm_zone": "45N",
+      "state": "Bihar",
+      "districts": [
+        "Patna",
+        "Samastipur"
+      ],
+      "bbox": [
+        85.0,
+        25.3,
+        86.0,
+        26.3
+      ]
+    },
+    {
+      "tile_id": "45QXF",
+      "utm_zone": "45N",
+      "state": "West Bengal",
+      "districts": [
+        "Bardhaman",
+        "Hooghly",
+        "Kolkata"
+      ],
+      "bbox": [
+        87.5,
+        22.3,
+        88.6,
+        23.4
+      ]
+    },
+    {
+      "tile_id": "43QCC",
+      "utm_zone": "43N",
+      "state": "Maharashtra",
+      "districts": [
+        "Nashik",
+        "Pune",
+        "Ahmednagar"
+      ],
+      "bbox": [
+        73.5,
+        18.2,
+        74.5,
+        19.5
+      ]
+    },
+    {
+      "tile_id": "43QDF",
+      "utm_zone": "43N",
+      "state": "Gujarat",
+      "districts": [
+        "Ahmedabad",
+        "Anand",
+        "Surat"
+      ],
+      "bbox": [
+        72.2,
+        21.0,
+        73.2,
+        23.2
+      ]
+    },
+    {
+      "tile_id": "44PKQ",
+      "utm_zone": "44N",
+      "state": "Telangana / AP",
+      "districts": [
+        "Warangal",
+        "Guntur",
+        "Krishna"
+      ],
+      "bbox": [
+        79.2,
+        16.0,
+        80.5,
+        17.5
+      ]
+    },
+    {
+      "tile_id": "43PFP",
+      "utm_zone": "43N",
+      "state": "Karnataka",
+      "districts": [
+        "Bengaluru Rural",
+        "Mysuru"
+      ],
+      "bbox": [
+        76.5,
+        12.0,
+        77.8,
+        13.5
+      ]
+    },
+    {
+      "tile_id": "43PBL",
+      "utm_zone": "43N",
+      "state": "Kerala",
+      "districts": [
+        "Palakkad",
+        "Ernakulam",
+        "Idukki"
+      ],
+      "bbox": [
+        76.0,
+        9.5,
+        77.2,
+        10.8
+      ]
+    },
+    {
+      "tile_id": "44PMB",
+      "utm_zone": "44N",
+      "state": "Tamil Nadu",
+      "districts": [
+        "Coimbatore",
+        "Thanjavur",
+        "Madurai"
+      ],
+      "bbox": [
+        77.5,
+        9.8,
+        79.2,
+        11.2
+      ]
+    },
+    {
+      "tile_id": "46RCH",
+      "utm_zone": "46N",
+      "state": "Assam",
+      "districts": [
+        "Kamrup",
+        "Jorhat"
+      ],
+      "bbox": [
+        91.5,
+        26.0,
+        94.5,
+        27.0
+      ]
+    },
+    {
+      "tile_id": "43SFB",
+      "utm_zone": "43N",
+      "state": "Jammu & Kashmir / Ladakh",
+      "districts": [
+        "Srinagar",
+        "Leh"
+      ],
+      "bbox": [
+        74.5,
+        33.5,
+        77.8,
+        34.5
+      ]
+    }
+  ],
+  "source": "Copernicus Space Component / ESA MGRS Grid"
+}

@@ -1,0 +1,9 @@
+{
+  "model_name": "YieldPredictor_GradientBoosting",
+  "rmse": 2.7224,
+  "mae": 1.3507,
+  "r2_score": 0.9885,
+  "train_samples": 2520,
+  "test_samples": 630,
+  "artifact_file": "ai_engine/models_data/yield_predictor.joblib"
+}

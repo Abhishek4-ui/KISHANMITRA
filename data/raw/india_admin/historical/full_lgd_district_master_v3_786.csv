@@ -1,0 +1,787 @@
+state_lgd_code,state_name,district_lgd_code,district_name,administrative_status,parent_state_code,is_priority_agricultural_district,has_apy_crop_production_data,has_agmarknet_mandi_data,has_soil_health_data,has_weather_grid_data,source_url,verified_at
+1,Jammu and Kashmir,1001,Anantnag,ACTIVE,1,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1002,Bandipora,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1003,Baramulla,ACTIVE,1,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1004,Budgam,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1005,Doda,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1006,Ganderbal,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1007,Jammu,ACTIVE,1,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1008,Kathua,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1009,Kishtwar,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1010,Kulgam,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1011,Kupwara,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1012,Poonch,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1013,Pulwama,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1014,Rajouri,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1015,Ramban,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1016,Reasi,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1017,Samba,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1018,Shopian,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1019,Srinagar,ACTIVE,1,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+1,Jammu and Kashmir,1020,Udhampur,ACTIVE,1,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1021,Bilaspur,ACTIVE,2,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1022,Chamba,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1023,Hamirpur,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1024,Kangra,ACTIVE,2,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1025,Kinnaur,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1026,Kullu,ACTIVE,2,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1027,Lahaul and Spiti,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1028,Mandi,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1029,Shimla,ACTIVE,2,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1030,Sirmaur,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1031,Solan,ACTIVE,2,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+2,Himachal Pradesh,1032,Una,ACTIVE,2,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1033,Amritsar,ACTIVE,3,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1034,Barnala,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1035,Bathinda,ACTIVE,3,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1036,Faridkot,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1037,Fatehgarh Sahib,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1038,Fazilka,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1039,Ferozepur,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1040,Gurdaspur,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1041,Hoshiarpur,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1042,Jalandhar,ACTIVE,3,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1043,Kapurthala,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1044,Ludhiana,ACTIVE,3,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1045,Malerkotla,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1046,Mansa,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1047,Moga,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1048,Muktsar,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1049,Pathankot,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1050,Patiala,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1051,Rupnagar,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1052,Sahibzada Ajit Singh Nagar,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1053,Sangrur,ACTIVE,3,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1054,Shahid Bhagat Singh Nagar,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+3,Punjab,1055,Tarn Taran,ACTIVE,3,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+4,Chandigarh,1056,Chandigarh,ACTIVE,4,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1057,Almora,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1058,Bageshwar,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1059,Chamoli,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1060,Champawat,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1061,Dehradun,ACTIVE,5,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1062,Haridwar,ACTIVE,5,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1063,Nainital,ACTIVE,5,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1064,Pauri Garhwal,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1065,Pithoragarh,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1066,Rudraprayag,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1067,Tehri Garhwal,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1068,Udham Singh Nagar,ACTIVE,5,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+5,Uttarakhand,1069,Uttarkashi,ACTIVE,5,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1070,Ambala,ACTIVE,6,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1071,Bhiwani,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1072,Charkhi Dadri,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1073,Faridabad,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1074,Fatehabad,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1075,Gurugram,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1076,Hisar,ACTIVE,6,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1077,Jhajjar,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1078,Jind,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1079,Kaithal,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1080,Karnal,ACTIVE,6,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1081,Kurukshetra,ACTIVE,6,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1082,Mahendragarh,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1083,Nuh,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1084,Palwal,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1085,Panchkula,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1086,Panipat,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1087,Rewari,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1088,Rohtak,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1089,Sirsa,ACTIVE,6,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1090,Sonipat,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+6,Haryana,1091,Yamunanagar,ACTIVE,6,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1092,Central Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1093,East Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1094,New Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1095,North Delhi,ACTIVE,7,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1096,North East Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1097,North West Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1098,Shahdara,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1099,South Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1100,South East Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1101,South West Delhi,ACTIVE,7,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+7,Delhi,1102,West Delhi,ACTIVE,7,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1103,Ajmer,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1104,Alwar,ACTIVE,8,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1105,Anupgarh,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1106,Balotra,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1107,Banswara,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1108,Baran,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1109,Barmer,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1110,Beawar,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1111,Bharatpur,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1112,Bhilwara,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1113,Bikaner,ACTIVE,8,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1114,Bundi,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1115,Chittorgarh,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1116,Churu,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1117,Dausa,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1118,Deeg,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1119,Dholpur,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1120,Didwana-Kuchaman,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1121,Dudu,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1122,Dungarpur,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1123,Ganganagar,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1124,Gangapur City,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1125,Hanumangarh,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1126,Jaipur,ACTIVE,8,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1127,Jaipur Rural,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1128,Jaisalmer,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1129,Jalore,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1130,Jhalawar,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1131,Jhunjhunu,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1132,Jodhpur,ACTIVE,8,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1133,Jodhpur Rural,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1134,Karauli,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1135,Kekri,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1136,Khairthal-Tijara,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1137,Kota,ACTIVE,8,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1138,Kotputli-Behror,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1139,Nagaur,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1140,Neem Ka Thana,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1141,Pali,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1142,Phalodi,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1143,Pratapgarh,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1144,Rajsamand,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1145,Salumbar,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1146,Sanchore,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1147,Sawai Madhopur,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1148,Shahpura,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1149,Sikar,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1150,Sirohi,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1151,Tonk,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+8,Rajasthan,1152,Udaipur,ACTIVE,8,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1153,Agra,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1154,Aligarh,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1155,Ambedkar Nagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1156,Amethi,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1157,Amroha,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1158,Auraiya,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1159,Ayodhya,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1160,Azamgarh,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1161,Baghpat,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1162,Bahraich,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1163,Ballia,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1164,Balrampur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1165,Banda,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1166,Barabanki,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1167,Bareilly,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1168,Basti,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1169,Bhadohi,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1170,Bijnor,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1171,Budaun,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1172,Bulandshahr,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1173,Chandauli,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1174,Chitrakoot,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1175,Deoria,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1176,Etah,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1177,Etawah,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1178,Farrukhabad,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1179,Fatehpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1180,Firozabad,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1181,Gautam Buddha Nagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1182,Ghaziabad,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1183,Ghazipur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1184,Gonda,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1185,Gorakhpur,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1186,Hamirpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1187,Hapur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1188,Hardoi,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1189,Hathras,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1190,Jalaun,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1191,Jaunpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1192,Jhansi,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1193,Kannauj,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1194,Kanpur Dehat,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1195,Kanpur Nagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1196,Kasganj,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1197,Kaushambi,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1198,Kheri,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1199,Kushinagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1200,Lalitpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1201,Lucknow,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1202,Maharajganj,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1203,Mahoba,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1204,Mainpuri,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1205,Mathura,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1206,Mau,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1207,Meerut,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1208,Mirzapur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1209,Moradabad,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1210,Muzaffarnagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1211,Pilibhit,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1212,Pratapgarh,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1213,Prayagraj,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1214,Raebareli,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1215,Rampur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1216,Saharanpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1217,Sambhal,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1218,Sant Kabir Nagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1219,Shahjahanpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1220,Shamli,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1221,Shravasti,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1222,Siddharthnagar,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1223,Sitapur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1224,Sonbhadra,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1225,Sultanpur,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1226,Unnao,ACTIVE,9,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+9,Uttar Pradesh,1227,Varanasi,ACTIVE,9,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1228,Araria,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1229,Arwal,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1230,Aurangabad,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1231,Banka,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1232,Begusarai,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1233,Bhagalpur,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1234,Bhojpur,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1235,Buxar,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1236,Darbhanga,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1237,East Champaran,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1238,Gaya,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1239,Gopalganj,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1240,Jamui,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1241,Jehanabad,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1242,Kaimur,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1243,Katihar,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1244,Khagaria,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1245,Kishanganj,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1246,Lakhisarai,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1247,Madhepura,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1248,Madhubani,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1249,Munger,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1250,Muzaffarpur,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1251,Nalanda,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1252,Nawada,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1253,Patna,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1254,Purnia,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1255,Rohtas,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1256,Saharsa,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1257,Samastipur,ACTIVE,10,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1258,Saran,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1259,Sheikhpura,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1260,Sheohar,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1261,Sitamarhi,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1262,Siwan,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1263,Supaul,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1264,Vaishali,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+10,Bihar,1265,West Champaran,ACTIVE,10,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+11,Sikkim,1266,Gangtok,ACTIVE,11,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+11,Sikkim,1267,Gyalshing,ACTIVE,11,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+11,Sikkim,1268,Mangan,ACTIVE,11,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+11,Sikkim,1269,Namchi,ACTIVE,11,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+11,Sikkim,1270,Pakyong,ACTIVE,11,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+11,Sikkim,1271,Soreng,ACTIVE,11,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1272,Anjaw,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1273,Changlang,ACTIVE,12,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1274,Dibang Valley,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1275,East Kameng,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1276,East Siang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1277,Kamle,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1278,Kra Daadi,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1279,Kurung Kumey,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1280,Lepa Rada,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1281,Lohit,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1282,Longding,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1283,Lower Dibang Valley,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1284,Lower Siang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1285,Lower Subansiri,ACTIVE,12,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1286,Namsai,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1287,Pakke Kessang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1288,Papum Pare,ACTIVE,12,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1289,Shi Yomi,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1290,Siang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1291,Tawang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1292,Tirap,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1293,Upper Siang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1294,Upper Subansiri,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1295,West Kameng,ACTIVE,12,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1296,West Siang,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+12,Arunachal Pradesh,1297,Itanagar Capital Complex,ACTIVE,12,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1298,Chumoukedima,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1299,Dimapur,ACTIVE,13,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1300,Kiphire,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1301,Kohima,ACTIVE,13,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1302,Longleng,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1303,Mokokchung,ACTIVE,13,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1304,Mon,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1305,Niuland,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1306,Noklak,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1307,Peren,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1308,Phek,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1309,Shamator,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1310,Tseminyu,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1311,Tuensang,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1312,Wokha,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+13,Nagaland,1313,Zunheboto,ACTIVE,13,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1314,Bishnupur,ACTIVE,14,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1315,Chandel,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1316,Churachandpur,ACTIVE,14,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1317,Imphal East,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1318,Imphal West,ACTIVE,14,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1319,Jiribam,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1320,Kakching,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1321,Kamjong,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1322,Kangpokpi,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1323,Noney,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1324,Pherzawl,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1325,Senapati,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1326,Tamenglong,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1327,Tengnoupal,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1328,Thoubal,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+14,Manipur,1329,Ukhrul,ACTIVE,14,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1330,Aizawl,ACTIVE,15,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1331,Champhai,ACTIVE,15,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1332,Hnahthial,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1333,Khawzawl,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1334,Kolasib,ACTIVE,15,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1335,Lawngtlai,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1336,Lunglei,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1337,Mamit,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1338,Saiha,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1339,Saitual,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+15,Mizoram,1340,Serchhip,ACTIVE,15,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1341,Dhalai,ACTIVE,16,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1342,Gomati,ACTIVE,16,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1343,Khowai,ACTIVE,16,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1344,North Tripura,ACTIVE,16,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1345,Sepahijala,ACTIVE,16,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1346,South Tripura,ACTIVE,16,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1347,Unakoti,ACTIVE,16,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+16,Tripura,1348,West Tripura,ACTIVE,16,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1349,East Garo Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1350,East Jaintia Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1351,East Khasi Hills,ACTIVE,17,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1352,Eastern West Khasi Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1353,North Garo Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1354,Ri Bhoi,ACTIVE,17,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1355,South Garo Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1356,South West Garo Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1357,South West Khasi Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1358,West Garo Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1359,West Jaintia Hills,ACTIVE,17,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+17,Meghalaya,1360,West Khasi Hills,ACTIVE,17,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1361,Baksa,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1362,Barpeta,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1363,Bajali,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1364,Biswanath,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1365,Bongaigaon,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1366,Cachar,ACTIVE,18,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1367,Charaideo,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1368,Chirang,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1369,Darrang,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1370,Dhemaji,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1371,Dhubri,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1372,Dibrugarh,ACTIVE,18,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1373,Dima Hasao,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1374,Goalpara,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1375,Golaghat,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1376,Hailakandi,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1377,Hojai,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1378,Jorhat,ACTIVE,18,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1379,Kamrup,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1380,Kamrup Metropolitan,ACTIVE,18,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1381,Karbi Anglong,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1382,Karimganj,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1383,Kokrajhar,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1384,Lakhimpur,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1385,Majuli,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1386,Morigaon,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1387,Nagaon,ACTIVE,18,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1388,Nalbari,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1389,Sivasagar,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1390,Sonitpur,ACTIVE,18,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1391,South Salmara-Mankachar,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1392,Tamulpur,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1393,Tinsukia,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1394,Udalguri,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+18,Assam,1395,West Karbi Anglong,ACTIVE,18,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1396,Alipurduar,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1397,Bankura,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1398,Birbhum,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1399,Cooch Behar,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1400,Dakshin Dinajpur,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1401,Darjeeling,ACTIVE,19,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1402,Hooghly,ACTIVE,19,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1403,Howrah,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1404,Jalpaiguri,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1405,Jhargram,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1406,Kalimpong,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1407,Kolkata,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1408,Malda,ACTIVE,19,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1409,Murshidabad,ACTIVE,19,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1410,Nadia,ACTIVE,19,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1411,North 24 Parganas,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1412,Paschim Bardhaman,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1413,Paschim Medinipur,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1414,Purba Bardhaman,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1415,Purba Medinipur,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1416,Purulia,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1417,South 24 Parganas,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+19,West Bengal,1418,Uttar Dinajpur,ACTIVE,19,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1419,Bokaro,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1420,Chatra,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1421,Deoghar,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1422,Dhanbad,ACTIVE,20,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1423,Dumka,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1424,East Singhbhum,ACTIVE,20,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1425,Garhwa,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1426,Giridih,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1427,Godda,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1428,Gumla,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1429,Hazaribagh,ACTIVE,20,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1430,Jamtara,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1431,Khunti,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1432,Koderma,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1433,Latehar,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1434,Lohardaga,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1435,Pakur,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1436,Palamu,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1437,Ramgarh,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1438,Ranchi,ACTIVE,20,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1439,Sahebganj,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1440,Seraikela Kharsawan,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1441,Simdega,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+20,Jharkhand,1442,West Singhbhum,ACTIVE,20,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1443,Angul,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1444,Balangir,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1445,Balasore,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1446,Bargarh,ACTIVE,21,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1447,Bhadrak,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1448,Boudh,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1449,Cuttack,ACTIVE,21,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1450,Deogarh,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1451,Dhenkanal,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1452,Gajapati,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1453,Ganjam,ACTIVE,21,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1454,Jagatsinghpur,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1455,Jajpur,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1456,Jharsuguda,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1457,Kalahandi,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1458,Kandhamal,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1459,Kendrapara,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1460,Kendujhar,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1461,Khordha,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1462,Koraput,ACTIVE,21,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1463,Malkangiri,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1464,Mayurbhanj,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1465,Nabarangpur,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1466,Nayagarh,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1467,Nuapada,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1468,Puri,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1469,Rayagada,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1470,Sambalpur,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1471,Subarnapur,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+21,Odisha,1472,Sundargarh,ACTIVE,21,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1473,Balod,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1474,Baloda Bazar,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1475,Balrampur,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1476,Bastar,ACTIVE,22,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1477,Bemetara,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1478,Bijapur,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1479,Bilaspur,ACTIVE,22,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1480,Dantewada,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1481,Dhamtari,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1482,Durg,ACTIVE,22,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1483,Gariaband,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1484,Gaurela-Pendra-Marwahi,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1485,Janjgir-Champa,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1486,Jashpur,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1487,Kabirdham,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1488,Kanker,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1489,Khairagarh-Chhuikhadan-Gandai,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1490,Kondagaon,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1491,Korba,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1492,Koriya,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1493,Mahasamund,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1494,Manendragarh-Chirmiri-Bharatpur,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1495,Mohla-Manpur-Ambagarh Chowki,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1496,Mungeli,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1497,Narayanpur,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1498,Raigarh,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1499,Raipur,ACTIVE,22,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1500,Rajnandgaon,ACTIVE,22,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1501,Sakti,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1502,Sarangarh-Bilaigarh,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1503,Sukma,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1504,Surajpur,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+22,Chhattisgarh,1505,Surguja,ACTIVE,22,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1506,Agar Malwa,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1507,Alirajpur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1508,Anuppur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1509,Ashoknagar,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1510,Balaghat,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1511,Barwani,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1512,Betul,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1513,Bhind,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1514,Bhopal,ACTIVE,23,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1515,Burhanpur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1516,Chhatarpur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1517,Chhindwara,ACTIVE,23,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1518,Damoh,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1519,Datia,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1520,Dewas,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1521,Dhar,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1522,Dindori,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1523,Guna,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1524,Gwalior,ACTIVE,23,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1525,Harda,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1526,Hoshangabad (Narmadapuram),ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1527,Indore,ACTIVE,23,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1528,Jabalpur,ACTIVE,23,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1529,Jhabua,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1530,Katni,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1531,Khandwa,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1532,Khargone,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1533,Maihar,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1534,Mandla,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1535,Mandsaur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1536,Mauganj,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1537,Morena,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1538,Narsinghpur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1539,Neemuch,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1540,Niwari,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1541,Panna,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1542,Pandhurna,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1543,Raisen,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1544,Rajgarh,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1545,Ratlam,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1546,Rewa,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1547,Sagar,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1548,Satna,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1549,Sehore,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1550,Seoni,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1551,Shahdol,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1552,Shajapur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1553,Sheopur,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1554,Shivpuri,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1555,Sidhi,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1556,Singrauli,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1557,Tikamgarh,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1558,Ujjain,ACTIVE,23,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1559,Umaria,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+23,Madhya Pradesh,1560,Vidisha,ACTIVE,23,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1561,Ahmedabad,ACTIVE,24,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1562,Amreli,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1563,Anand,ACTIVE,24,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1564,Aravalli,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1565,Banaskantha,ACTIVE,24,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1566,Bharuch,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1567,Bhavnagar,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1568,Botad,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1569,Chhota Udaipur,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1570,Dahod,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1571,Dang,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1572,Devbhumi Dwarka,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1573,Gandhinagar,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1574,Gir Somnath,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1575,Jamnagar,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1576,Junagadh,ACTIVE,24,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1577,Kheda,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1578,Kutch,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1579,Mahisagar,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1580,Mehsana,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1581,Morbi,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1582,Narmada,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1583,Navsari,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1584,Panchmahal,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1585,Patan,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1586,Porbandar,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1587,Rajkot,ACTIVE,24,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1588,Sabarkantha,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1589,Surat,ACTIVE,24,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1590,Surendranagar,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1591,Tapi,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1592,Vadodara,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+24,Gujarat,1593,Valsad,ACTIVE,24,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+26,Dadra and Nagar Haveli and Daman and Diu,1594,Dadra and Nagar Haveli,ACTIVE,26,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+26,Dadra and Nagar Haveli and Daman and Diu,1595,Daman,ACTIVE,26,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+26,Dadra and Nagar Haveli and Daman and Diu,1596,Diu,ACTIVE,26,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1597,Ahmednagar,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1598,Akola,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1599,Amravati,ACTIVE,27,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1600,Chhatrapati Sambhajinagar (Aurangabad),ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1601,Beed,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1602,Bhandara,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1603,Buldhana,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1604,Chandrapur,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1605,Dhule,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1606,Gadchiroli,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1607,Gondia,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1608,Hingoli,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1609,Jalgaon,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1610,Jalna,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1611,Kolhapur,ACTIVE,27,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1612,Latur,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1613,Mumbai City,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1614,Mumbai Suburban,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1615,Nagpur,ACTIVE,27,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1616,Nanded,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1617,Nandurbar,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1618,Nashik,ACTIVE,27,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1619,Dharashiv (Osmanabad),ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1620,Palghar,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1621,Parbhani,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1622,Pune,ACTIVE,27,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1623,Raigad,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1624,Ratnagiri,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1625,Sangli,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1626,Satara,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1627,Sindhudurg,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1628,Solapur,ACTIVE,27,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1629,Thane,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1630,Wardha,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1631,Washim,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+27,Maharashtra,1632,Yavatmal,ACTIVE,27,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1633,Alluri Sitharama Raju,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1634,Anakapalli,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1635,Ananthapuramu,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1636,Annamayya,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1637,Bapatla,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1638,Chittoor,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1639,Dr. B.R. Ambedkar Konaseema,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1640,East Godavari,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1641,Eluru,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1642,Guntur,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1643,Kakinada,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1644,Krishna,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1645,Kurnool,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1646,Nandyal,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1647,NTR,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1648,Palnadu,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1649,Parvathipuram Manyam,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1650,Prakasam,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1651,Sri Potti Sriramulu Nellore,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1652,Sri Sathya Sai,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1653,Srikakulam,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1654,Tirupati,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1655,Visakhapatnam,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1656,Vizianagaram,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1657,West Godavari,ACTIVE,28,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+28,Andhra Pradesh,1658,YSR Kadapa,ACTIVE,28,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1659,Bagalkote,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1660,Ballari,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1661,Belagavi,ACTIVE,29,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1662,Bengaluru Rural,ACTIVE,29,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1663,Bengaluru Urban,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1664,Bidar,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1665,Chamarajanagara,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1666,Chikkaballapura,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1667,Chikkamagaluru,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1668,Chitradurga,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1669,Dakshina Kannada,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1670,Davanagere,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1671,Dharwad,ACTIVE,29,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1672,Gadag,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1673,Hassan,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1674,Haveri,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1675,Kalaburagi,ACTIVE,29,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1676,Kodagu,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1677,Kolar,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1678,Koppal,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1679,Mandya,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1680,Mysuru,ACTIVE,29,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1681,Raichur,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1682,Ramanagara,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1683,Shivamogga,ACTIVE,29,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1684,Tumakuru,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1685,Udupi,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1686,Uttara Kannada,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1687,Vijayanagara,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1688,Vijayapura,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+29,Karnataka,1689,Yadgir,ACTIVE,29,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+30,Goa,1690,North Goa,ACTIVE,30,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+30,Goa,1691,South Goa,ACTIVE,30,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+31,Lakshadweep,1692,Lakshadweep,ACTIVE,31,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1693,Alappuzha,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1694,Ernakulam,ACTIVE,32,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1695,Idukki,ACTIVE,32,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1696,Kannur,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1697,Kasaragod,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1698,Kollam,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1699,Kottayam,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1700,Kozhikode,ACTIVE,32,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1701,Malappuram,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1702,Palakkad,ACTIVE,32,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1703,Pathanamthitta,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1704,Thiruvananthapuram,ACTIVE,32,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1705,Thrissur,ACTIVE,32,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+32,Kerala,1706,Wayanad,ACTIVE,32,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1707,Ariyalur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1708,Chengalpattu,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1709,Chennai,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1710,Coimbatore,ACTIVE,33,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1711,Cuddalore,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1712,Dharmapuri,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1713,Dindigul,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1714,Erode,ACTIVE,33,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1715,Kallakurichi,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1716,Kanchipuram,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1717,Kanyakumari,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1718,Karur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1719,Krishnagiri,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1720,Madurai,ACTIVE,33,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1721,Mayiladuthurai,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1722,Nagapattinam,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1723,Namakkal,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1724,Nilgiris,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1725,Perambalur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1726,Pudukkottai,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1727,Ramanathapuram,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1728,Ranipet,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1729,Salem,ACTIVE,33,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1730,Sivaganga,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1731,Tenkasi,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1732,Thanjavur,ACTIVE,33,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1733,Theni,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1734,Thoothukudi,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1735,Tiruchirappalli,ACTIVE,33,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1736,Tirunelveli,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1737,Tirupathur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1738,Tiruppur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1739,Tiruvallur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1740,Tiruvannamalai,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1741,Tiruvarur,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1742,Vellore,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1743,Viluppuram,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+33,Tamil Nadu,1744,Virudhunagar,ACTIVE,33,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+34,Puducherry,1745,Karaikal,ACTIVE,34,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+34,Puducherry,1746,Mahe,ACTIVE,34,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+34,Puducherry,1747,Puducherry,ACTIVE,34,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+34,Puducherry,1748,Yanam,ACTIVE,34,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+35,Andaman and Nicobar Islands,1749,Nicobar,ACTIVE,35,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+35,Andaman and Nicobar Islands,1750,North and Middle Andaman,ACTIVE,35,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+35,Andaman and Nicobar Islands,1751,South Andaman,ACTIVE,35,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1752,Adilabad,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1753,Bhadradri Kothagudem,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1754,Hanamkonda,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1755,Hyderabad,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1756,Jagtial,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1757,Jangaon,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1758,Jayashankar Bhupalpally,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1759,Jogulamba Gadwal,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1760,Kamareddy,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1761,Karimnagar,ACTIVE,36,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1762,Khammam,ACTIVE,36,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1763,Kumuram Bheem Asifabad,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1764,Mahabubabad,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1765,Mahabubnagar,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1766,Mancherial,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1767,Medak,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1768,Medchal-Malkajgiri,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1769,Mulugu,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1770,Nagarkurnool,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1771,Nalgonda,ACTIVE,36,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1772,Narayanpet,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1773,Nirmal,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1774,Nizamabad,ACTIVE,36,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1775,Peddapalli,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1776,Rajanna Sircilla,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1777,Ranga Reddy,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1778,Sangareddy,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1779,Siddipet,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1780,Suryapet,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1781,Vikarabad,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1782,Wanaparthy,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1783,Warangal,ACTIVE,36,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+36,Telangana,1784,Yadadri Bhuvanagiri,ACTIVE,36,False,False,False,False,False,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+37,Ladakh,1785,Kargil,ACTIVE,37,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30
+37,Ladakh,1786,Leh,ACTIVE,37,True,True,True,True,True,https://lgdirectory.gov.in/,2026-11-25T18:50:00+05:30

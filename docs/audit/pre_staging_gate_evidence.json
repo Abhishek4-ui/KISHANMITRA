@@ -1,0 +1,969 @@
+{
+  "executed_at_utc": "2026-12-07T05:22:35.241106+00:00",
+  "task1_modules": [
+    {
+      "module_num": 1,
+      "module_name": "My Farm Dashboard & Auth Profile",
+      "method": "GET",
+      "endpoint": "/api/v1/auth/me",
+      "status_code": 200,
+      "latency_ms": 56.6,
+      "db_persisted": true,
+      "ok": true,
+      "sample": "{'id': 'FARMER-9b2a23f558', 'email': 'gate_farmer_a_05e08d3f@kishanmitra.in', 'full_name': 'Gate Test Farmer A', 'name': None, 'phone': '9853212816', 'role': 'FARMER', 'status': 'ACTIVE', 'language': 'en', 'state': 'Hary"
+    },
+    {
+      "module_num": 2,
+      "module_name": "Farm Registry & Management",
+      "method": "POST",
+      "endpoint": "/api/v1/farms",
+      "status_code": 201,
+      "latency_ms": 124.2,
+      "db_persisted": true,
+      "ok": true,
+      "sample": "{'name': 'Gate Test Farm 05e08d3f', 'state': 'Haryana', 'district': 'Karnal', 'block': None, 'village': 'Taraori', 'pin_code': None, 'latitude': 29.6857, 'longitude': 76.9905, 'area_acres': 5.5, 'soil_type': 'Alluvial', "
+    },
+    {
+      "module_num": 3,
+      "module_name": "AI Crop Disease Detection",
+      "method": "POST",
+      "endpoint": "/api/v1/doctor/disease",
+      "status_code": 200,
+      "latency_ms": 2195.8,
+      "db_persisted": true,
+      "ok": true,
+      "sample": "{'id': 'DIS-0d129ad0', 'crop': 'Rice', 'top_prediction': {'disease_name': 'Blast (Magnaporthe oryzae)', 'confidence': 0.88, 'severity_level': 'Moderate', 'symptoms': ['Spindle-shaped lesions on leaves with brown borders "
+    },
+    {
+      "module_num": 4,
+      "module_name": "Disease Severity Analysis",
+      "method": "POST",
+      "endpoint": "/api/v1/doctor/severity",
+      "status_code": 200,
+      "latency_ms": 60.6,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'affected_area_percentage': 1.5, 'healthy_area_percentage': 98.5, 'severity_grade': 'Mild', 'lesion_density': 'Low', 'chlorosis_index': 0.38, 'confidence': 0.93, 'uncertainty_interval': [1.4, 1.7], 'segmentation_mask_av"
+    },
+    {
+      "module_num": 5,
+      "module_name": "AI Pest & Insect Detection",
+      "method": "POST",
+      "endpoint": "/api/v1/doctor/pest",
+      "status_code": 200,
+      "latency_ms": 57.8,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'pest_name': 'Yellow Stem Borer (Scirpophaga incertulas)', 'scientific_name': 'Scirpophaga incertulas', 'confidence': 0.92, 'risk_level': 'High', 'damage_symptoms': 'Dead heart in vegetative stage and white earhead duri"
+    },
+    {
+      "module_num": 6,
+      "module_name": "Weed Identification",
+      "method": "POST",
+      "endpoint": "/api/v1/doctor/weed",
+      "status_code": 200,
+      "latency_ms": 59.4,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'weed_name': 'Phalaris minor (Gullidanda / Canary Grass)', 'weed_type': 'Narrow-leaf / Grassy annual', 'density': 'Medium', 'management_advice': ['Clodinafop-propargyl 15% WP @ 160 g/acre applied at 30-35 days after sow"
+    },
+    {
+      "module_num": 7,
+      "module_name": "Nutrient Deficiency Diagnosis",
+      "method": "POST",
+      "endpoint": "/api/v1/doctor/nutrient-deficiency",
+      "status_code": 200,
+      "latency_ms": 61.9,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'primary_deficiency': 'Nitrogen (N) Deficiency', 'confidence': 0.91, 'deficiency_symptoms': 'V-shaped chlorosis on older lower leaves progressing upwards; stunted growth.', 'corrective_action': ['Top-dress 20-25 kg/acre"
+    },
+    {
+      "module_num": 8,
+      "module_name": "AI Crop Recommendation",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/crop-recommendations",
+      "status_code": 200,
+      "latency_ms": 90.7,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'recommended_crops': [{'crop_name': 'Jute', 'suitability_score': 0.65, 'season': 'Kharif / Rabi', 'water_requirement': 'Medium', 'potential_yield_quintals_per_acre': 15.0, 'market_demand': 'Moderate', 'reasons': ['Soil "
+    },
+    {
+      "module_num": 9,
+      "module_name": "Soil Health Intelligence",
+      "method": "POST",
+      "endpoint": "/api/v1/farms/soil-reports",
+      "status_code": 201,
+      "latency_ms": 181.3,
+      "db_persisted": true,
+      "ok": true,
+      "sample": "{'farm_id': 'FARM-55826129', 'sample_date': '2026-12-01', 'soil_ph': 7.2, 'nitrogen_kg_ha': 220.0, 'phosphorus_kg_ha': 18.0, 'potassium_kg_ha': 280.0, 'organic_carbon_percent': 0.55, 'electrical_conductivity': 0.4, 'soil"
+    },
+    {
+      "module_num": 10,
+      "module_name": "AI Fertilizer Recommendation",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/fertilizer-plan",
+      "status_code": 200,
+      "latency_ms": 59.2,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'crop': 'Wheat', 'area_acres': 5.5, 'total_urea_bags': 1.9, 'total_dap_bags': 4.9, 'total_mop_bags': 0.0, 'estimated_cost_inr': 7121.35, 'schedule': [{'stage': 'Basal Application (At Sowing / Field Prep)', 'day_window':"
+    },
+    {
+      "module_num": 11,
+      "module_name": "Crop Yield Prediction",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/yield-prediction",
+      "status_code": 200,
+      "latency_ms": 62.5,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'crop': 'Wheat', 'estimated_yield_quintals_total': 148.56, 'yield_per_acre_quintals': 27.01, 'yield_per_hectare_quintals': 66.74, 'prediction_interval_lower': 24.85, 'prediction_interval_upper': 29.17, 'model_confidence"
+    },
+    {
+      "module_num": 12,
+      "module_name": "Sowing Date Prediction",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/sowing-date",
+      "status_code": 200,
+      "latency_ms": 67.9,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'crop': 'Wheat', 'optimal_window_start': '01-November', 'optimal_window_end': '20-November', 'sowing_status': 'Optimal Sowing Window', 'delay_risk_factors': ['Sowing after 25-Nov causes 35-40 kg/day/ha yield penalty due"
+    },
+    {
+      "module_num": 13,
+      "module_name": "Harvest Readiness Prediction",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/harvest-prediction",
+      "status_code": 200,
+      "latency_ms": 62.2,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'crop': 'Wheat', 'estimated_harvest_start': '2027-01-01', 'estimated_harvest_end': '2027-01-11', 'maturity_percentage': 78.5, 'weather_harvest_risk': 'Favorable - Low Rain Probability', 'advisory': 'Cease irrigation 10-"
+    },
+    {
+      "module_num": 14,
+      "module_name": "AI Irrigation Intelligence (FAO-56)",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/smart-irrigation",
+      "status_code": 200,
+      "latency_ms": 58.0,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'crop': 'Wheat', 'et0_mm_day': 3.9, 'etc_mm_day': 4.48, 'soil_water_deficit_mm': 4.48, 'irrigation_required': True, 'recommended_water_liters_per_acre': 18130.0, 'suggested_schedule': 'Irrigate within 24-48 hours. Provi"
+    },
+    {
+      "module_num": 15,
+      "module_name": "Live Weather Intelligence",
+      "method": "GET",
+      "endpoint": "/api/v1/weather/forecast",
+      "status_code": 200,
+      "latency_ms": 279.8,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'provider': 'OpenWeatherMap (Live Observation)', 'data_freshness': 'LIVE OBSERVATION', 'observation_timestamp': '2026-12-07T05:22:40.905991+00:00', 'retrieval_timestamp': '2026-12-07T05:22:40.905991+00:00', 'latitude': "
+    },
+    {
+      "module_num": 16,
+      "module_name": "Climate Risk Prediction",
+      "method": "GET",
+      "endpoint": "/api/v1/weather/climate-risk",
+      "status_code": 200,
+      "latency_ms": 60.6,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'location': {'lat': 29.6857, 'lng': 76.9905}, 'heatwave_warning': False, 'ground_frost_risk': 'Low (Minimum nocturnal temp > 7\u00b0C)', 'unseasonal_rainfall_risk': 'Moderate (12% chance in next 10 days)', 'hailstorm_index':"
+    },
+    {
+      "module_num": 17,
+      "module_name": "Satellite Crop Health (Copernicus Live)",
+      "method": "GET",
+      "endpoint": "/api/v1/satellite/copernicus-live",
+      "status_code": 200,
+      "latency_ms": 2979.6,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'success': True, 'status': 'LIVE OBSERVATION', 'provider': 'Copernicus Data Space Ecosystem (Sentinel-2 L2A)', 'data_source': 'COPERNICUS_SENTINEL_HUB_PROCESS_API', 'bbox': [76.9755, 29.6707, 77.0055, 29.7007], 'raster_"
+    },
+    {
+      "module_num": 18,
+      "module_name": "NDVI & EVI Vegetation Analysis",
+      "method": "GET",
+      "endpoint": "/api/v1/satellite/observe",
+      "status_code": 200,
+      "latency_ms": 1149.5,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'farm_id': 'FARM-55826129', 'satellite': 'Copernicus Sentinel-2 MSI (Level-2A BOA)', 'data_source': 'COPERNICUS_SENTINEL_HUB_PROCESS_API', 'data_freshness': 'LIVE OBSERVATION', 'acquisition_date': '2026-12-07T23:59:59Z'"
+    },
+    {
+      "module_num": 19,
+      "module_name": "Satellite Crop Stress Detection",
+      "method": "GET",
+      "endpoint": "/api/v1/satellite/crop-stress",
+      "status_code": 200,
+      "latency_ms": 60.7,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'farm_id': 'FARM-DEMO', 'coordinates': {'lat': 29.6857, 'lng': 76.9905}, 'sensor': 'Sentinel-2 MSI (B05 Red-Edge, B08 NIR, B11 SWIR)', 'spatial_stress_summary': {'healthy_canopy_pct': 78.4, 'moderate_moisture_stress_pct"
+    },
+    {
+      "module_num": 20,
+      "module_name": "Flood & Drought Assessment",
+      "method": "GET",
+      "endpoint": "/api/v1/satellite/flood-drought",
+      "status_code": 200,
+      "latency_ms": 59.9,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'coordinates': {'lat': 29.6857, 'lng': 76.9905}, 'drought_assessment': {'vegetation_condition_index_vci': 68.5, 'standardized_precipitation_index_spi_3month': 0.34, 'drought_category': 'NO_DROUGHT_HEALTHY_SOIL_RESERVE'}"
+    },
+    {
+      "module_num": 21,
+      "module_name": "Mandi Price Intelligence",
+      "method": "GET",
+      "endpoint": "/api/v1/market/prices",
+      "status_code": 200,
+      "latency_ms": 7218.1,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'source': 'AGMARKNET / Directorate of Marketing & Inspection (DMI)', 'data_freshness': 'CACHED DATA', 'data_source': 'HISTORICAL_BENCHMARK_CACHE', 'live_api_status': 'GATEWAY_TIMEOUT', 'cache_date': '2026-11-24', 'recor"
+    },
+    {
+      "module_num": 22,
+      "module_name": "Mandi Price Forecasting",
+      "method": "POST",
+      "endpoint": "/api/v1/market/forecast",
+      "status_code": 200,
+      "latency_ms": 60.5,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'commodity': 'Wheat', 'market': 'Karnal', 'forecast_horizon_days': 15, 'forecasts': [{'forecast_date': '2026-12-08', 'predicted_modal_price': 2280.2, 'confidence_interval_low': 2261.0, 'confidence_interval_high': 2299.4"
+    },
+    {
+      "module_num": 23,
+      "module_name": "Market Selling Advisor",
+      "method": "GET",
+      "endpoint": "/api/v1/market/selling-advisor",
+      "status_code": 200,
+      "latency_ms": 61.7,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'commodity': 'Wheat', 'quantity_quintals': 50.0, 'current_local_modal_price_qtl': 2380.0, 'official_msp_reference_floor_qtl': 2275.0, 'strategic_recommendation': 'HOLD_IN_WAREHOUSE', 'recommendation': 'HOLD_IN_WAREHOUSE"
+    },
+    {
+      "module_num": 24,
+      "module_name": "Profit & Cost Calculator",
+      "method": "POST",
+      "endpoint": "/api/v1/market/economics",
+      "status_code": 200,
+      "latency_ms": 59.5,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'total_cost_inr': 33500.0, 'total_expected_revenue_inr': 284350.0, 'net_profit_loss_inr': 250850.0, 'cost_per_quintal_inr': 276.86, 'break_even_price_per_quintal_inr': 276.86, 'break_even_yield_quintals': 14.26, 'roi_pe"
+    },
+    {
+      "module_num": 25,
+      "module_name": "Digital Farm Twin Simulation",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/twin/simulate",
+      "status_code": 200,
+      "latency_ms": 58.3,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'simulation_id': 'SIM-6EF4197A', 'farm_id': 'FARM-55826129', 'is_simulation': True, 'watermark': 'SIMULATION \u2014 DIGITAL TWIN WHAT-IF SCENARIO (NOT ACTUAL HARVEST RECORD)', 'projected_yield_quintals': 41.0, 'projected_wat"
+    },
+    {
+      "module_num": 26,
+      "module_name": "Crop Rotation Optimizer",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/crop-rotation",
+      "status_code": 200,
+      "latency_ms": 59.4,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'recommended_next_crops': ['Green Gram (Moong)', 'Chickpea (Gram)', 'Mustard', 'Sesbania (Dhaincha)'], 'nitrogen_fixation_benefit': 'Leguminous nodules fix 40-60 kg atmospheric nitrogen per hectare.', 'pest_cycle_break_"
+    },
+    {
+      "module_num": 27,
+      "module_name": "AI Farm Planner",
+      "method": "POST",
+      "endpoint": "/api/v1/intelligence/farm-planner",
+      "status_code": 200,
+      "latency_ms": 116.5,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'_id': 'PLAN-01438909', 'plan_id': 'PLAN-01438909', 'farmer_id': 'FARMER-9b2a23f558', 'farm_id': 'FARM-55826129', 'crop': 'Wheat', 'farm_area_acres': 5.5, 'sowing_date': '2026-11-20', 'expected_harvest_date': '2027-04-0"
+    },
+    {
+      "module_num": 28,
+      "module_name": "Crop Quality Grading",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/quality/grade",
+      "status_code": 200,
+      "latency_ms": 57.7,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'commodity': 'Wheat', 'determined_quality_grade': 'Grade A (Premium Export Quality)', 'fci_specification_match': 'PASS - Eligible for Government MSP Procurement', 'estimated_safe_shelf_life_days': 180, 'spoilage_risks':"
+    },
+    {
+      "module_num": 29,
+      "module_name": "Storage & Shelf-Life Advisor",
+      "method": "GET",
+      "endpoint": "/api/v1/allied/quality/shelf-life-advisor",
+      "status_code": 200,
+      "latency_ms": 68.4,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'crop': 'Wheat', 'source_institution': 'ICAR-Central Institute of Post-Harvest Engineering and Technology (CIPHET Ludhiana)', 'guidelines': {'optimal_temp_c': '15\u00b0C - 20\u00b0C', 'optimal_humidity_pct': '55% - 65%', 'max_saf"
+    },
+    {
+      "module_num": 30,
+      "module_name": "Agricultural Document OCR",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/ocr/analyze",
+      "status_code": 200,
+      "latency_ms": 121.0,
+      "db_persisted": true,
+      "ok": true,
+      "sample": "{'success': True, 'document_id': 'DOC-E6DFA308', 'processed_at': '2026-12-07T05:22:53.300969+00:00', 'document_type': 'Soil Health Card', 'confidence_score': 0.965, 'extracted_data': {'document_class': 'SOIL_HEALTH_CARD'"
+    },
+    {
+      "module_num": 31,
+      "module_name": "Crop Insurance Support (PMFBY)",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/insurance/claims",
+      "status_code": 201,
+      "latency_ms": 167.1,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'policy_number': 'PMFBY-05e08d3f', 'scheme_name': 'Pradhan Mantri Fasal Bima Yojana (PMFBY)', 'crop_name': 'Wheat', 'affected_farm_id': 'FARM-55826129', 'damage_cause': 'Hailstorm', 'estimated_yield_loss_pct': 35.0, 'in"
+    },
+    {
+      "module_num": 32,
+      "module_name": "AI Farming Assistant",
+      "method": "POST",
+      "endpoint": "/api/v1/assistant/chat",
+      "status_code": 200,
+      "latency_ms": 671.8,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'conversation_id': 'CONV-78D992E4', 'reply': 'KishanMitra Agronomic Advisory:\\nThe critical stage for first irrigation in wheat is Crown Root Initiation (CRI) at 20-25 days after sowing. Yellow stripe rust is controlled"
+    },
+    {
+      "module_num": 33,
+      "module_name": "Agricultural Knowledge Center",
+      "method": "GET",
+      "endpoint": "/api/v1/assistant/knowledge",
+      "status_code": 200,
+      "latency_ms": 61.2,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "[{'article_id': 'KB-01', 'title': 'System of Rice Intensification (SRI) Guide', 'title_hi': '\u091a\u093e\u0935\u0932 \u0938\u0918\u0928\u0924\u093e \u092a\u094d\u0930\u0923\u093e\u0932\u0940 (SRI \u092a\u0926\u094d\u0927\u0924\u093f) \u0938\u0902\u092a\u0942\u0930\u094d\u0923 \u092e\u093e\u0930\u094d\u0917\u0926\u0930\u094d\u0936\u093f\u0915\u093e', 'crop': 'Rice', 'category': 'Water & Crop Management', 'author': 'ICAR-I"
+    },
+    {
+      "module_num": 34,
+      "module_name": "Government Agri Schemes",
+      "method": "GET",
+      "endpoint": "/api/v1/assistant/schemes",
+      "status_code": 200,
+      "latency_ms": 63.3,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "[{'scheme_id': 'SCHEME-01', 'name': 'Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)', 'category': 'Direct Income Support', 'benefits': 'Rs. 6,000 per year in 3 equal installments directly into bank account via DBT.', 'elig"
+    },
+    {
+      "module_num": 35,
+      "module_name": "FPO & Farmer Community Network",
+      "method": "GET",
+      "endpoint": "/api/v1/marketplace/fpo/profiles",
+      "status_code": 200,
+      "latency_ms": 114.6,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "[{'_id': 'FPO-01', 'fpo_name': 'Karnal Progressive Wheat & Paddy Farmers Producer Co.', 'state': 'Haryana', 'district': 'Karnal', 'total_members': 480, 'primary_commodities': ['Basmati Rice', 'Wheat Seed', 'Mustard'], 'c"
+    },
+    {
+      "module_num": 36,
+      "module_name": "Direct Market Selling (Trade Network)",
+      "method": "POST",
+      "endpoint": "/api/v1/marketplace/network/listings",
+      "status_code": 201,
+      "latency_ms": 123.6,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'commodity': 'Wheat', 'variety': 'HD-2967', 'available_quantity_quintals': None, 'quantity_available_qtl': None, 'expected_price_per_quintal_inr': None, 'asking_price_inr_qtl': None, 'harvest_date': '2026-11-20', 'quali"
+    },
+    {
+      "module_num": 37,
+      "module_name": "Agri Input Marketplace",
+      "method": "GET",
+      "endpoint": "/api/v1/marketplace/products",
+      "status_code": 200,
+      "latency_ms": 178.2,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "[{'_id': 'PROD-01', 'title': 'Certified DBW-187 (Karan Vandana) Wheat Seed', 'category': 'Seeds', 'description': 'High-yielding rust-resistant certified seed bred by ICAR-IIWBR.', 'price_inr': 1450.0, 'unit': '40 kg Bag'"
+    },
+    {
+      "module_num": 38,
+      "module_name": "Equipment Rental Service",
+      "method": "GET",
+      "endpoint": "/api/v1/marketplace/equipment",
+      "status_code": 200,
+      "latency_ms": 172.5,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "[{'_id': 'RENT-01', 'equipment_type': 'Tractor (50 HP with 4WD)', 'model_name': 'Mahindra 575 DI XP Plus', 'daily_rate_inr': 1800.0, 'owner_contact': '+91-9876543210', 'location_district': 'Karnal', 'state': 'Haryana', '"
+    },
+    {
+      "module_num": 39,
+      "module_name": "Warehouse & Cold Storage",
+      "method": "GET",
+      "endpoint": "/api/v1/marketplace/warehouses",
+      "status_code": 200,
+      "latency_ms": 185.9,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "[{'_id': 'WH-01', 'facility_name': 'Central Warehousing Corporation (CWC) Karnal', 'facility_type': 'Dry Grain Warehouse (WDRA Accredited)', 'state': 'Haryana', 'district': 'Karnal', 'total_capacity_metric_tons': 25000.0"
+    },
+    {
+      "module_num": 40,
+      "module_name": "Crop Cycle & Field Activity Log",
+      "method": "POST",
+      "endpoint": "/api/v1/farms/crop-cycles",
+      "status_code": 201,
+      "latency_ms": 213.7,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'farm_id': 'FARM-55826129', 'crop_name': 'Wheat', 'variety': 'HD-2967', 'season': 'Rabi', 'sowing_date': '2026-11-15', 'expected_harvest_date': '2027-04-10', 'growth_stage': 'Vegetative', 'target_yield_quintals': None, "
+    },
+    {
+      "module_num": 41,
+      "module_name": "Agri Finance & Loan Calculator",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/finance/loan-calculator",
+      "status_code": 200,
+      "latency_ms": 62.1,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'loan_type': 'Kisan Credit Card (KCC)', 'principal_amount_inr': 200000.0, 'tenure_months': 12, 'base_annual_rate_pct': 7.0, 'effective_annual_rate_pct': 4.0, 'effective_subvented_rate_pct': 4.0, 'prompt_repayment_incent"
+    },
+    {
+      "module_num": 42,
+      "module_name": "Livestock & Dairy Management",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/livestock",
+      "status_code": 201,
+      "latency_ms": 117.8,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'id': 'ANIMAL-1F52990D', 'tag_id': 'BUF-05e08d3f', 'animal_type': 'Buffalo', 'breed': 'Murrah', 'age_months': 48, 'lactation_stage': None, 'daily_milk_yield_liters': 0.0, 'vaccination_status': 'Up to Date', 'health_note"
+    },
+    {
+      "module_num": 43,
+      "module_name": "Fisheries & Aquaculture Management",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/fisheries/ponds",
+      "status_code": 201,
+      "latency_ms": 162.3,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'pond_name': 'Pond-05e08d3f', 'area_acres': 1.0, 'water_source': 'Tube Well', 'species_stocked': ['Rohu', 'Catla'], 'stocking_density': 4000, 'avg_weight_grams': 250.0, 'dissolved_oxygen_ppm': 6.5, 'ph_level': 7.8, 'wat"
+    },
+    {
+      "module_num": 44,
+      "module_name": "Greenhouse & Protected Cultivation",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/greenhouse/zones",
+      "status_code": 201,
+      "latency_ms": 158.2,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'zone_name': 'Polyhouse-05e08d3f', 'system_type': 'Naturally Ventilated Polyhouse', 'crop': 'Capsicum', 'current_temp_c': 24.5, 'target_temp_c': 23.0, 'humidity_percent': 68.0, 'co2_ppm': 850.0, 'ec_ms_cm': 2.2, 'ph': 5"
+    },
+    {
+      "module_num": 45,
+      "module_name": "Supply Chain Traceability & QR",
+      "method": "POST",
+      "endpoint": "/api/v1/marketplace/qr-batches",
+      "status_code": 201,
+      "latency_ms": 131.8,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'batch_id': 'BATCH-KM-5B8AD5E6', 'crop_name': 'Basmati Rice', 'variety': 'PB-1121', 'quantity_quintals': 10.0, 'harvest_date': '2026-10-25', 'qr_verification_url': 'https://kishanmitra.in/trace/BATCH-KM-5B8AD5E6', 'qr_d"
+    },
+    {
+      "module_num": 46,
+      "module_name": "Farm Accounting & Expense Ledger",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/finance/transactions",
+      "status_code": 201,
+      "latency_ms": 123.2,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'transaction_type': 'EXPENSE', 'category': 'Seeds', 'amount_inr': 4500.0, 'payment_mode': 'UPI', 'description': 'HD-2967 Certified Seed', 'date': '2026-12-01', 'related_crop': None, '_id': 'TXN-3F638D2B', 'farmer_id': '"
+    },
+    {
+      "module_num": 47,
+      "module_name": "Farm Inventory & Stock Management",
+      "method": "POST",
+      "endpoint": "/api/v1/allied/inventory/items",
+      "status_code": 201,
+      "latency_ms": 166.4,
+      "db_persisted": false,
+      "ok": true,
+      "sample": "{'item_name': 'Urea Bags 05e08d3f', 'item_category': 'Fertilizer', 'quantity': 10.0, 'unit': 'Bags', 'reorder_level': 3.0, 'storage_location': 'Main Barn', 'unit_price_inr': 0.0, 'expiry_date': None, '_id': 'INV-E300DEAF"
+    },
+    {
+      "module_num": 48,
+      "module_name": "Automated Alerts & Notifications",
+      "method": "GET",
+      "endpoint": "/api/v1/assistant/notifications",
+      "status_code": 200,
+      "latency_ms": 438.0,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'notifications': [{'_id': 'NOTIF-9AF03144', 'id': 'NOTIF-9AF03144', 'notification_id': 'NOTIF-9AF03144', 'title': 'Crown Root Irrigation (CRI) Window Open', 'type': 'IRRIGATION_REMINDER', 'severity': 'HIGH', 'message': "
+    },
+    {
+      "module_num": 49,
+      "module_name": "Reports & Analytics Export",
+      "method": "GET",
+      "endpoint": "/api/v1/reports/export/summary",
+      "status_code": 200,
+      "latency_ms": 282.1,
+      "db_persisted": "N/A",
+      "ok": true,
+      "sample": "{'report_title': 'KishanMitra Farm Operational & Financial Executive Summary', 'title': 'KishanMitra Farm Operational & Financial Executive Summary', 'highlights': {'gross_revenue_inr': 0, 'operational_costs_inr': 4500.0"
+    },
+    {
+      "module_num": 50,
+      "module_name": "My AI/ML Research Lab",
+      "method": "POST",
+      "endpoint": "/api/v1/research/datasets",
+      "status_code": 201,
+      "latency_ms": 123.9,
+      "db_persisted": true,
+      "ok": true,
+      "sample": "{'name': 'gate_soil_05e08d3f', 'category': 'Soil & Nutrients', 'description': 'Isolated staging gate dataset', 'license_type': 'CC BY 4.0', 'source_organization': 'Farmer Research Lab', 'num_samples': 120, 'data_format':"
+    }
+  ],
+  "task2_external_apis": {
+    "open_meteo_direct": {
+      "http_status": 200,
+      "latency_ms": 554.3,
+      "content_type": "application/json; charset=utf-8",
+      "preview": "{\"latitude\":29.70123,\"longitude\":76.94896,\"generationtime_ms\":0.024318695068359375,\"utc_offset_seconds\":19800,\"timezone\":\"Asia/Kolkata\",\"timezone_abbreviation\":\"GMT+5:30\",\"elevation\":250.0,\"current_units\":{\"time\":\"iso8601\",\"interval\":\"seconds\",\"temperature_2m\":\"\u00b0C\",\"relative_humidity_2m\":\"%\"},\"curr"
+    },
+    "copernicus_stac_direct": {
+      "http_status": 200,
+      "latency_ms": 1245.4,
+      "content_type": "application/json; charset=utf-8",
+      "preview": "{\"type\":\"Collection\",\"id\":\"sentinel-2-l2a\",\"stac_version\":\"1.0.0\",\"title\":\"Sentinel-2 Level-2A\",\"description\":\"Global Sentinel-2 data from the Multispectral Instrument (MSI) onboard Sentinel-2\",\"links\":[{\"rel\":\"self\",\"type\":\"application/json\",\"href\":\"https://earth-search.aws.element84.com/v1/collect"
+    },
+    "osm_tiles_direct": {
+      "http_status": 200,
+      "latency_ms": 162.3,
+      "content_type": "image/png",
+      "preview": "<binary 103 bytes>"
+    },
+    "provider_status_summary": [
+      {
+        "provider_id": "mongodb_atlas",
+        "name": "MongoDB Atlas Multi-Cloud Cluster",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "openweather",
+        "name": "OpenWeatherMap Real-Time Weather API",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "open_meteo",
+        "name": "Open-Meteo Weather API",
+        "is_configured": true,
+        "status": "CONNECTED"
+      },
+      {
+        "provider_id": "agmarknet",
+        "name": "AGMARKNET / OGD India (data.gov.in)",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "gemini",
+        "name": "Google Gemini Generative AI (RAG)",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "brevo_smtp",
+        "name": "Brevo (Sendinblue) SMTP Mail Relay",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "fast2sms",
+        "name": "Fast2SMS India Gateway",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "razorpay",
+        "name": "Razorpay Payment Gateway",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "cloudinary",
+        "name": "Cloudinary Media Cloud Storage",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "copernicus",
+        "name": "Copernicus Data Space Ecosystem (Sentinel-2)",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "copernicus_cds",
+        "name": "Copernicus Climate Data Store (CDSAPI)",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "nasa_earthdata",
+        "name": "NASA Earthdata Cloud Services",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "isro_bhuvan",
+        "name": "ISRO Bhuvan Indian Geo-Platform",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      },
+      {
+        "provider_id": "mapbox",
+        "name": "Mapbox Vector & Satellite Tiles",
+        "is_configured": true,
+        "status": "CONFIGURED"
+      }
+    ],
+    "provider_live_tests": {
+      "open_meteo": {
+        "provider_id": "open_meteo",
+        "status": "CONFIGURED",
+        "message": "Operational credential configured for Open-Meteo Weather API.",
+        "tested_at": "2026-12-07T05:22:59.660995+00:00"
+      },
+      "openweather": {
+        "provider_id": "openweather",
+        "status": "SUCCESS",
+        "message": "OpenWeatherMap live (200 OK): Karn\u0101l",
+        "tested_at": "2026-12-07T05:23:00.235355+00:00"
+      },
+      "agmarknet": {
+        "provider_id": "agmarknet",
+        "status": "CACHED_BENCHMARK",
+        "details": {
+          "source": "AGMARKNET / Directorate of Marketing & Inspection (DMI)",
+          "data_freshness": "CACHED DATA",
+          "data_source": "HISTORICAL_BENCHMARK_CACHE",
+          "records_count": 1,
+          "advisory_note": "Upstream data.gov.in gateway timed out; displaying verified AGMARKNET historical APMC benchmark cache. This is CACHED DATA from official DMI market arrivals, NOT a real-time live observation."
+        },
+        "tested_at": "2026-12-07T05:23:00.451632+00:00"
+      },
+      "mongodb_atlas": {
+        "provider_id": "mongodb_atlas",
+        "status": "CONFIGURED",
+        "message": "Operational credential configured for MongoDB Atlas Multi-Cloud Cluster.",
+        "tested_at": "2026-12-07T05:23:07.675592+00:00"
+      },
+      "cloudinary": {
+        "provider_id": "cloudinary",
+        "status": "SUCCESS",
+        "details": {
+          "lifecycle_status": "VERIFIED_PASS",
+          "upload_success": true,
+          "read_verified": true,
+          "delete_verified": true,
+          "public_id": "kishanmitra/audit/crop_746944fa47b4"
+        },
+        "tested_at": "2026-12-07T05:23:07.675636+00:00"
+      },
+      "razorpay": {
+        "provider_id": "razorpay",
+        "status": "SUCCESS",
+        "details": {
+          "success": true,
+          "order_id": "order_U92XIPqeRILP6V",
+          "amount": 10000,
+          "currency": "INR",
+          "receipt": "km_ord_8e0e2caef6",
+          "key_id": "rzp_***_REDACTED",
+          "gateway_mode": "TEST_MODE",
+          "simulated": false
+        },
+        "tested_at": "2026-12-07T05:23:11.606052+00:00"
+      },
+      "fast2sms": {
+        "provider_id": "fast2sms",
+        "status": "PROVIDER ACCESS RESTRICTED",
+        "details": {
+          "success": false,
+          "provider": "Fast2SMS India",
+          "delivery_status": "PROVIDER ACCESS RESTRICTED",
+          "status_code": 401,
+          "error": "Fast2SMS Provider Security: IP is blacklisted from Dev API section",
+          "outbound_ip": "103.206.226.142",
+          "resolution_guide": "Fast2SMS Security Requirement: Outbound IP 103.206.226.142 is blocked by Fast2SMS Dev API security.\nTo resolve: Log in to Fast2SMS dashboard -> Dev API -> 'IP Whitelist / Security Settings' -> Add IP 103.206.226.142 to the authorized whitelist or disable Dev API IP restrictions.",
+          "recipient": "+91-98765*****"
+        },
+        "tested_at": "2026-12-07T05:23:11.915255+00:00"
+      },
+      "brevo_smtp": {
+        "provider_id": "brevo_smtp",
+        "status": "BLOCKED_IP_RESTRICTION",
+        "details": {
+          "success": false,
+          "provider": "Brevo SMTP Relay",
+          "delivery_status": "BLOCKED_IP_RESTRICTION",
+          "smtp_code": 525,
+          "error": "5.7.1 Unauthorized IP address",
+          "outbound_ip": "103.206.226.142",
+          "to": "abhiclg2580@gmail.com",
+          "subject": "KishanMitra Diagnostics",
+          "resolution_guide": "Brevo Security Requirement: Host IP address 103.206.226.142 is not authorized in Brevo console. To authorize: Log in to Brevo Console -> SMTP & API -> Security tab -> 'Authorized IP addresses' -> Add IP 103.206.226.142 to authorized IPs or disable IP restriction for transactional SMTP."
+        },
+        "tested_at": "2026-12-07T05:23:12.318311+00:00"
+      },
+      "copernicus": {
+        "provider_id": "copernicus",
+        "status": "SUCCESS",
+        "message": "Copernicus CDSE OAuth token verified",
+        "tested_at": "2026-12-07T05:23:13.646953+00:00"
+      },
+      "gemini": {
+        "provider_id": "gemini",
+        "status": "CONFIGURED",
+        "message": "Operational credential configured for Google Gemini Generative AI (RAG).",
+        "tested_at": "2026-12-07T05:23:14.362503+00:00"
+      },
+      "nasa_earthdata": {
+        "provider_id": "nasa_earthdata",
+        "status": "SUCCESS",
+        "details": {
+          "provider": "NASA Earthdata (CMR & LP DAAC)",
+          "authenticated": true,
+          "cmr_metadata_status": "CMR METADATA SUCCESS",
+          "product_download_status": "ACTUAL PRODUCT DOWNLOAD SUCCESS",
+          "raster_processing_status": "RASTER PROCESSING SUCCESS",
+          "overall_status": "LIVE OBSERVATION",
+          "granule_id": "MOD09GQ.A2000055.h32v07.061.2020037171929",
+          "download_asset_url": "https://data.lpdaac.earthdatacloud.nasa.gov/lp-prod-public/MOD09GQ.061/MOD09GQ.A2000055.h32v07.061.2020037171929/BROWSE.MOD09GQ.A2000055.h32v07.061.2020037171929.1.jpg",
+          "download_bytes_received": 1527,
+          "sha256_checksum": "3478e63e532808d4440e3abc6349ea72de760258e3625c0a8c97fb4f984a34bb",
+          "raster_format": "JPEG",
+          "raster_dimensions": "240x240",
+          "raster_channels": 3,
+          "raster_mean_intensity": 0.0
+        },
+        "tested_at": "2026-12-07T05:23:14.362542+00:00"
+      },
+      "isro_bhuvan": {
+        "provider_id": "isro_bhuvan",
+        "status": "SUCCESS",
+        "details": {
+          "provider": "ISRO Bhuvan (NRSC)",
+          "status": "CONNECTED",
+          "service": "Bhuvan 2D Thematic Viewer & WMS Portal",
+          "http_status": 200
+        },
+        "tested_at": "2026-12-07T05:23:18.020511+00:00"
+      },
+      "mapbox": {
+        "provider_id": "mapbox",
+        "status": "SUCCESS",
+        "message": "Mapbox satellite tiles authorized (200 OK)",
+        "tested_at": "2026-12-07T05:23:18.408596+00:00"
+      }
+    }
+  },
+  "task3_aiml_gate": {
+    "artifact_hashes": {
+      "crop_recommender.joblib": {
+        "exists": true,
+        "size_bytes": 4461425,
+        "sha256": "9ca3f660cfd12672ff1d4f4d1d00dd65a4bf4914bbf9ea9f0a14e3f3b4708ee2"
+      },
+      "yield_predictor.joblib": {
+        "exists": true,
+        "size_bytes": 504519,
+        "sha256": "60a9385eef9ff616cda4489a51c45d18f7c7649a228600dc2719233feec2a185"
+      },
+      "mandi_price_forecaster.joblib": {
+        "exists": true,
+        "size_bytes": 6129505,
+        "sha256": "d88e7947e9e3a9bb4aeef25d5100a494ca7a478d456e9e35fc2fe9acc63ad246"
+      }
+    },
+    "promotion_registry_gates": {
+      "crop_yield_prediction": {
+        "gate_decision": "BASELINE_PREFERRED",
+        "default_production_method": "Historical District-Crop Mean Baseline with Agro-Climatic Adjustment"
+      },
+      "crop_recommendation": {
+        "gate_decision": "PROMOTED_TO_PRODUCTION",
+        "default_production_method": "RandomForestClassifier v2.1"
+      },
+      "mandi_price_forecasting": {
+        "gate_decision": "PROMOTED_FOR_SPECIFIC_COMMODITIES",
+        "default_production_method": "Per-Commodity Lag Forecaster for Wheat/Paddy/Potato; CACP MSP Floor for Others"
+      },
+      "crop_disease_detection": {
+        "gate_decision": "RESTRICTED_TO_RESEARCH_BENCHMARK",
+        "default_production_method": "Colorimetric ExG Severity Analyzer + Expert KVK Advisory Protocol"
+      }
+    },
+    "runtime_registry_count": 8,
+    "live_disease_source_model": "Algorithmic Colorimetric (ExG) & ICAR Symptom Diagnosis v2.4 (Non-Neural)",
+    "live_disease_is_labeled_algorithmic": true,
+    "live_crop_rec_model_version": "RandomForestClassifier v2.1 (crop_recommender.joblib)",
+    "live_crop_rec_top_crop": "Jute",
+    "live_yield_model_name": "Historical District-Crop Mean Baseline with Agro-Climatic Adjustment (BASELINE_PREFERRED)",
+    "live_yield_promotion_gate": "BASELINE_PREFERRED",
+    "live_mandi_model_name": "CACP MSP Reference & Per-Commodity Seasonal Baseline (Pooled ML Deprecated)",
+    "pooled_mandi_excluded": true,
+    "live_severity_output": {
+      "affected_area_percentage": 1.5,
+      "healthy_area_percentage": 98.5,
+      "severity_grade": "Mild",
+      "lesion_density": "Low",
+      "chlorosis_index": 0.38,
+      "confidence": 0.93,
+      "uncertainty_interval": [
+        1.4,
+        1.7
+      ],
+      "segmentation_mask_available": true
+    }
+  },
+  "task4_security": {
+    "authorization": {
+      "unauthenticated_farms_status": 401,
+      "malformed_jwt_status": 401,
+      "expired_jwt_status": 401,
+      "farmer_accessing_admin_endpoint_status": 403,
+      "all_passed": true
+    },
+    "farmer_isolation": {
+      "farmer_b_get_farmer_a_farm": 403,
+      "farmer_b_put_farmer_a_farm": 403,
+      "farmer_b_confirm_farmer_a_ocr": 404,
+      "farmer_b_delete_farmer_a_ocr": 404,
+      "isolated": true
+    },
+    "malicious_uploads": {
+      "php_shell_as_disease_image": 400,
+      "xss_script_as_disease_image": 400,
+      "oversized_10mb_disease_image": 413,
+      "path_traversal_ocr_filename": 400,
+      "exe_extension_ocr": 400,
+      "php_payload_inside_ocr_jpg": 400,
+      "all_rejected": true
+    },
+    "public_qr_privacy": {
+      "status_code": 200,
+      "leaks_email": false,
+      "leaks_password": false,
+      "leaks_phone": false
+    },
+    "secrets_scan": {
+      "files_scanned": 3,
+      "hardcoded_secrets_found": [],
+      "clean": true
+    }
+  },
+  "task4_performance": {
+    "concurrency": 20,
+    "total_requests": 200,
+    "errors": 0,
+    "total_duration_sec": 2.15,
+    "throughput_rps": 92.8,
+    "overall": {
+      "count": 200,
+      "mean_ms": 194.28,
+      "p50_ms": 171.29,
+      "p95_ms": 463.4,
+      "p99_ms": 683.28
+    },
+    "per_endpoint": {
+      "/health": {
+        "count": 40,
+        "mean_ms": 10.58,
+        "p50_ms": 13.13,
+        "p95_ms": 30.31,
+        "p99_ms": 32.18
+      },
+      "/api/v1/intelligence/crop-recommendations": {
+        "count": 40,
+        "mean_ms": 256.14,
+        "p50_ms": 204.87,
+        "p95_ms": 683.28,
+        "p99_ms": 781.81
+      },
+      "/api/v1/auth/me": {
+        "count": 40,
+        "mean_ms": 216.75,
+        "p50_ms": 190.54,
+        "p95_ms": 405.43,
+        "p99_ms": 667.93
+      },
+      "/api/v1/market/prices": {
+        "count": 40,
+        "mean_ms": 246.71,
+        "p50_ms": 218.42,
+        "p95_ms": 537.38,
+        "p99_ms": 615.76
+      },
+      "/api/v1/intelligence/yield-prediction": {
+        "count": 40,
+        "mean_ms": 241.2,
+        "p50_ms": 215.2,
+        "p95_ms": 603.86,
+        "p99_ms": 634.6
+      }
+    }
+  },
+  "task5_staging": {
+    "health_endpoint": {
+      "status_code": 200,
+      "body": {
+        "status": "HEALTHY",
+        "database_connected": true,
+        "database_mode": "MongoDB Atlas",
+        "roles_supported": [
+          "FARMER"
+        ],
+        "total_integrated_features": 50
+      }
+    }
+  },
+  "cleanup_summary": {
+    "farms": 1,
+    "disease_analyses": 1,
+    "soil_reports": 1,
+    "ocr_documents": 1,
+    "research_datasets": 1,
+    "users_test_accounts": 2
+  }
+}

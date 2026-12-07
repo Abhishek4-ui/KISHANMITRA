@@ -1,0 +1,164 @@
+state_lgd_code,state_name,district_lgd_code,district_name,latitude,longitude,agro_climatic_zone,major_crops,data_tier
+35,Andaman and Nicobar Islands,601,South Andaman,11.6667,92.7333,Zone 15 - Island Region,"Paddy, Coconut, Arecanut, Banana",PRIMARY_AGRICULTURAL_DISTRICT
+35,Andaman and Nicobar Islands,602,North and Middle Andaman,12.5,92.9,Zone 15 - Island Region,"Paddy, Pulses, Vegetables, Fruits",PRIMARY_AGRICULTURAL_DISTRICT
+35,Andaman and Nicobar Islands,603,Nicobar,9.15,92.75,Zone 15 - Island Region,"Coconut, Arecanut, Cassava",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,503,Guntur,16.3067,80.4365,Zone 11 - East Coast Plains and Hills,"Chilli, Cotton, Paddy, Tobacco",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,504,Kurnool,15.8281,78.0373,Zone 10 - Southern Plateau and Hills,"Groundnut, Sunflower, Bengal Gram, Cotton",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,505,Krishna,16.5062,80.648,Zone 11 - East Coast Plains and Hills,"Paddy, Sugarcane, Mango, Pulses",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,506,Anantapur,14.6819,77.6006,Zone 10 - Southern Plateau and Hills,"Groundnut, Sweet Orange, Pomegranate",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,507,East Godavari,16.9891,82.2475,Zone 11 - East Coast Plains and Hills,"Paddy, Coconut, Oil Palm, Cashew",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,508,West Godavari,16.7107,81.0952,Zone 11 - East Coast Plains and Hills,"Paddy, Sugarcane, Maize, Cocoa",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,509,Visakhapatnam,17.6868,83.2185,Zone 11 - East Coast Plains and Hills,"Paddy, Millets, Coffee, Turmeric",PRIMARY_AGRICULTURAL_DISTRICT
+28,Andhra Pradesh,510,Prakasam,15.5057,80.0499,Zone 11 - East Coast Plains and Hills,"Tobacco, Cotton, Bengal Gram, Chillies",PRIMARY_AGRICULTURAL_DISTRICT
+12,Arunachal Pradesh,232,Papum Pare,27.15,93.65,Zone 2 - Eastern Himalayan Region,"Rice, Maize, Ginger, Orange",PRIMARY_AGRICULTURAL_DISTRICT
+12,Arunachal Pradesh,233,West Kameng,27.2644,92.4219,Zone 2 - Eastern Himalayan Region,"Apple, Kiwi, Maize, Potato",PRIMARY_AGRICULTURAL_DISTRICT
+12,Arunachal Pradesh,234,Changlang,27.1265,95.735,Zone 2 - Eastern Himalayan Region,"Tea, Cardamom, Ginger, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+12,Arunachal Pradesh,235,Lower Subansiri,27.5452,93.834,Zone 2 - Eastern Himalayan Region,"Paddy, Kiwi, Large Cardamom",PRIMARY_AGRICULTURAL_DISTRICT
+18,Assam,280,Kamrup Metropolitan,26.1445,91.7362,Zone 2 - Eastern Himalayan Region,"Paddy, Vegetables, Jute, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+18,Assam,281,Jorhat,26.7509,94.2037,Zone 2 - Eastern Himalayan Region,"Tea, Paddy, Sugarcane, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+18,Assam,282,Nagaon,26.3464,92.684,Zone 2 - Eastern Himalayan Region,"Paddy, Jute, Mustard, Pulses",PRIMARY_AGRICULTURAL_DISTRICT
+18,Assam,283,Cachar,24.817,92.7986,Zone 2 - Eastern Himalayan Region,"Paddy, Tea, Pineapple, Arecanut",PRIMARY_AGRICULTURAL_DISTRICT
+18,Assam,284,Dibrugarh,27.4728,94.912,Zone 2 - Eastern Himalayan Region,"Tea, Paddy, Mustard, Potato",PRIMARY_AGRICULTURAL_DISTRICT
+18,Assam,285,Sonitpur,26.6528,92.7926,Zone 2 - Eastern Himalayan Region,"Tea, Paddy, Jute, Litchi",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,188,Patna,25.5941,85.1376,Zone 4 - Middle Gangetic Plain Region,"Paddy, Wheat, Maize, Lentil",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,189,Muzaffarpur,26.1209,85.3647,Zone 4 - Middle Gangetic Plain Region,"Litchi, Paddy, Wheat, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,190,Gaya,24.7914,85.0002,Zone 4 - Middle Gangetic Plain Region,"Paddy, Wheat, Gram, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,191,Bhagalpur,25.2425,87.0139,Zone 4 - Middle Gangetic Plain Region,"Silk, Paddy, Wheat, Mango, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,192,Rohtas,24.9565,84.0152,Zone 4 - Middle Gangetic Plain Region,"Paddy (Rice Bowl), Wheat, Gram",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,193,Samastipur,25.8627,85.7811,Zone 4 - Middle Gangetic Plain Region,"Tobacco, Maize, Potato, Spices",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,194,Purnia,25.7771,87.4753,Zone 4 - Middle Gangetic Plain Region,"Maize, Jute, Paddy, Makhana",PRIMARY_AGRICULTURAL_DISTRICT
+10,Bihar,195,Nalanda,25.1982,85.5149,Zone 4 - Middle Gangetic Plain Region,"Potato, Onion, Paddy, Wheat",PRIMARY_AGRICULTURAL_DISTRICT
+4,Chandigarh,44,Chandigarh,30.7333,76.7794,Zone 6 - Trans-Gangetic Plain Region,"Urban Horticulture, Floriculture, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+22,Chhattisgarh,378,Raipur,21.2514,81.6296,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Lathyrus, Gram, Soybean",PRIMARY_AGRICULTURAL_DISTRICT
+22,Chhattisgarh,379,Durg,21.1904,81.2849,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Wheat, Vegetables, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+22,Chhattisgarh,380,Bilaspur,22.0797,82.1409,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Arhar, Mustard, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+22,Chhattisgarh,381,Bastar,19.0744,82.0289,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Minor Millets (Kodo-Kutki), Tendu, Tamarind",PRIMARY_AGRICULTURAL_DISTRICT
+22,Chhattisgarh,382,Rajnandgaon,21.0974,81.0388,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Gram, Soybean, Groundnut",PRIMARY_AGRICULTURAL_DISTRICT
+26,Dadra and Nagar Haveli and Daman and Diu,464,Daman,20.3974,72.8328,Zone 12 - Western Coast Plains and Ghat Region,"Paddy, Coconut, Sapota, Fish",PRIMARY_AGRICULTURAL_DISTRICT
+26,Dadra and Nagar Haveli and Daman and Diu,465,Diu,20.7144,70.9874,Zone 13 - Gujarat Plains and Hills Region,"Bajra, Coconut, Marine Fish",PRIMARY_AGRICULTURAL_DISTRICT
+26,Dadra and Nagar Haveli and Daman and Diu,466,Dadra and Nagar Haveli,20.2766,73.0083,Zone 12 - Western Coast Plains and Ghat Region,"Paddy, Ragi, Small Millets, Pulses",PRIMARY_AGRICULTURAL_DISTRICT
+7,Delhi,78,North Delhi,28.718,77.133,Zone 6 - Trans-Gangetic Plain Region,"Vegetables, Floriculture, Wheat, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+7,Delhi,79,South West Delhi,28.5921,77.046,Zone 6 - Trans-Gangetic Plain Region,"Wheat, Mustard, Vegetables, Fodder",PRIMARY_AGRICULTURAL_DISTRICT
+30,Goa,552,North Goa,15.5494,73.8184,Zone 12 - Western Coast Plains and Ghat Region,"Paddy, Cashew, Coconut, Arecanut, Mango",PRIMARY_AGRICULTURAL_DISTRICT
+30,Goa,553,South Goa,15.2736,73.958,Zone 12 - Western Coast Plains and Ghat Region,"Paddy, Sugarcane, Coconut, Black Pepper",PRIMARY_AGRICULTURAL_DISTRICT
+24,Gujarat,438,Ahmedabad,23.0225,72.5714,Zone 13 - Gujarat Plains and Hills Region,"Wheat, Cotton, Paddy, Castor",PRIMARY_AGRICULTURAL_DISTRICT
+24,Gujarat,439,Rajkot,22.3039,70.8022,Zone 13 - Gujarat Plains and Hills Region,"Groundnut, Cotton, Cumin, Sesame",PRIMARY_AGRICULTURAL_DISTRICT
+24,Gujarat,440,Surat,21.1702,72.8311,Zone 13 - Gujarat Plains and Hills Region,"Sugarcane, Banana, Paddy, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+24,Gujarat,441,Banaskantha,24.1724,72.4346,Zone 13 - Gujarat Plains and Hills Region,"Potato, Mustard, Castor, Isabgol, Dairy",PRIMARY_AGRICULTURAL_DISTRICT
+24,Gujarat,442,Junagadh,21.5222,70.4579,Zone 13 - Gujarat Plains and Hills Region,"Groundnut, Kesar Mango, Wheat, Cotton",PRIMARY_AGRICULTURAL_DISTRICT
+24,Gujarat,443,Anand,22.5645,72.9289,Zone 13 - Gujarat Plains and Hills Region,"Dairy, Tobacco, Banana, Paddy, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+6,Haryana,68,Karnal,29.6857,76.9905,Zone 6 - Trans-Gangetic Plain Region,"Basmati Rice, Wheat, Sugarcane, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+6,Haryana,69,Hisar,29.1492,75.7217,Zone 6 - Trans-Gangetic Plain Region,"Cotton, Wheat, Mustard, Pearl Millet",PRIMARY_AGRICULTURAL_DISTRICT
+6,Haryana,70,Ambala,30.3782,76.7767,Zone 6 - Trans-Gangetic Plain Region,"Paddy, Wheat, Sugarcane, Sunflower",PRIMARY_AGRICULTURAL_DISTRICT
+6,Haryana,71,Sirsa,29.5349,75.0295,Zone 6 - Trans-Gangetic Plain Region,"Cotton, Wheat, Mustard, Guar",PRIMARY_AGRICULTURAL_DISTRICT
+6,Haryana,72,Kurukshetra,29.9695,76.8783,Zone 6 - Trans-Gangetic Plain Region,"Paddy, Wheat, Potato, Sunflower",PRIMARY_AGRICULTURAL_DISTRICT
+2,Himachal Pradesh,15,Shimla,31.1048,77.1734,Zone 1 - Western Himalayan Region,"Apple, Potato, Maize, Peas, Stone Fruits",PRIMARY_AGRICULTURAL_DISTRICT
+2,Himachal Pradesh,16,Kullu,31.9579,77.1095,Zone 1 - Western Himalayan Region,"Apple, Plum, Pomegranate, Trout",PRIMARY_AGRICULTURAL_DISTRICT
+2,Himachal Pradesh,17,Kangra,32.0998,76.2691,Zone 1 - Western Himalayan Region,"Tea, Paddy, Wheat, Maize, Citrus",PRIMARY_AGRICULTURAL_DISTRICT
+2,Himachal Pradesh,18,Solan,30.9084,77.0999,Zone 1 - Western Himalayan Region,"Tomato (Off-season), Mushroom, Ginger, Capsicum",PRIMARY_AGRICULTURAL_DISTRICT
+1,Jammu and Kashmir,1,Srinagar,34.0837,74.7973,Zone 1 - Western Himalayan Region,"Saffron, Apple, Cherry, Almond, Walnut",PRIMARY_AGRICULTURAL_DISTRICT
+1,Jammu and Kashmir,2,Jammu,32.7266,74.857,Zone 1 - Western Himalayan Region,"Basmati Rice, Wheat, Mustard, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+1,Jammu and Kashmir,3,Baramulla,34.2094,74.3436,Zone 1 - Western Himalayan Region,"Apple, Walnut, Maize, Paddy",PRIMARY_AGRICULTURAL_DISTRICT
+1,Jammu and Kashmir,4,Anantnag,33.7311,75.1487,Zone 1 - Western Himalayan Region,"Rice, Apple, Walnut, Trout, Pulses",PRIMARY_AGRICULTURAL_DISTRICT
+20,Jharkhand,322,Ranchi,23.3441,85.3096,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Vegetables, Maize, Pulses",PRIMARY_AGRICULTURAL_DISTRICT
+20,Jharkhand,323,Dhanbad,23.7957,86.4304,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Maize, Mustard, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+20,Jharkhand,324,East Singhbhum,22.8046,86.2029,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Minor Millets, Lac, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+20,Jharkhand,325,Hazaribagh,23.9925,85.3637,Zone 7 - Eastern Plateau and Hills Region,"Paddy, Potato, Maize, Tomato",PRIMARY_AGRICULTURAL_DISTRICT
+29,Karnataka,516,Bengaluru Rural,13.2384,77.5346,Zone 10 - Southern Plateau and Hills,"Ragi, Silk (Sericulture), Grapes, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+29,Karnataka,517,Belagavi,15.8497,74.4977,Zone 10 - Southern Plateau and Hills,"Sugarcane, Soybean, Maize, Cotton",PRIMARY_AGRICULTURAL_DISTRICT
+29,Karnataka,518,Mysuru,12.2958,76.6394,Zone 10 - Southern Plateau and Hills,"Paddy, Ragi, Sugarcane, Cotton, Tobacco",PRIMARY_AGRICULTURAL_DISTRICT
+29,Karnataka,519,Dharwad,15.4589,75.0078,Zone 10 - Southern Plateau and Hills,"Cotton, Bengal Gram, Soybean, Chilli",PRIMARY_AGRICULTURAL_DISTRICT
+29,Karnataka,520,Shivamogga,13.9299,75.5681,Zone 12 - Western Coast Plains and Ghat Region,"Arecanut, Paddy, Ginger, Vanilla",PRIMARY_AGRICULTURAL_DISTRICT
+29,Karnataka,521,Kalaburagi,17.3297,76.8343,Zone 10 - Southern Plateau and Hills,"Tur (Red Gram Bowl), Sunflower, Jowar",PRIMARY_AGRICULTURAL_DISTRICT
+32,Kerala,554,Thiruvananthapuram,8.5241,76.9366,Zone 12 - Western Coast Plains and Ghat Region,"Coconut, Tapioca, Banana, Rubber",PRIMARY_AGRICULTURAL_DISTRICT
+32,Kerala,555,Ernakulam,9.9816,76.2999,Zone 12 - Western Coast Plains and Ghat Region,"Paddy, Nutmeg, Pineapple, Fisheries",PRIMARY_AGRICULTURAL_DISTRICT
+32,Kerala,556,Kozhikode,11.2588,75.7804,Zone 12 - Western Coast Plains and Ghat Region,"Coconut, Pepper, Arecanut, Ginger",PRIMARY_AGRICULTURAL_DISTRICT
+32,Kerala,557,Palakkad,10.7867,76.6548,Zone 12 - Western Coast Plains and Ghat Region,"Paddy (Granary of Kerala), Groundnut, Sugarcane",PRIMARY_AGRICULTURAL_DISTRICT
+32,Kerala,558,Wayanad,11.6854,76.132,Zone 12 - Western Coast Plains and Ghat Region,"Coffee, Pepper, Tea, Cardamom, Ginger",PRIMARY_AGRICULTURAL_DISTRICT
+32,Kerala,559,Idukki,9.8494,76.979,Zone 12 - Western Coast Plains and Ghat Region,"Cardamom (Queen of Spices), Tea, Pepper",PRIMARY_AGRICULTURAL_DISTRICT
+37,Ladakh,9,Leh,34.1526,77.5771,Zone 1 - Western Himalayan Region,"Barley, Seabuckthorn, Apricot, Pashmina Goat",PRIMARY_AGRICULTURAL_DISTRICT
+37,Ladakh,10,Kargil,34.5539,76.1349,Zone 1 - Western Himalayan Region,"Apricot, Barley, Wheat, Yak Products",PRIMARY_AGRICULTURAL_DISTRICT
+31,Lakshadweep,551,Lakshadweep,10.5669,72.642,Zone 15 - Island Region,"Coconut, Tuna Fisheries, Desiccated Coconut",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,389,Bhopal,23.2599,77.4126,Zone 8 - Central Plateau and Hills Region,"Wheat, Soybean, Gram, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,390,Indore,22.7196,75.8577,Zone 8 - Central Plateau and Hills Region,"Soybean, Wheat, Potato, Onion, Garlic",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,391,Ujjain,23.1765,75.7885,Zone 8 - Central Plateau and Hills Region,"Soybean, Wheat, Gram, Garlic",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,392,Hoshangabad,22.7519,77.7289,Zone 8 - Central Plateau and Hills Region,"Wheat (Sharbati), Paddy, Gram, Moong",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,393,Gwalior,26.2183,78.1828,Zone 8 - Central Plateau and Hills Region,"Mustard, Wheat, Bajra, Potato",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,394,Jabalpur,23.1815,79.9864,Zone 8 - Central Plateau and Hills Region,"Paddy, Green Pea, Gram, Lentil",PRIMARY_AGRICULTURAL_DISTRICT
+23,Madhya Pradesh,395,Chhindwara,22.0574,78.9382,Zone 8 - Central Plateau and Hills Region,"Maize (Corn City), Cotton, Orange, Potato",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,477,Nashik,19.9975,73.7898,Zone 9 - Western Plateau and Hills Region,"Onion, Grapes, Tomato, Pomegranate, Soybean",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,478,Pune,18.5204,73.8567,Zone 9 - Western Plateau and Hills Region,"Sugarcane, Floriculture, Soybean, Bajra",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,479,Nagpur,21.1458,79.0882,Zone 9 - Western Plateau and Hills Region,"Orange (Nagpur Santra), Cotton, Soybean, Tur",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,480,Kolhapur,16.705,74.2433,Zone 9 - Western Plateau and Hills Region,"Sugarcane, Jaggery, Paddy, Soybean, Dairy",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,481,Aurangabad,19.8762,75.3433,Zone 9 - Western Plateau and Hills Region,"Cotton, Maize, Bajra, Sweet Lime (Mosambi)",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,482,Solapur,17.6599,75.9064,Zone 9 - Western Plateau and Hills Region,"Pomegranate (Bhagwa), Jowar, Sugarcane, Grape",PRIMARY_AGRICULTURAL_DISTRICT
+27,Maharashtra,483,Amravati,20.932,77.7523,Zone 9 - Western Plateau and Hills Region,"Cotton, Soybean, Tur, Orange",PRIMARY_AGRICULTURAL_DISTRICT
+14,Manipur,253,Imphal West,24.817,93.9368,Zone 2 - Eastern Himalayan Region,"Paddy, Black Rice (Chak-hao), Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+14,Manipur,254,Bishnupur,24.63,93.76,Zone 2 - Eastern Himalayan Region,"Paddy, Cabbage, Fish, Water Chestnut",PRIMARY_AGRICULTURAL_DISTRICT
+14,Manipur,255,Churachandpur,24.3333,93.6667,Zone 2 - Eastern Himalayan Region,"Ginger, Turmeric, Maize, Pineapple",PRIMARY_AGRICULTURAL_DISTRICT
+17,Meghalaya,273,East Khasi Hills,25.5788,91.8933,Zone 2 - Eastern Himalayan Region,"Potato, Strawberry, Broomgrass, Honey",PRIMARY_AGRICULTURAL_DISTRICT
+17,Meghalaya,274,West Jaintia Hills,25.45,92.2,Zone 2 - Eastern Himalayan Region,"Lakadong Turmeric (High Curcumin), Ginger",PRIMARY_AGRICULTURAL_DISTRICT
+17,Meghalaya,275,Ri Bhoi,25.9,91.88,Zone 2 - Eastern Himalayan Region,"Pineapple, Ginger, Maize, Fishery",PRIMARY_AGRICULTURAL_DISTRICT
+15,Mizoram,262,Aizawl,23.7271,92.7176,Zone 2 - Eastern Himalayan Region,"Ginger, Chilli (Bird's Eye), Passion Fruit",PRIMARY_AGRICULTURAL_DISTRICT
+15,Mizoram,263,Champhai,23.4757,93.3283,Zone 2 - Eastern Himalayan Region,"Grape (Champagne grape), Rice, Passion Fruit",PRIMARY_AGRICULTURAL_DISTRICT
+15,Mizoram,264,Kolasib,24.2246,92.6756,Zone 2 - Eastern Himalayan Region,"Oil Palm, Arecanut, Banana, Turmeric",PRIMARY_AGRICULTURAL_DISTRICT
+13,Nagaland,243,Kohima,25.6751,94.1086,Zone 2 - Eastern Himalayan Region,"Paddy (Terrace rice), Naga Chilli (Bhut Jolokia)",PRIMARY_AGRICULTURAL_DISTRICT
+13,Nagaland,244,Mokokchung,26.3248,94.5126,Zone 2 - Eastern Himalayan Region,"Cardamom, Maize, Soybean, Coffee",PRIMARY_AGRICULTURAL_DISTRICT
+13,Nagaland,245,Dimapur,25.9095,93.7265,Zone 2 - Eastern Himalayan Region,"Pineapple, Mustard, Paddy, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+21,Odisha,347,Khurda,20.1809,85.621,Zone 11 - East Coast Plains and Hills,"Paddy, Pulses, Vegetables, Coconut",PRIMARY_AGRICULTURAL_DISTRICT
+21,Odisha,348,Cuttack,20.4625,85.8828,Zone 11 - East Coast Plains and Hills,"Paddy (CRRI hub), Jute, Vegetables, Fish",PRIMARY_AGRICULTURAL_DISTRICT
+21,Odisha,349,Bargarh,21.3333,83.6167,Zone 7 - Eastern Plateau and Hills Region,"Paddy (Rice Bowl of Odisha), Sugarcane",PRIMARY_AGRICULTURAL_DISTRICT
+21,Odisha,350,Ganjam,19.38,85.05,Zone 11 - East Coast Plains and Hills,"Paddy, Cashew, Kewda, Green Gram",PRIMARY_AGRICULTURAL_DISTRICT
+21,Odisha,351,Koraput,18.8135,82.7118,Zone 7 - Eastern Plateau and Hills Region,"Finger Millet (Ragi), Coffee, Ginger, Pepper",PRIMARY_AGRICULTURAL_DISTRICT
+34,Puducherry,598,Puducherry,11.9416,79.8083,Zone 11 - East Coast Plains and Hills,"Paddy, Sugarcane, Coconut, Marine Fish",PRIMARY_AGRICULTURAL_DISTRICT
+34,Puducherry,599,Karaikal,10.9254,79.838,Zone 11 - East Coast Plains and Hills,"Paddy, Pulses, Fisheries, Coconut",PRIMARY_AGRICULTURAL_DISTRICT
+34,Puducherry,600,Mahe,11.7003,75.5342,Zone 12 - Western Coast Plains and Ghat Region,"Coconut, Pepper, Spices",PRIMARY_AGRICULTURAL_DISTRICT
+34,Puducherry,601,Yanam,16.7333,82.2167,Zone 11 - East Coast Plains and Hills,"Paddy, Coconut, Shrimp Aquaculture",PRIMARY_AGRICULTURAL_DISTRICT
+3,Punjab,34,Ludhiana,30.901,75.8573,Zone 6 - Trans-Gangetic Plain Region,"Wheat, Paddy, Potato, Maize, Dairy",PRIMARY_AGRICULTURAL_DISTRICT
+3,Punjab,35,Amritsar,31.634,74.8723,Zone 6 - Trans-Gangetic Plain Region,"Basmati Rice, Wheat, Pea, Pear",PRIMARY_AGRICULTURAL_DISTRICT
+3,Punjab,36,Jalandhar,31.326,75.5762,Zone 6 - Trans-Gangetic Plain Region,"Potato (Seed Potato Hub), Wheat, Paddy, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+3,Punjab,37,Bathinda,30.211,74.9455,Zone 6 - Trans-Gangetic Plain Region,"Cotton (White Gold Belt), Wheat, Mustard, Kinnow",PRIMARY_AGRICULTURAL_DISTRICT
+3,Punjab,38,Sangrur,30.2458,75.8421,Zone 6 - Trans-Gangetic Plain Region,"Paddy, Wheat, Barley, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+8,Rajasthan,85,Jaipur,26.9124,75.7873,Zone 14 - Western Dry Region,"Wheat, Mustard, Bajra, Barley, Gram",PRIMARY_AGRICULTURAL_DISTRICT
+8,Rajasthan,86,Jodhpur,26.2389,73.0243,Zone 14 - Western Dry Region,"Bajra, Moong, Cumin, Guar, Isabgol",PRIMARY_AGRICULTURAL_DISTRICT
+8,Rajasthan,87,Kota,25.2138,75.8648,Zone 8 - Central Plateau and Hills Region,"Soybean, Wheat, Mustard, Garlic, Coriander",PRIMARY_AGRICULTURAL_DISTRICT
+8,Rajasthan,88,Sri Ganganagar,29.9038,73.8772,Zone 6 - Trans-Gangetic Plain Region,"Wheat, Cotton, Kinnow (Citrus Bowl), Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+8,Rajasthan,89,Bikaner,28.0229,73.3119,Zone 14 - Western Dry Region,"Moth Bean, Groundnut, Gram, Dates, Camel Milk",PRIMARY_AGRICULTURAL_DISTRICT
+8,Rajasthan,90,Alwar,27.553,76.6346,Zone 6 - Trans-Gangetic Plain Region,"Mustard (Oilseed Hub), Bajra, Wheat, Onion",PRIMARY_AGRICULTURAL_DISTRICT
+11,Sikkim,228,East Sikkim (Gangtok),27.3389,88.6065,Zone 2 - Eastern Himalayan Region,"Organic Large Cardamom, Ginger, Kiwi, Cymbidium Orchid",PRIMARY_AGRICULTURAL_DISTRICT
+11,Sikkim,229,West Sikkim (Gyalshing),27.2833,88.25,Zone 2 - Eastern Himalayan Region,"Organic Maize, Buckwheat, Cherry Pepper (Dalle Khursani)",PRIMARY_AGRICULTURAL_DISTRICT
+11,Sikkim,230,South Sikkim (Namchi),27.1667,88.35,Zone 2 - Eastern Himalayan Region,"Organic Large Cardamom, Mandarin Orange, Ginger",PRIMARY_AGRICULTURAL_DISTRICT
+11,Sikkim,231,North Sikkim (Mangan),27.5,88.5333,Zone 2 - Eastern Himalayan Region,"Large Cardamom, Apple, Buckwheat",PRIMARY_AGRICULTURAL_DISTRICT
+33,Tamil Nadu,562,Coimbatore,11.0168,76.9558,Zone 10 - Southern Plateau and Hills,"Cotton, Maize, Coconut, Poultry, Sugarcane",PRIMARY_AGRICULTURAL_DISTRICT
+33,Tamil Nadu,563,Thanjavur,10.787,79.1378,Zone 11 - East Coast Plains and Hills,"Paddy (Rice Bowl of TN), Coconut, Black Gram",PRIMARY_AGRICULTURAL_DISTRICT
+33,Tamil Nadu,564,Madurai,9.9252,78.1198,Zone 10 - Southern Plateau and Hills,"Paddy, Jasmine (Madurai Malli), Pulses, Banana",PRIMARY_AGRICULTURAL_DISTRICT
+33,Tamil Nadu,565,Salem,11.6643,78.146,Zone 10 - Southern Plateau and Hills,"Tapioca (Sago Hub), Mango, Turmeric, Coffee",PRIMARY_AGRICULTURAL_DISTRICT
+33,Tamil Nadu,566,Erode,11.341,77.7172,Zone 10 - Southern Plateau and Hills,"Turmeric (Yellow City), Sugarcane, Banana, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+33,Tamil Nadu,567,Tiruchirappalli,10.7905,78.7047,Zone 11 - East Coast Plains and Hills,"Banana, Paddy, Sugarcane, Onion",PRIMARY_AGRICULTURAL_DISTRICT
+36,Telangana,501,Warangal,17.9689,79.5941,Zone 10 - Southern Plateau and Hills,"Cotton, Chilli, Paddy, Maize",PRIMARY_AGRICULTURAL_DISTRICT
+36,Telangana,502,Nizamabad,18.6725,78.0941,Zone 10 - Southern Plateau and Hills,"Turmeric, Paddy, Sugarcane, Soybean",PRIMARY_AGRICULTURAL_DISTRICT
+36,Telangana,503,Karimnagar,18.4386,79.1288,Zone 10 - Southern Plateau and Hills,"Paddy, Cotton, Maize, Groundnut",PRIMARY_AGRICULTURAL_DISTRICT
+36,Telangana,504,Khammam,17.2473,80.1514,Zone 10 - Southern Plateau and Hills,"Chilli, Cotton, Paddy, Mango",PRIMARY_AGRICULTURAL_DISTRICT
+36,Telangana,505,Nalgonda,17.0575,79.2684,Zone 10 - Southern Plateau and Hills,"Sweet Orange (Mosambi), Paddy, Cotton",PRIMARY_AGRICULTURAL_DISTRICT
+16,Tripura,265,West Tripura (Agartala),23.8315,91.2868,Zone 2 - Eastern Himalayan Region,"Rubber, Paddy, Tea, Pineapple (Queen Pineapple)",PRIMARY_AGRICULTURAL_DISTRICT
+16,Tripura,266,South Tripura,23.23,91.5,Zone 2 - Eastern Himalayan Region,"Paddy, Jackfruit, Betel Nut, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+16,Tripura,267,Gomati,23.53,91.48,Zone 2 - Eastern Himalayan Region,"Paddy, Fishery, Banana, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,135,Varanasi,25.3176,82.9739,Zone 4 - Middle Gangetic Plain Region,"Vegetables (IIVR hub), Paddy, Wheat, Mango",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,136,Lucknow,26.8467,80.9462,Zone 5 - Upper Gangetic Plain Region,"Mango (Dasheri), Wheat, Paddy, Mint (Mentha)",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,137,Agra,27.1767,78.0081,Zone 5 - Upper Gangetic Plain Region,"Potato (Potato Capital), Mustard, Bajra, Wheat",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,138,Bareilly,28.367,79.4304,Zone 5 - Upper Gangetic Plain Region,"Sugarcane, Wheat, Paddy, Mint",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,139,Meerut,28.9845,77.7064,Zone 5 - Upper Gangetic Plain Region,"Sugarcane (Sugar Belt), Wheat, Maize, Potato",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,140,Gorakhpur,26.7606,83.3732,Zone 4 - Middle Gangetic Plain Region,"Sugarcane, Paddy, Wheat, Lentil",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,141,Prayagraj (Allahabad),25.4358,81.8463,Zone 4 - Middle Gangetic Plain Region,"Guava (Allahabad Safeda), Wheat, Paddy, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,142,Aligarh,27.8974,78.088,Zone 5 - Upper Gangetic Plain Region,"Wheat, Mustard, Bajra, Potato, Dairy",PRIMARY_AGRICULTURAL_DISTRICT
+9,Uttar Pradesh,143,Jhansi,25.4484,78.5685,Zone 8 - Central Plateau and Hills Region,"Bundelkhand Pulses, Gram, Sesame, Groundnut",PRIMARY_AGRICULTURAL_DISTRICT
+5,Uttarakhand,56,Dehradun,30.3165,78.0322,Zone 1 - Western Himalayan Region,"Basmati Rice, Litchi, Mango, Tea",PRIMARY_AGRICULTURAL_DISTRICT
+5,Uttarakhand,57,Haridwar,29.9457,78.1642,Zone 5 - Upper Gangetic Plain Region,"Sugarcane, Paddy, Wheat, Mango",PRIMARY_AGRICULTURAL_DISTRICT
+5,Uttarakhand,58,Udham Singh Nagar,28.98,79.52,Zone 5 - Upper Gangetic Plain Region,"Paddy (Tarai Rice Bowl), Wheat, Sugarcane, Poplar",PRIMARY_AGRICULTURAL_DISTRICT
+5,Uttarakhand,59,Nainital,29.3919,79.4542,Zone 1 - Western Himalayan Region,"Peach, Plum, Apple, Off-season Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+19,West Bengal,308,Bardhaman (Purba Bardhaman),23.2324,87.8615,Zone 3 - Lower Gangetic Plain Region,"Paddy (Rice Bowl of Bengal), Potato, Mustard, Jute",PRIMARY_AGRICULTURAL_DISTRICT
+19,West Bengal,309,Hooghly,22.903,88.3968,Zone 3 - Lower Gangetic Plain Region,"Potato, Jute, Paddy, Vegetables",PRIMARY_AGRICULTURAL_DISTRICT
+19,West Bengal,310,Nadia,23.471,88.5565,Zone 3 - Lower Gangetic Plain Region,"Jute, Paddy, Oilseeds, Floriculture, Banana",PRIMARY_AGRICULTURAL_DISTRICT
+19,West Bengal,311,Murshidabad,24.1759,88.2802,Zone 3 - Lower Gangetic Plain Region,"Jute, Silk (Mulberry), Paddy, Mango, Mustard",PRIMARY_AGRICULTURAL_DISTRICT
+19,West Bengal,312,Darjeeling,27.041,88.2663,Zone 2 - Eastern Himalayan Region,"Darjeeling GI Tea, Cardamom, Mandarin Orange, Ginger",PRIMARY_AGRICULTURAL_DISTRICT
+19,West Bengal,313,Malda,25.0,88.1333,Zone 3 - Lower Gangetic Plain Region,"Mango (Fazli/Himsagar), Silk, Jute, Paddy",PRIMARY_AGRICULTURAL_DISTRICT

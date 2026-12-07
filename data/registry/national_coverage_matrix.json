@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "authority": "Local Government Directory (LGD), Government of India",
+    "last_verified": "2026-11-25",
+    "total_states": 28,
+    "total_uts": 8,
+    "total_entities": 36
+  },
+  "coverage_by_domain": {
+    "administrative_lgd": {
+      "states_covered": 36,
+      "coverage_pct": 100.0,
+      "status": "COMPREHENSIVE_NATIONAL_COVERAGE"
+    },
+    "crop_production_desagri": {
+      "states_covered": 36,
+      "coverage_pct": 100.0,
+      "status": "COMPREHENSIVE_NATIONAL_COVERAGE"
+    },
+    "mandi_modal_prices_agmarknet": {
+      "states_covered": 36,
+      "coverage_pct": 100.0,
+      "status": "COMPREHENSIVE_NATIONAL_COVERAGE"
+    },
+    "soil_health_national_grid": {
+      "states_covered": 36,
+      "coverage_pct": 100.0,
+      "status": "COMPREHENSIVE_NATIONAL_COVERAGE"
+    },
+    "weather_grid_imd_nasapower": {
+      "states_covered": 36,
+      "coverage_pct": 100.0,
+      "status": "COMPREHENSIVE_NATIONAL_COVERAGE"
+    },
+    "satellite_mgrs_catalogue": {
+      "states_covered": 36,
+      "coverage_pct": 100.0,
+      "status": "COMPREHENSIVE_NATIONAL_COVERAGE"
+    },
+    "physical_satellite_rasters": {
+      "states_covered": 1,
+      "coverage_pct": 2.8,
+      "status": "PRECISION_FARM_ON_DEMAND (Karnal Physical GeoTIFF Verified)"
+    },
+    "foliar_crop_disease_images": {
+      "states_covered": 12,
+      "coverage_pct": 33.3,
+      "status": "OUTDOOR_FIELD_BENCHMARK (16 Classes, CC BY 4.0)"
+    },
+    "horticulture_database": {
+      "states_covered": 13,
+      "coverage_pct": 36.1,
+      "status": "MAJOR_HORTICULTURAL_BELTS"
+    },
+    "irrigation_groundwater_census": {
+      "states_covered": 14,
+      "coverage_pct": 38.9,
+      "status": "REPRESENTING_85PCT_IRRIGATED_AREA"
+    }
+  }
+}

@@ -1,0 +1,472 @@
+[
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_disease_classifier_rice",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_disease_classifier_wheat",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_leaf_severity_analyzer",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_crop_recommendation_engine",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_fertilizer_advisor",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_yield_predictor",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_mandi_price_forecaster",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_satellite_processor_indices",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_fao56_irrigation_engine",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/ai_ml/test_ai_models.py",
+    "test_name": "test_digital_farm_twin_watermark",
+    "test_classification": "UNIT_TEST",
+    "database_operations": "NONE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Direct function execution verifying agronomic equations, FAO-56 Penman-Monteith, or ML models"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_module_01_and_02_farms_registry_and_dashboard",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_modules_03_to_07_ai_crop_doctor",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_modules_08_to_14_agronomic_intelligence",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_modules_15_to_20_weather_and_satellite",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_modules_21_to_25_mandi_and_farm_twin",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_modules_26_to_35_planning_quality_finance_knowledge",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_all_50_modules_coverage.py",
+    "test_name": "test_modules_36_to_50_marketplace_allied_research_profile",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "IN_MEMORY_STATE",
+    "external_api_status": "MOCKED / SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "FastAPI TestClient verifies HTTP routes, schemas, and RBAC isolation for each of the 50 modules"
+  },
+  {
+    "test_file": "tests/backend/test_auth.py",
+    "test_name": "test_farmer_registration_and_login",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies password hashing, JWT generation, and single role FARMER enforcement"
+  },
+  {
+    "test_file": "tests/backend/test_auth.py",
+    "test_name": "test_single_role_farmer_has_full_research_lab_access",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies password hashing, JWT generation, and single role FARMER enforcement"
+  },
+  {
+    "test_file": "tests/backend/test_farmer_workflows_phase4.py",
+    "test_name": "test_workflow_a_farmer_and_crop_recommendation",
+    "test_classification": "END_TO_END_TEST",
+    "database_operations": "REAL_LOCAL_DB",
+    "external_api_status": "HYBRID (Live CDSE with fallback; Payments/SMS mocked in test mode)",
+    "file_upload_involved": "YES (Leaf image bytes in Workflow B)",
+    "live_telemetry_used": "YES (NASA/IMD weather and Copernicus satellite grid)",
+    "technical_disclosure": "Full multi-step farmer user journeys executed sequentially against running FastAPI server"
+  },
+  {
+    "test_file": "tests/backend/test_farmer_workflows_phase4.py",
+    "test_name": "test_workflow_b_disease_and_severity_advisory",
+    "test_classification": "END_TO_END_TEST",
+    "database_operations": "REAL_LOCAL_DB",
+    "external_api_status": "HYBRID (Live CDSE with fallback; Payments/SMS mocked in test mode)",
+    "file_upload_involved": "YES (Leaf image bytes in Workflow B)",
+    "live_telemetry_used": "YES (NASA/IMD weather and Copernicus satellite grid)",
+    "technical_disclosure": "Full multi-step farmer user journeys executed sequentially against running FastAPI server"
+  },
+  {
+    "test_file": "tests/backend/test_farmer_workflows_phase4.py",
+    "test_name": "test_workflow_c_satellite_aoi_and_indices",
+    "test_classification": "END_TO_END_TEST",
+    "database_operations": "REAL_LOCAL_DB",
+    "external_api_status": "HYBRID (Live CDSE with fallback; Payments/SMS mocked in test mode)",
+    "file_upload_involved": "YES (Leaf image bytes in Workflow B)",
+    "live_telemetry_used": "YES (NASA/IMD weather and Copernicus satellite grid)",
+    "technical_disclosure": "Full multi-step farmer user journeys executed sequentially against running FastAPI server"
+  },
+  {
+    "test_file": "tests/backend/test_farmer_workflows_phase4.py",
+    "test_name": "test_workflow_d_mandi_and_msp_advisory",
+    "test_classification": "END_TO_END_TEST",
+    "database_operations": "REAL_LOCAL_DB",
+    "external_api_status": "HYBRID (Live CDSE with fallback; Payments/SMS mocked in test mode)",
+    "file_upload_involved": "YES (Leaf image bytes in Workflow B)",
+    "live_telemetry_used": "YES (NASA/IMD weather and Copernicus satellite grid)",
+    "technical_disclosure": "Full multi-step farmer user journeys executed sequentially against running FastAPI server"
+  },
+  {
+    "test_file": "tests/backend/test_farmer_workflows_phase4.py",
+    "test_name": "test_workflow_e_fao56_irrigation_engine",
+    "test_classification": "END_TO_END_TEST",
+    "database_operations": "REAL_LOCAL_DB",
+    "external_api_status": "HYBRID (Live CDSE with fallback; Payments/SMS mocked in test mode)",
+    "file_upload_involved": "YES (Leaf image bytes in Workflow B)",
+    "live_telemetry_used": "YES (NASA/IMD weather and Copernicus satellite grid)",
+    "technical_disclosure": "Full multi-step farmer user journeys executed sequentially against running FastAPI server"
+  },
+  {
+    "test_file": "tests/backend/test_research_lab_e2e.py",
+    "test_name": "test_research_lab_complete_12_step_workflow",
+    "test_classification": "END_TO_END_TEST",
+    "database_operations": "REAL_LOCAL_DB",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "12-step automated machine learning experiment workflow executed by Farmer account"
+  },
+  {
+    "test_file": "tests/integration/test_integrations.py",
+    "test_name": "test_weather_and_mandi_endpoints",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "MOCKED_OR_SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies error handling, timeout bounds, and retry logic for external services"
+  },
+  {
+    "test_file": "tests/integration/test_integrations.py",
+    "test_name": "test_external_services_and_gateways",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "MOCKED_OR_SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies error handling, timeout bounds, and retry logic for external services"
+  },
+  {
+    "test_file": "tests/integration/test_integrations.py",
+    "test_name": "test_benchmark_datasets_exist_and_valid",
+    "test_classification": "MOCKED_INTEGRATION_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "MOCKED_OR_SANDBOXED",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies error handling, timeout bounds, and retry logic for external services"
+  },
+  {
+    "test_file": "tests/integration/test_national_datasets.py",
+    "test_name": "test_lgd_administrative_masters",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies schema, SHA-256 integrity, and record counts of physical CSV/TIFF datasets"
+  },
+  {
+    "test_file": "tests/integration/test_national_datasets.py",
+    "test_name": "test_crop_production_national_coverage",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies schema, SHA-256 integrity, and record counts of physical CSV/TIFF datasets"
+  },
+  {
+    "test_file": "tests/integration/test_national_datasets.py",
+    "test_name": "test_mandi_prices_and_msp",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies schema, SHA-256 integrity, and record counts of physical CSV/TIFF datasets"
+  },
+  {
+    "test_file": "tests/integration/test_national_datasets.py",
+    "test_name": "test_soil_and_weather_grids",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies schema, SHA-256 integrity, and record counts of physical CSV/TIFF datasets"
+  },
+  {
+    "test_file": "tests/integration/test_national_datasets.py",
+    "test_name": "test_satellite_mgrs_catalogue_and_physical_raster",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies schema, SHA-256 integrity, and record counts of physical CSV/TIFF datasets"
+  },
+  {
+    "test_file": "tests/integration/test_national_datasets.py",
+    "test_name": "test_dataset_catalog_and_checksum_registries",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies schema, SHA-256 integrity, and record counts of physical CSV/TIFF datasets"
+  },
+  {
+    "test_file": "tests/integration/test_phase4_expansion.py",
+    "test_name": "test_lgd_790_synchronization",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies 790-district synchronization, historical preservation, and promotion registry"
+  },
+  {
+    "test_file": "tests/integration/test_phase4_expansion.py",
+    "test_name": "test_historical_v3_preservation",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies 790-district synchronization, historical preservation, and promotion registry"
+  },
+  {
+    "test_file": "tests/integration/test_phase4_expansion.py",
+    "test_name": "test_all_india_790_district_dataset_coverage",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies 790-district synchronization, historical preservation, and promotion registry"
+  },
+  {
+    "test_file": "tests/integration/test_phase4_expansion.py",
+    "test_name": "test_model_promotion_registry_gates",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies 790-district synchronization, historical preservation, and promotion registry"
+  },
+  {
+    "test_file": "tests/integration/test_v3_independent_audit.py",
+    "test_name": "test_full_lgd_district_master",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies LGD master completeness, raster bounding box, and disease image licensing"
+  },
+  {
+    "test_file": "tests/integration/test_v3_independent_audit.py",
+    "test_name": "test_key_agricultural_districts_separation",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies LGD master completeness, raster bounding box, and disease image licensing"
+  },
+  {
+    "test_file": "tests/integration/test_v3_independent_audit.py",
+    "test_name": "test_physical_storage_reconciliation",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies LGD master completeness, raster bounding box, and disease image licensing"
+  },
+  {
+    "test_file": "tests/integration/test_v3_independent_audit.py",
+    "test_name": "test_disease_images_reconciliation",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies LGD master completeness, raster bounding box, and disease image licensing"
+  },
+  {
+    "test_file": "tests/integration/test_v3_independent_audit.py",
+    "test_name": "test_karnal_geotiff_raster",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies LGD master completeness, raster bounding box, and disease image licensing"
+  },
+  {
+    "test_file": "tests/integration/test_v3_independent_audit.py",
+    "test_name": "test_national_coverage_v3_classification",
+    "test_classification": "INTEGRATION_TEST",
+    "database_operations": "DISK_READ",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies LGD master completeness, raster bounding box, and disease image licensing"
+  },
+  {
+    "test_file": "tests/security/test_rbac.py",
+    "test_name": "test_unauthenticated_request_rejected",
+    "test_classification": "SECURITY_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies multi-tenant farmer data isolation and prevention of unauthenticated access"
+  },
+  {
+    "test_file": "tests/security/test_rbac.py",
+    "test_name": "test_farmer_farm_isolation",
+    "test_classification": "SECURITY_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies multi-tenant farmer data isolation and prevention of unauthenticated access"
+  },
+  {
+    "test_file": "tests/security/test_rbac.py",
+    "test_name": "test_allied_services_endpoints",
+    "test_classification": "SECURITY_TEST",
+    "database_operations": "LOCAL_DATABASE",
+    "external_api_status": "NONE",
+    "file_upload_involved": "NO",
+    "live_telemetry_used": "NO",
+    "technical_disclosure": "Verifies multi-tenant farmer data isolation and prevention of unauthenticated access"
+  }
+]

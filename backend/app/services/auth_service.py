@@ -6,6 +6,7 @@ Enforces the strict rule of EXACTLY THREE ROLES: FARMER, RESEARCHER, ADMIN.
 - ADMIN can only be bootstrapped securely using ADMIN_BOOTSTRAP_SECRET.
 """
 
+import asyncio
 import uuid
 import datetime
 from typing import Dict, Any, Optional
@@ -13,7 +14,10 @@ from fastapi import HTTPException, status
 
 from backend.app.database.connection import get_collection
 from backend.app.database.collections import COLLECTIONS
-from backend.app.core.security import hash_password, verify_password, create_access_token, create_refresh_token
+from backend.app.core.security import (
+    hash_password, verify_password, password_needs_rehash,
+    create_access_token, create_refresh_token
+)
 from backend.app.schemas.user import (
     FarmerRegister, ResearcherApplication, UserLogin, AdminBootstrap,
     UserRole, UserStatus, TokenResponse, UserResponse
@@ -214,11 +218,23 @@ class AuthService:
         users_col = get_collection(COLLECTIONS["USERS"])
         user = await users_col.find_one({"email": creds.email.lower()})
 
-        if not user or not verify_password(creds.password, user.get("hashed_password", "")):
+        stored_hash = user.get("hashed_password", "") if user else ""
+        is_valid = bool(user) and await asyncio.to_thread(verify_password, creds.password, stored_hash)
+        if not is_valid:
             raise HTTPException(
                 status_code=status.HTTP_401_UNAUTHORIZED,
                 detail="Incorrect email or password."
             )
+
+        # Transparently re-hash older 12-round hashes to 10 rounds in background for 4x faster subsequent logins
+        if password_needs_rehash(stored_hash):
+            async def _rehash_async(uid, raw_pwd):
+                try:
+                    new_hash = await asyncio.to_thread(hash_password, raw_pwd)
+                    await users_col.update_one({"_id": uid}, {"$set": {"hashed_password": new_hash}})
+                except Exception:
+                    pass
+            asyncio.create_task(_rehash_async(user["_id"], creds.password))
 
         # Check account status
         user_status = user.get("status", UserStatus.ACTIVE.value)

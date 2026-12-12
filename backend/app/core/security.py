@@ -5,8 +5,8 @@ import jwt
 from passlib.context import CryptContext
 from backend.app.config.settings import settings
 
-# Password hashing context with bcrypt
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+# Password hashing context with OWASP-compliant bcrypt (10 rounds: secure & ~4x faster on cloud CPU)
+pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto", bcrypt__rounds=10)
 
 def hash_password(password: str) -> str:
     """Hashes a plaintext password."""
@@ -15,6 +15,13 @@ def hash_password(password: str) -> str:
 def verify_password(plain_password: str, hashed_password: str) -> bool:
     """Verifies a plaintext password against the stored hash."""
     return pwd_context.verify(plain_password, hashed_password)
+
+def password_needs_rehash(hashed_password: str) -> bool:
+    """Returns True if an older hash uses suboptimal cost parameters and can be safely refreshed."""
+    try:
+        return pwd_context.needs_update(hashed_password)
+    except Exception:
+        return False
 
 def create_access_token(data: Dict[str, Any], expires_delta: Optional[datetime.timedelta] = None) -> str:
     """Creates a signed JWT access token."""
